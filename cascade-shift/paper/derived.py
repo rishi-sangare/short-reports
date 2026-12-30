@@ -58,4 +58,11 @@ assert D["big"]["filters"][k + 1, i] == 1 and T["min"][k + 1, i] < TH[k + 1]
 out["mean_cascade_accuracy_without_the_bare_bar_answer"] = round(out["by_rule"]["filters"]["mean_cascade_accuracy"] - 100 / int((T["kind"] == k).sum()) / 10, 3)
 Q = pathlib.Path(os.path.expanduser("~/Work/sleuth/eval/qmodel")); seen = {(x["nl"], x["gold"]) for f in Q.glob("*.jsonl") for x in read_jsonl(f)}          # the public pilot, read only
 hit = [x["kind"] for x in test if (x["nl"], x["gold"]) in seen]; out["test_requests_already_answered_by_pilot_models"] = {"all": len(hit), "or_terms": hit.count("or_terms"), "other_kinds": len(hit) - hit.count("or_terms")}
+# the primary number without any request that a pilot model had answered; nine kinds are left
+fresh = np.array([(x["nl"], x["gold"]) not in seen for x in test]); esc = np.array([T["min"][m] < TH[m] for m in range(len(KINDS) + 1)]); rises = []
+for j in range(len(KINDS)):
+    ids = fresh & (T["kind"] == j)
+    if ids.any(): rises.append(100 * (esc[j + 1, ids].mean() - np.mean([esc[o + 1, ids].mean() for o in range(len(KINDS)) if o != j])))
+half = 2.306004 * np.std(rises, ddof=1) / len(rises) ** .5; assert len(rises) == 9
+out["mean_rise_without_the_146"] = {"n_kinds": 9, "mean": round(float(np.mean(rises)), 3), "lo": round(float(np.mean(rises) - half), 3), "hi": round(float(np.mean(rises) + half), 3)}
 json.dump(out, open(H / "derived.json", "w"), indent=1); print(json.dumps(out, indent=1))

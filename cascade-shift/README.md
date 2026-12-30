@@ -99,7 +99,7 @@ Removed for this package:
 
 The recheck and the later reviews found these points. None changes the main result.
 
-- The plan and the review log say that no test request had been answered by any model. This is wrong. Models of the older project had already answered 146 of the 949, among them all 98 of `or_terms`. Without that kind the mean rise is 49.3 points.
+- The plan and the review log say that no test request had been answered by any model. This is wrong. Models of the older project had already answered 146 of the 949, among them all 98 of `or_terms`. Without that kind the mean rise is 49.3 points. Without all 146 it is 48.7 points, 95% interval 24.3 to 73.0, over nine kinds.
 - The plan calls a cut-off made for the hidden kind itself an upper bound. It is not one.
 - The plan says 32-bit arithmetic and batches of 32. This holds for the small models. The big model ran without the 32-bit step and in batches of 16. Only its answers are used, not its scores.
 - In the simulated streams, familiar requests are only those that the big model also answered.

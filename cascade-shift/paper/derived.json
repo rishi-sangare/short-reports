@@ -171,5 +171,11 @@
   "all": 146,
   "or_terms": 98,
   "other_kinds": 48
+ },
+ "mean_rise_without_the_146": {
+  "n_kinds": 9,
+  "mean": 48.662,
+  "lo": 24.286,
+  "hi": 73.038
  }
 }

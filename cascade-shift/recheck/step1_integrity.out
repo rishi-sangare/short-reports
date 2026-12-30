@@ -1,0 +1,91 @@
+OK   data hashes 28 files, bad []
+OK   source hash 
+OK   counts (2501, 949, 281)
+  splits Counter({'train': 1849, 'test': 500, 'valid': 150, 'unused': 2}) unique ids 2501
+OK   test ids split=test 
+OK   valid ids split=valid 
+OK   query overlap train/valid exact 0, ignoring case 0
+OK   query overlap train/unused exact 0, ignoring case 0
+OK   query overlap train/test exact 0, ignoring case 0
+OK   query overlap valid/unused exact 0, ignoring case 0
+OK   query overlap valid/test exact 0, ignoring case 0
+OK   query overlap unused/test exact 0, ignoring case 2
+  same request text train valid 0
+  same request text train unused 0
+  same request text train test 0
+  same request text valid unused 0
+  same request text valid test 0
+  same request text unused test 1
+OK   test: both phrasings together queries 500, queries per kind {50}, req per kind 87-100, unique rid 949
+OK   valid: both phrasings together queries 150, queries per kind {15}, req per kind 25-30, unique rid 281
+  test reqs whose text matches items nl: 949 of 949
+  held-out repos in test/valid []
+  pilot test origin among test/valid by kind Counter({('or_terms', 'test'): 65, ('sym_in_dir', 'train'): 63, ('error_string', 'train'): 63, ('case_exact_no_tests', 'train'): 63, ('file_named', 'train'): 62, ('sym_any_repo', 'train'): 61, ('go_method_on_type', 'train'): 61, ('sym_in_repo', 'train'): 61, ('error_not_tests', 'train'): 59, ('term_in_dir', 'train'): 58, ('term_in_dir', 'valid'): 7, ('error_not_tests', 'valid'): 6, ('sym_any_repo', 'valid'): 4, ('sym_in_repo', 'valid'): 4, ('go_method_on_type', 'valid'): 4, ('file_named', 'valid'): 3, ('case_exact_no_tests', 'valid'): 2, ('sym_in_dir', 'valid'): 2, ('error_string', 'valid'): 2})
+--- training files
+OK   all rows 3187/281 queries 1664 hiddenK in train 0 valid 0 own-syntax rows - overlap 0/0 systemprompts 1 roles3 True
+OK   hide_sym_in_repo rows 3116/251 queries 1640 hiddenK in train 0 valid 0 own-syntax rows - overlap 0/0 systemprompts 1 roles3 True
+OK   hide_sym_any_repo rows 3075/251 queries 1620 hiddenK in train 0 valid 0 own-syntax rows 0 overlap 0/0 systemprompts 1 roles3 True
+OK   hide_error_string rows 3328/256 queries 1725 hiddenK in train 0 valid 0 own-syntax rows - overlap 0/0 systemprompts 1 roles3 True
+OK   hide_file_named rows 3118/253 queries 1637 hiddenK in train 0 valid 0 own-syntax rows 0 overlap 0/0 systemprompts 1 roles3 True
+OK   hide_error_not_tests rows 3310/253 queries 1730 hiddenK in train 0 valid 0 own-syntax rows - overlap 0/0 systemprompts 1 roles3 True
+OK   hide_term_in_dir rows 3171/254 queries 1651 hiddenK in train 0 valid 0 own-syntax rows - overlap 0/0 systemprompts 1 roles3 True
+OK   hide_case_exact_no_tests rows 3189/251 queries 1676 hiddenK in train 0 valid 0 own-syntax rows 0 overlap 0/0 systemprompts 1 roles3 True
+OK   hide_sym_in_dir rows 3210/254 queries 1670 hiddenK in train 0 valid 0 own-syntax rows - overlap 0/0 systemprompts 1 roles3 True
+OK   hide_go_method_on_type rows 3177/254 queries 1663 hiddenK in train 0 valid 0 own-syntax rows 0 overlap 0/0 systemprompts 1 roles3 True
+OK   hide_or_terms rows 3094/252 queries 1629 hiddenK in train 0 valid 0 own-syntax rows 0 overlap 0/0 systemprompts 1 roles3 True
+  share removed from all, by kind {'sym_in_repo': 0.1, 'sym_any_repo': 0.1, 'error_string': 0.097, 'file_named': 0.099, 'error_not_tests': 0.101, 'term_in_dir': 0.101, 'case_exact_no_tests': 0.098, 'sym_in_dir': 0.101, 'go_method_on_type': 0.102, 'or_terms': 0.1}
+--- recipe
+OK   all sec 390.9 fin 11:15:56 train loss 0.506->0.012 max after 100: 0.085 n20 val [2.623, 0.051, 0.023] pred 152.9s float32 b32 95653e66
+OK   hide_sym_in_repo sec 404.1 fin 11:25:49 train loss 0.505->0.011 max after 100: 0.060 n20 val [2.623, 0.022, 0.028] pred 165.8s float32 b32 e8defe2a
+OK   hide_sym_any_repo sec 398.4 fin 11:35:15 train loss 0.523->0.009 max after 100: 0.062 n20 val [2.607, 0.033, 0.023] pred 133.7s float32 b32 8e1bcb34
+OK   hide_error_string sec 393.8 fin 11:44:05 train loss 0.521->0.012 max after 100: 0.047 n20 val [2.647, 0.026, 0.023] pred 142.0s float32 b32 1221c19f
+OK   hide_file_named sec 434.2 fin 11:53:43 train loss 0.627->0.006 max after 100: 0.076 n20 val [2.628, 0.035, 0.028] pred 160.7s float32 b32 c11d4239
+OK   hide_error_not_tests sec 436.1 fin 12:03:41 train loss 0.591->0.008 max after 100: 0.066 n20 val [2.695, 0.039, 0.021] pred 181.5s float32 b32 cbe6ff11
+OK   hide_term_in_dir sec 425.1 fin 12:13:49 train loss 0.494->0.007 max after 100: 0.074 n20 val [2.593, 0.032, 0.024] pred 156.9s float32 b32 0dd4f88a
+OK   hide_case_exact_no_tests sec 424.3 fin 12:23:32 train loss 0.508->0.012 max after 100: 0.225 n20 val [2.686, 0.029, 0.026] pred 121.2s float32 b32 f51924ef
+OK   hide_sym_in_dir sec 418.4 fin 12:32:34 train loss 0.539->0.018 max after 100: 0.057 n20 val [2.639, 0.027, 0.017] pred 128.4s float32 b32 909cffff
+OK   hide_go_method_on_type sec 415.7 fin 12:41:40 train loss 0.446->0.003 max after 100: 0.055 n20 val [2.579, 0.032, 0.025] pred 102.4s float32 b32 2ceb9519
+OK   hide_or_terms sec 410.8 fin 12:50:15 train loss 0.564->0.024 max after 100: 0.044 n20 val [2.654, 0.035, 0.032] pred 135.1s float32 b32 94d59fb1
+OK   11 different adapters 
+  model revisions {'7bbfcac4ac726229801bc0fa6eac1abaf1918f93'} versions 1
+--- answers
+OK   all/test n 949 empty 0 cut 2 newline 0 tokens>=96 2 sumsec 138 sha 992a6931
+OK   all/valid n 281 empty 0 cut 0 newline 0 tokens>=96 0 sumsec 13 sha ba14eb9d
+OK   hide_sym_in_repo/test n 949 empty 0 cut 0 newline 0 tokens>=96 0 sumsec 133 sha f57d3ad2
+OK   hide_sym_in_repo/valid n 281 empty 0 cut 0 newline 0 tokens>=96 0 sumsec 30 sha e2ae97ac
+OK   hide_sym_any_repo/test n 949 empty 0 cut 0 newline 0 tokens>=96 0 sumsec 118 sha bcfb10e8
+OK   hide_sym_any_repo/valid n 281 empty 0 cut 0 newline 0 tokens>=96 0 sumsec 14 sha 71d6f605
+OK   hide_error_string/test n 949 empty 0 cut 0 newline 0 tokens>=96 0 sumsec 123 sha 9866dfda
+OK   hide_error_string/valid n 281 empty 0 cut 0 newline 0 tokens>=96 0 sumsec 17 sha 4b5c9a9b
+OK   hide_file_named/test n 949 empty 0 cut 0 newline 0 tokens>=96 0 sumsec 145 sha ba0d1683
+OK   hide_file_named/valid n 281 empty 0 cut 0 newline 0 tokens>=96 0 sumsec 14 sha d50b1af5
+OK   hide_error_not_tests/test n 949 empty 0 cut 0 newline 0 tokens>=96 0 sumsec 166 sha a8b9626f
+OK   hide_error_not_tests/valid n 281 empty 0 cut 0 newline 0 tokens>=96 0 sumsec 14 sha 33a12781
+OK   hide_term_in_dir/test n 949 empty 0 cut 0 newline 0 tokens>=96 0 sumsec 129 sha 0be14d64
+OK   hide_term_in_dir/valid n 281 empty 0 cut 0 newline 0 tokens>=96 0 sumsec 25 sha 2434520f
+OK   hide_case_exact_no_tests/test n 949 empty 0 cut 1 newline 0 tokens>=96 1 sumsec 104 sha 733aa0b5
+OK   hide_case_exact_no_tests/valid n 281 empty 0 cut 0 newline 0 tokens>=96 0 sumsec 15 sha 700cda53
+OK   hide_sym_in_dir/test n 949 empty 0 cut 0 newline 0 tokens>=96 0 sumsec 110 sha 655445e6
+OK   hide_sym_in_dir/valid n 281 empty 0 cut 0 newline 0 tokens>=96 0 sumsec 17 sha 156ffdb7
+OK   hide_go_method_on_type/test n 949 empty 0 cut 0 newline 0 tokens>=96 0 sumsec 84 sha 8a38e6c2
+OK   hide_go_method_on_type/valid n 281 empty 0 cut 0 newline 0 tokens>=96 0 sumsec 17 sha 31c11bf0
+OK   hide_or_terms/test n 949 empty 0 cut 7 newline 0 tokens>=96 7 sumsec 113 sha 9c0c5966
+OK   hide_or_terms/valid n 281 empty 0 cut 1 newline 0 tokens>=96 1 sumsec 21 sha 31518b5a
+OK   big hide_sym_in_repo 355 K 100 shot splits {'train'} order=file True cut 0 empty 0
+OK   big hide_sym_any_repo 355 K 100 shot splits {'train'} order=file True cut 0 empty 0
+OK   big hide_error_string 346 K 87 shot splits {'train'} order=file True cut 0 empty 0
+OK   big hide_file_named 354 K 99 shot splits {'train'} order=file True cut 0 empty 0
+OK   big hide_error_not_tests 351 K 95 shot splits {'train'} order=file True cut 1 empty 0
+OK   big hide_term_in_dir 349 K 92 shot splits {'train'} order=file True cut 0 empty 0
+OK   big hide_case_exact_no_tests 355 K 98 shot splits {'train'} order=file True cut 0 empty 0
+OK   big hide_sym_in_dir 345 K 87 shot splits {'train'} order=file True cut 0 empty 0
+OK   big hide_go_method_on_type 351 K 93 shot splits {'train'} order=file True cut 0 empty 0
+OK   big hide_or_terms 353 K 98 shot splits {'train'} order=file True cut 0 empty 0
+big total 3514 small total 13530
+--- do models differ (test): share of requests with identical tokens / identical token+logprob rows
+  same tokens 0.672..0.824; rows with fully equal logprobs, most in any pair: 0
+--- saved min-logprob field? ['rid', 'id', 'kind', 'gold', 'pred', 'tokens', 'logprobs', 'stop', 'stop_logprob', 'batch', 'batch_sec']
+G2 same tokens 64 of 64 max min-lp diff 0.0 max any lp diff 0.0 kinds Counter({'term_in_dir': 13, 'or_terms': 11, 'error_not_tests': 7, 'go_method_on_type': 6, 'case_exact_no_tests': 6, 'sym_in_repo': 6, 'sym_in_dir': 5, 'error_string': 5, 'sym_any_repo': 4, 'file_named': 1}) rows are first 64: True batch_sec differ 64
+OK   search covers 4668 rows 4668 unique; needed 4668; missing 0 extra 0
+G5 unstable 0 incomplete 0 status Counter({'ok': 4603, 'invalid': 65}) gold with 0 files 0 gold test 0 files 0
+empty key with files>0 0

@@ -1,0 +1,52 @@
+{
+ "sym_in_repo": {
+  "id": "sym_in_repo-0122",
+  "nl": "only in cli repo where FetchDescriptionsConcurrent is defined",
+  "query": "sym:FetchDescriptionsConcurrent repo:^cli$"
+ },
+ "sym_any_repo": {
+  "id": "sym_any_repo-0015",
+  "nl": "only Go code where WithHostDevices is defined",
+  "query": "lang:go sym:WithHostDevices"
+ },
+ "error_string": {
+  "id": "error_string-0052",
+  "nl": "a search for \"namespace client is required\" in kubernetes repository",
+  "query": "\"namespace client is required\" repo:^kubernetes$"
+ },
+ "file_named": {
+  "id": "file_named-0061",
+  "nl": "Find ipaddress.go in kubernetes repo",
+  "query": "type:file file:ipaddress\\.go$ repo:^kubernetes$"
+ },
+ "error_not_tests": {
+  "id": "error_not_tests-0209",
+  "nl": "exclude test files and find unexpected non-zero byte in page term bytes",
+  "query": "\"unexpected non-zero byte in page term bytes\" -file:_test\\.go$"
+ },
+ "term_in_dir": {
+  "id": "term_in_dir-0243",
+  "nl": "DeleteOptions in pkg/cmd/ directory of cli repo",
+  "query": "DeleteOptions file:^pkg/cmd/ repo:^cli$"
+ },
+ "case_exact_no_tests": {
+  "id": "case_exact_no_tests-0248",
+  "nl": "exact case SiteProvider in Hugo repo excluding test files",
+  "query": "case:yes SiteProvider repo:^hugo$ -file:_test\\.go$"
+ },
+ "sym_in_dir": {
+  "id": "sym_in_dir-0169",
+  "nl": "Find the function withMounts in containerd cmd/ctr/commands/",
+  "query": "sym:withMounts file:^cmd/ctr/commands/ repo:^containerd$"
+ },
+ "go_method_on_type": {
+  "id": "go_method_on_type-0215",
+  "nl": "Inc function for Stats type in etcd repository",
+  "query": "\"func \\\\(\\\\w+ \\\\*?Stats\\\\) Inc\\\\(\" repo:^etcd$"
+ },
+ "or_terms": {
+  "id": "or_terms-0038",
+  "nl": "Find files with DeepCopySelector or init in staging/src/ of kubernetes repo",
+  "query": "(DeepCopySelector or init) file:^staging/src/ repo:^kubernetes$"
+ }
+}

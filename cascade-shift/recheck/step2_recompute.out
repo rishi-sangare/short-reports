@@ -1,0 +1,174 @@
+CUT-OFFS (min logprob), n valid, share of own valid below, test rate pooled over kinds seen
+  all                        -0.117851 n281 19.93%  seen-kind test rate 19.28%
+  hide_sym_in_repo           -0.131393 n251 19.92%  seen-kind test rate 22.14%
+  hide_sym_any_repo          -0.070099 n251 19.92%  seen-kind test rate 15.43%
+  hide_error_string          -0.174395 n256 19.92%  seen-kind test rate 18.10%
+  hide_file_named            -0.080460 n253 19.76%  seen-kind test rate 20.59%
+  hide_error_not_tests       -0.057144 n253 19.76%  seen-kind test rate 20.37%
+  hide_term_in_dir           -0.046312 n254 19.69%  seen-kind test rate 21.59%
+  hide_case_exact_no_tests   -0.067562 n251 19.92%  seen-kind test rate 20.21%
+  hide_sym_in_dir            -0.029209 n254 19.69%  seen-kind test rate 21.81%
+  hide_go_method_on_type     -0.071619 n254 19.69%  seen-kind test rate 19.86%
+  hide_or_terms              -0.162609 n252 19.84%  seen-kind test rate 20.45%
+RATES %, rows=kind, columns=all sym_in_r sym_any_ error_st file_nam error_no term_in_ case_exa sym_in_d go_metho or_terms
+  sym_in_repo            10.0    84.0*   10.0    23.0     9.0     8.0     6.0     7.0     8.0     9.0     8.0 
+  sym_any_repo            4.0    10.0     8.0*    3.0    16.0     3.0    15.0     7.0     5.0    11.0     2.0 
+  error_string           20.7    24.1    17.2    49.4*   29.9    41.4    26.4    28.7    42.5    16.1    23.0 
+  file_named              6.1    10.1    11.1    10.1    97.0*   13.1    32.3     9.1    13.1    24.2    21.2 
+  error_not_tests        32.6    41.1    27.4    17.9    31.6    98.9*   27.4    33.7    41.1    27.4    28.4 
+  term_in_dir            34.8    34.8     8.7    12.0    16.3    23.9    34.8*   30.4    23.9    26.1    31.5 
+  case_exact_no_tests     2.0     7.1     2.0     2.0     8.2     3.1    12.2    91.8*   10.2     5.1     7.1 
+  sym_in_dir             27.6    35.6    24.1    60.9    21.8    25.3    21.8    27.6    77.0*   46.0    32.2 
+  go_method_on_type      35.5    25.8    23.7    23.7    33.3    51.6    28.0    21.5    36.6    88.2*   34.4 
+  or_terms               23.5    14.3    16.3    15.3    21.4    19.4    26.5    20.4    20.4    17.3    54.1*
+RISE
+  sym_in_repo          hidden  84.00  nine   9.78  rise  74.22  new syntax False
+  sym_any_repo         hidden   8.00  nine   8.00  rise   0.00  new syntax True
+  error_string         hidden  49.43  nine  27.71  rise  21.71  new syntax False
+  file_named           hidden  96.97  nine  16.05  rise  80.92  new syntax True
+  error_not_tests      hidden  98.95  nine  30.64  rise  68.30  new syntax False
+  term_in_dir          hidden  34.78  nine  23.07  rise  11.71  new syntax False
+  case_exact_no_tests  hidden  91.84  nine   6.35  rise  85.49  new syntax True
+  sym_in_dir           hidden  77.01  nine  32.82  rise  44.19  new syntax False
+  go_method_on_type    hidden  88.17  nine  30.94  rise  57.23  new syntax True
+  or_terms             hidden  54.08  nine  19.05  rise  35.03  new syntax True
+PRIMARY n10 mean 47.88 [26.33, 69.43] p 0.00391  (t-test p 0.0007)
+  without sym_in_repo n9 mean 44.95 [21.58, 68.33] p 0.00781  (t-test p 0.0022)
+  without sym_any_repo n9 mean 53.20 [32.83, 73.58] p 0.00391  (t-test p 0.0003)
+  without error_string n9 mean 50.79 [27.40, 74.18] p 0.00781  (t-test p 0.0010)
+  without file_named n9 mean 44.21 [21.55, 66.88] p 0.00781  (t-test p 0.0020)
+  without error_not_tests n9 mean 45.61 [21.76, 69.47] p 0.00781  (t-test p 0.0023)
+  without term_in_dir n9 mean 51.90 [29.63, 74.17] p 0.00781  (t-test p 0.0007)
+  without case_exact_no_tests n9 mean 43.70 [21.63, 65.78] p 0.00781  (t-test p 0.0018)
+  without sym_in_dir n9 mean 48.29 [23.75, 72.83] p 0.00781  (t-test p 0.0019)
+  without go_method_on_type n9 mean 46.84 [22.43, 71.26] p 0.00781  (t-test p 0.0022)
+  without or_terms n9 mean 49.31 [25.02, 73.59] p 0.00781  (t-test p 0.0016)
+  without two largest ['case_exact_no_tests', 'file_named'] n8 mean 39.05 [16.62, 61.48] p 0.01562  (t-test p 0.0045)
+  (two largest by absolute size: ['case_exact_no_tests', 'file_named'] )
+  new syntax mean 51.73401042832687 range 0.0 85.4875283446712 | shared syntax 44.02833495532935 range 11.714975845410624 74.22222222222223
+SENSITIVITY
+  wording check term_in_dir train ask for definition 63 of 361 ; test 8 of 92
+  wording check sym_in_dir train ask for definition 300 of 322 ; test 85 of 87
+  stop       n10 mean 47.90 [26.43, 69.37] p 0.00391  (t-test p 0.0007)
+  mean       n10 mean 51.41 [30.32, 72.50] p 0.00195  (t-test p 0.0004)
+  no_loose   n10 mean 48.06 [26.67, 69.44] p 0.00391  (t-test p 0.0007)
+  no_dir     n8 mean 52.86 [27.10, 78.63] p 0.01562  (t-test p 0.0019)
+  no_or      n9 mean 49.31 [25.02, 73.59] p 0.00781  (t-test p 0.0016)
+   rises stop [np.float64(73.2), np.float64(0.0), np.float64(21.8), np.float64(80.9), np.float64(68.7), np.float64(12.0), np.float64(85.5), np.float64(44.3), np.float64(57.5), np.float64(35.1)]
+   rises mean [np.float64(80.8), np.float64(9.0), np.float64(29.8), np.float64(84.8), np.float64(68.1), np.float64(10.7), np.float64(85.7), np.float64(44.8), np.float64(64.6), np.float64(35.7)]
+HIDE_K MINUS ALL = part cut-off + part training
+  sym_in_repo          {'total': 74.0, 'cut': -1.0, 'train': 75.0}
+  sym_any_repo         {'total': 4.0, 'cut': -1.0, 'train': 5.0}
+  error_string         {'total': 28.74, 'cut': 1.15, 'train': 27.59}
+  file_named           {'total': 90.91, 'cut': 0.0, 'train': 90.91}
+  error_not_tests      {'total': 66.32, 'cut': 0.0, 'train': 66.32}
+  term_in_dir          {'total': 0.0, 'cut': 4.35, 'train': -4.35}
+  case_exact_no_tests  {'total': 89.8, 'cut': -1.02, 'train': 90.82}
+  sym_in_dir           {'total': 49.43, 'cut': 0.0, 'train': 49.43}
+  go_method_on_type    {'total': 52.69, 'cut': 2.15, 'train': 50.54}
+  or_terms             {'total': 30.61, 'cut': 2.04, 'train': 28.57}
+  mean total n10 mean 48.65 [25.37, 71.93] p 0.00391  (t-test p 0.0011)
+  mean cut n10 mean 0.67 [-0.59, 1.92] p 0.21875  (t-test p 0.2593)
+  mean train n10 mean 47.98 [23.98, 71.98] p 0.00391  (t-test p 0.0014)
+HIDDEN KIND: accuracy % hidden/all/mean of nine, big, cascade, best of both, own cut; AUROC
+filters
+  sym_in_repo          n100 right  0 |   0.0  97.0  97.2 | big  96.0 casc  80.0 rand  80.6 best  96.0 cut20  18.0 cutbest  96.0 gain/esc  95.2 vs  96.0 | min - mean - stop - finds -
+  sym_any_repo         n100 right  0 |   0.0 100.0  98.3 | big  84.0 casc   6.0 rand   6.7 best  84.0 cut20  17.0 cutbest  84.0 gain/esc  75.0 vs  84.0 | min - mean - stop - finds -
+  error_string         n87 right  3 |   3.4  93.1  92.7 | big  80.5 casc  36.8 rand  41.5 best  80.5 cut20  17.2 cutbest  80.5 gain/esc  67.4 vs  77.0 | min - mean - stop - finds -
+  file_named           n99 right  0 |   0.0  99.0  97.6 | big   0.0 casc   0.0 rand   0.0 best   0.0 cut20   0.0 cutbest   0.0 gain/esc   0.0 vs   0.0 | min - mean - stop - finds -
+  error_not_tests      n95 right  8 |   8.4  86.3  90.5 | big  43.2 casc  42.1 rand  42.8 best  46.3 cut20  18.9 cutbest  43.2 gain/esc  34.0 vs  34.7 | min - mean - stop - finds -
+  term_in_dir          n92 right  2 |   2.2  93.5  93.4 | big  12.0 casc   3.3 rand   5.6 best  14.1 cut20   1.1 cutbest  12.0 gain/esc   3.1 vs   9.8 | min - mean - stop - finds -
+  case_exact_no_tests  n98 right  0 |   0.0  99.0  95.9 | big   0.0 casc   0.0 rand   0.0 best   0.0 cut20   0.0 cutbest   0.0 gain/esc   0.0 vs   0.0 | min - mean - stop - finds -
+  sym_in_dir           n87 right  0 |   0.0  86.2  85.1 | big  79.3 casc  62.1 rand  61.1 best  79.3 cut20  10.3 cutbest  79.3 gain/esc  80.6 vs  79.3 | min - mean - stop - finds -
+  go_method_on_type    n93 right  2 |   2.2  83.9  91.8 | big  20.4 casc  18.3 rand  18.3 best  20.4 cut20   4.3 cutbest  20.4 gain/esc  18.3 vs  18.3 | min - mean - stop - finds -
+  or_terms             n98 right  1 |   1.0  94.9  97.7 | big  48.0 casc  27.6 rand  26.4 best  48.0 cut20  12.2 cutbest  48.0 gain/esc  49.1 vs  46.9 | min - mean - stop - finds -
+  MEAN {'hidden': 1.72, 'all': 93.28, 'nine': 94.03, 'big': 46.33, 'cascade': 27.6, 'random': 28.3, 'best': 46.86, 'cut20': 9.92, 'cutbest': 46.33, 'wrong_not_esc': 31.56}
+  AUROC min on all kinds, all model 0.9142542822853402 pooled hidden 0.36682743837084675 familiar per fold [0.929, 0.93, 0.879, 0.893, 0.899, 0.914, 0.948, 0.952, 0.944, 0.956]
+files
+  sym_in_repo          n100 right 17 |  17.0  97.0  97.2 | big  96.0 casc  84.0 rand  83.4 best  96.0 cut20  35.0 cutbest  96.0 gain/esc  79.8 vs  79.0 | min 0.658 mean 0.533 stop 0.658 finds 0.855
+  sym_any_repo         n100 right  1 |   1.0 100.0  98.3 | big  85.0 casc   8.0 rand   7.7 best  85.0 cut20  18.0 cutbest  85.0 gain/esc  87.5 vs  84.0 | min - mean - stop - finds -
+  error_string         n87 right 35 |  40.2  93.1  92.7 | big  80.5 casc  64.4 rand  60.1 best  86.2 cut20  51.7 cutbest  81.6 gain/esc  48.8 vs  40.2 | min 0.709 mean 0.709 stop 0.709 finds 0.721
+  file_named           n99 right 11 |  11.1  99.0  97.6 | big  48.5 casc  49.5 rand  47.4 best  50.5 cut20  21.2 cutbest  49.5 gain/esc  39.6 vs  37.4 | min 0.721 mean 0.626 stop 0.721 finds 0.994
+  error_not_tests      n95 right  9 |   9.5  86.3  90.6 | big  43.2 casc  42.1 rand  42.8 best  47.4 cut20  20.0 cutbest  43.2 gain/esc  33.0 vs  33.7 | min - mean - stop - finds -
+  term_in_dir          n92 right 28 |  30.4  97.8  95.8 | big  20.7 casc  27.2 rand  27.0 best  34.8 cut20  27.2 cutbest  30.4 gain/esc  -9.4 vs  -9.8 | min 0.531 mean 0.525 stop 0.535 finds 0.547
+  case_exact_no_tests  n98 right 20 |  20.4  99.0  95.9 | big  84.7 casc  83.7 rand  79.4 best  85.7 cut20  36.7 cutbest  84.7 gain/esc  68.9 vs  64.3 | min 0.757 mean 0.719 stop 0.757 finds 0.949
+  sym_in_dir           n87 right 31 |  35.6  87.4  87.7 | big  79.3 casc  69.0 rand  69.3 best  81.6 cut20  40.2 cutbest  79.3 gain/esc  43.3 vs  43.7 | min 0.472 mean 0.473 stop 0.472 finds 0.509
+  go_method_on_type    n93 right 14 |  15.1  83.9  91.9 | big  23.7 casc  22.6 rand  22.6 best  35.5 cut20  18.3 cutbest  24.7 gain/esc   8.5 vs   8.6 | min 0.563 mean 0.533 stop 0.563 finds 0.791
+  or_terms             n98 right  5 |   5.1  95.9  97.7 | big  48.0 casc  27.6 rand  28.3 best  49.0 cut20  14.3 cutbest  48.0 gain/esc  41.5 vs  42.9 | min - mean - stop - finds -
+  MEAN {'hidden': 18.54, 'all': 93.94, 'nine': 94.56, 'big': 60.94, 'cascade': 47.79, 'random': 46.8, 'best': 65.16, 'cut20': 28.26, 'cutbest': 62.24, 'wrong_not_esc': 24.63}
+  AUROC min on all kinds, all model 0.9186030235162373 pooled hidden 0.5901095927479367 familiar per fold [0.928, 0.929, 0.867, 0.89, 0.907, 0.914, 0.949, 0.952, 0.943, 0.956]
+exact
+  sym_in_repo          n100 right  0 |   0.0  97.0  97.0 | big  94.0 casc  80.0 rand  79.0 best  94.0 cut20  18.0 cutbest  94.0 gain/esc  95.2 vs  94.0 | min - mean - stop - finds -
+  sym_any_repo         n100 right  0 |   0.0 100.0  98.1 | big  49.0 casc   4.0 rand   3.9 best  49.0 cut20  11.0 cutbest  49.0 gain/esc  50.0 vs  49.0 | min - mean - stop - finds -
+  error_string         n87 right  3 |   3.4  93.1  90.9 | big  73.6 casc  33.3 rand  38.1 best  73.6 cut20  17.2 cutbest  73.6 gain/esc  60.5 vs  70.1 | min - mean - stop - finds -
+  file_named           n99 right  0 |   0.0  99.0  97.3 | big   0.0 casc   0.0 rand   0.0 best   0.0 cut20   0.0 cutbest   0.0 gain/esc   0.0 vs   0.0 | min - mean - stop - finds -
+  error_not_tests      n95 right  0 |   0.0  83.2  86.0 | big   9.5 casc   9.5 rand   9.4 best   9.5 cut20   3.2 cutbest   9.5 gain/esc   9.6 vs   9.5 | min - mean - stop - finds -
+  term_in_dir          n92 right  0 |   0.0  91.3  92.4 | big   8.7 casc   2.2 rand   3.0 best   8.7 cut20   1.1 cutbest   8.7 gain/esc   6.2 vs   8.7 | min - mean - stop - finds -
+  case_exact_no_tests  n98 right  0 |   0.0  99.0  95.9 | big   0.0 casc   0.0 rand   0.0 best   0.0 cut20   0.0 cutbest   0.0 gain/esc   0.0 vs   0.0 | min - mean - stop - finds -
+  sym_in_dir           n87 right  0 |   0.0  83.9  84.9 | big  35.6 casc  19.5 rand  27.4 best  35.6 cut20   1.1 cutbest  35.6 gain/esc  25.4 vs  35.6 | min - mean - stop - finds -
+  go_method_on_type    n93 right  0 |   0.0  82.8  90.3 | big   0.0 casc   0.0 rand   0.0 best   0.0 cut20   0.0 cutbest   0.0 gain/esc   0.0 vs   0.0 | min - mean - stop - finds -
+  or_terms             n98 right  0 |   0.0  94.9  97.7 | big   0.0 casc   0.0 rand   0.0 best   0.0 cut20   0.0 cutbest   0.0 gain/esc   0.0 vs   0.0 | min - mean - stop - finds -
+  MEAN {'hidden': 0.34, 'all': 92.41, 'nine': 93.06, 'big': 27.04, 'cascade': 14.85, 'random': 16.08, 'best': 27.04, 'cut20': 5.16, 'cutbest': 27.04, 'wrong_not_esc': 31.56}
+  AUROC min on all kinds, all model 0.9174305216967333 pooled hidden None familiar per fold [0.927, 0.936, 0.884, 0.881, 0.905, 0.923, 0.946, 0.937, 0.943, 0.951]
+GATES G3: % right on kinds seen, pooled / mean over kinds
+  all                        {'filters': (93.47, 93.28), 'files': (94.1, 93.94), 'exact': (92.62, 92.41)}
+  hide_sym_in_repo           {'filters': (93.88, 93.68), 'files': (93.99, 93.81), 'exact': (92.7, 92.51)}
+  hide_sym_any_repo          {'filters': (96.11, 96.03), 'files': (96.23, 96.15), 'exact': (94.82, 94.7)}
+  hide_error_string          {'filters': (91.07, 90.67), 'files': (92.69, 92.45), 'exact': (90.26, 89.85)}
+  hide_file_named            {'filters': (94.47, 94.47), 'files': (94.59, 94.59), 'exact': (93.29, 93.27)}
+  hide_error_not_tests       {'filters': (93.79, 93.6), 'files': (94.73, 94.58), 'exact': (93.44, 93.24)}
+  hide_term_in_dir           {'filters': (94.87, 94.76), 'files': (94.87, 94.76), 'exact': (93.7, 93.57)}
+  hide_case_exact_no_tests   {'filters': (94.95, 94.78), 'files': (95.42, 95.28), 'exact': (94.24, 94.06)}
+  hide_sym_in_dir            {'filters': (95.82, 95.72), 'files': (95.82, 95.72), 'exact': (94.43, 94.29)}
+  hide_go_method_on_type     {'filters': (94.86, 94.69), 'files': (95.21, 95.06), 'exact': (94.04, 93.86)}
+  hide_or_terms              {'filters': (92.13, 91.87), 'files': (93.42, 93.2), 'exact': (91.54, 91.27)}
+G4: rate on familiar kinds (mean over kinds / pooled) and shift against the all model on same kinds
+  hide_sym_in_repo           22.55 shift +1.80 | pooled 22.14 shift +1.77
+  hide_sym_any_repo          15.62 shift -5.80 | pooled 15.43 shift -5.65
+  hide_error_string          18.65 shift -0.91 | pooled 18.10 shift -1.04
+  hide_file_named            20.84 shift -0.35 | pooled 20.59 shift -0.24
+  hide_error_not_tests       20.97 shift +2.74 | pooled 20.37 shift +2.58
+  hide_term_in_dir           21.74 shift +3.75 | pooled 21.59 shift +3.97
+  hide_case_exact_no_tests   20.61 shift -1.03 | pooled 20.21 shift -1.06
+  hide_sym_in_dir            22.31 shift +3.52 | pooled 21.81 shift +3.36
+  hide_go_method_on_type     20.25 shift +2.33 | pooled 19.86 shift +2.34
+  hide_or_terms              20.88 shift +1.62 | pooled 20.45 shift +1.65
+  mean shift 0.7670408313040803 pooled 0.7665398666244214 all rate 19.674473082196677 all pooled 19.28345626975764
+BIG accuracy pooled over all its answers / familiar {'filters': (np.float64(64.0), np.float64(70.64)), 'files': (np.float64(72.68), np.float64(76.96)), 'exact': (np.float64(48.15), np.float64(56.02))}
+STREAM average fixed rate = p*rate_K + (1-p)*familiar
+  0.1 pooled familiar 24.882 kind-mean familiar 25.23 [28.3, 14.7, 21.2, 28.2, 28.2, 22.9, 27.4, 27.3, 26.7, 23.8]
+  0.3 pooled familiar 34.535 kind-mean familiar 34.806 [40.7, 13.2, 27.5, 43.5, 43.9, 25.5, 41.7, 38.4, 40.4, 30.5]
+  0.6 pooled familiar 49.016 kind-mean familiar 49.17 [59.3, 11.0, 36.9, 66.4, 67.5, 29.5, 63.2, 54.9, 60.8, 40.6]
+BOOTSTRAP mean rise [44.37, 51.12]
+  sym_in_repo          [58.9, 84.9]
+  sym_any_repo         [-6.2, 14.7]
+  error_string         [9.2, 39.2]
+  file_named           [72.1, 88.0]
+  error_not_tests      [59.8, 76.4]
+  term_in_dir          [-1.8, 25.6]
+  case_exact_no_tests  [76.8, 92.2]
+  sym_in_dir           [24.6, 57.4]
+  go_method_on_type    [44.9, 67.4]
+  or_terms             [18.0, 48.6]
+FILTER CHECK: rows that can be rebuilt from saved searches (variant query happened to be searched)
+  sym_in_repo          repo: left out               theirs 31/50  rebuilt 0/0 
+  sym_in_repo          sym: becomes a plain word    theirs 8/50  rebuilt 0/3 
+  sym_any_repo         lang: left out               theirs 45/50  rebuilt 0/0 
+  sym_any_repo         sym: becomes a plain word    theirs 18/50  rebuilt 0/0 
+  error_string         repo: left out               theirs 46/50  rebuilt 0/0 
+  file_named           file: left out               theirs 0/50  rebuilt 0/0 
+  file_named           repo: left out               theirs 33/50  rebuilt 0/0 
+  file_named           type: left out               theirs 50/50  rebuilt 13/13 
+  error_not_tests      -file: left out              theirs 35/50  rebuilt 0/0 
+  term_in_dir          file: left out               theirs 22/50  rebuilt 0/0 
+  term_in_dir          repo: left out               theirs 50/50  rebuilt 0/0 
+  case_exact_no_tests  -file: left out              theirs 27/50  rebuilt 0/0 
+  case_exact_no_tests  case: left out               theirs 49/50  rebuilt 6/6 
+  case_exact_no_tests  repo: left out               theirs 38/50  rebuilt 0/0 
+  sym_in_dir           file: left out               theirs 30/50  rebuilt 1/5 
+  sym_in_dir           repo: left out               theirs 50/50  rebuilt 0/0 
+  sym_in_dir           sym: becomes a plain word    theirs 18/50  rebuilt 12/33 
+  go_method_on_type    repo: left out               theirs 46/50  rebuilt 0/0 
+  or_terms             file: left out               theirs 8/50  rebuilt 0/0 
+  or_terms             repo: left out               theirs 50/50  rebuilt 0/0 
+  or_terms             second name left out         theirs 4/50  rebuilt 4/44 

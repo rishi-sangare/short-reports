@@ -1,0 +1,16 @@
+largest stream difference 0.0025930869565217174
+mix 0.1 mean fixed rate theirs 0.24291089999999996 mine 0.24277337953012515 | running rate 0.2068374 fixed acc 0.8517469 running acc 0.8605655000000001
+mix 0.3 mean fixed rate theirs 0.340567 mine 0.34065193209082817 | running rate 0.2160383 fixed acc 0.7238682 running acc 0.7182341999999999
+mix 0.6 mean fixed rate theirs 0.48720700000000006 mine 0.4874697609318826 | running rate 0.22548229999999997 fixed acc 0.5320789000000001 running acc 0.4651118
+familiar subset rate (answered by big) per model [np.float64(23.92), np.float64(15.29), np.float64(16.22), np.float64(20.0), np.float64(18.75), np.float64(22.57), np.float64(18.29), np.float64(20.54), np.float64(15.12), np.float64(23.14)]
+bootstrap mean theirs [0.444132, 0.513309] mine [0.4437234634369994, 0.5111668919129356] largest per-kind end difference 0.00829572409488144
+exact comparisons (all but streams and bootstrap): (1914, 1914)
+  thresholds, rates, primary                                   compared 214 match 214 mismatch 0
+  gates                                                        compared 92 match 92 mismatch 0
+  sensitivity                                                  compared 174 match 174 mismatch 0
+  hidden minus all, leave one out, syntax                      compared 82 match 82 mismatch 0
+  hidden kind table                                            compared 1324 match 1324 mismatch 0
+  filter table                                                 compared 28 match 28 mismatch 0
+  streams by arithmetic (tolerance 0.006, theirs is random)    compared 450 match 450 mismatch 0
+MISMATCHES 0
+answers judged 13953 judged differently by my rules 0

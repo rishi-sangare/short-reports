@@ -1,0 +1,175 @@
+{
+ "note": "computed for the paper, after the run, not planned; points",
+ "wrong_and_kept_hidden_minus_seen": {
+  "mean": 30.793,
+  "lo": 8.89,
+  "hi": 52.696,
+  "n": 10
+ },
+ "accuracy_hidden_minus_seen_nine": {
+  "mean": -92.305,
+  "lo": -96.406,
+  "hi": -88.204,
+  "n": 10
+ },
+ "mean_hidden_accuracy": 1.721,
+ "mean_seen_accuracy_nine": 94.027,
+ "mean_big_accuracy": 46.327,
+ "mean_rate_hidden": 68.323,
+ "mean_rate_seen": 20.442,
+ "made_up_data": {
+  "no effect, identical models": {
+   "hidden minus all": 0.155,
+   "primary verdict": 0.015,
+   "mean change": 0.004,
+   "mean interval width": 0.063,
+   "sd between kinds, points, from the mean width": 4.4
+  },
+  "no effect, small model quirks": {
+   "hidden minus all": 0.092,
+   "primary verdict": 0.016,
+   "mean change": 0.005,
+   "mean interval width": 0.077,
+   "sd between kinds, points, from the mean width": 5.4
+  },
+  "no effect, larger model quirks": {
+   "hidden minus all": 0.028,
+   "primary verdict": 0.029,
+   "mean change": 0.006,
+   "mean interval width": 0.142,
+   "sd between kinds, points, from the mean width": 9.9
+  },
+  "small rise, kinds differ": {
+   "hidden minus all": 0.517,
+   "primary verdict": 0.594,
+   "mean change": 0.081,
+   "mean interval width": 0.148,
+   "sd between kinds, points, from the mean width": 10.3
+  },
+  "medium rise, kinds differ": {
+   "hidden minus all": 0.701,
+   "primary verdict": 0.755,
+   "mean change": 0.136,
+   "mean interval width": 0.21,
+   "sd between kinds, points, from the mean width": 14.7
+  },
+  "large rise, kinds differ": {
+   "hidden minus all": 0.847,
+   "primary verdict": 0.851,
+   "mean change": 0.259,
+   "mean interval width": 0.346,
+   "sd between kinds, points, from the mean width": 24.2
+  },
+  "small rise, larger model quirks": {
+   "hidden minus all": 0.292,
+   "primary verdict": 0.386,
+   "mean change": 0.076,
+   "mean interval width": 0.167,
+   "sd between kinds, points, from the mean width": 11.7
+  }
+ },
+ "by_rule": {
+  "filters": {
+   "right": 16,
+   "wrong": 933,
+   "wrong_kept": 299,
+   "right_escalated": 15,
+   "wrong_escalated": 634,
+   "mean_wrong_kept_share": 31.562,
+   "mean_hidden_accuracy": 1.721,
+   "mean_seen_accuracy_nine": 94.027,
+   "mean_big_accuracy": 46.327,
+   "mean_cascade_accuracy": 27.605,
+   "mean_random_same_rate_accuracy": 28.299,
+   "cascade_minus_random": {
+    "mean": -0.694,
+    "lo": -1.924,
+    "hi": 0.535,
+    "n": 10
+   }
+  },
+  "files": {
+   "right": 171,
+   "wrong": 778,
+   "wrong_kept": 236,
+   "right_escalated": 107,
+   "wrong_escalated": 542,
+   "mean_wrong_kept_share": 24.627,
+   "mean_hidden_accuracy": 18.545,
+   "mean_seen_accuracy_nine": 94.56,
+   "mean_big_accuracy": 60.937,
+   "mean_cascade_accuracy": 47.791,
+   "mean_random_same_rate_accuracy": 46.802,
+   "cascade_minus_random": {
+    "mean": 0.99,
+    "lo": -0.367,
+    "hi": 2.347,
+    "n": 10
+   }
+  },
+  "exact": {
+   "right": 3,
+   "wrong": 946,
+   "wrong_kept": 299,
+   "right_escalated": 2,
+   "wrong_escalated": 647,
+   "mean_wrong_kept_share": 31.562,
+   "mean_hidden_accuracy": 0.345,
+   "mean_seen_accuracy_nine": 93.061,
+   "mean_big_accuracy": 27.036,
+   "mean_cascade_accuracy": 14.852,
+   "mean_random_same_rate_accuracy": 16.082,
+   "cascade_minus_random": {
+    "mean": -1.23,
+    "lo": -3.251,
+    "hi": 0.791,
+    "n": 10
+   }
+  }
+ },
+ "familiar": {
+  "filters": {
+   "answers_of_the_big_model": 2565,
+   "big": 70.643,
+   "small": 95.322,
+   "cascade": 91.579
+  },
+  "files": {
+   "answers_of_the_big_model": 2565,
+   "big": 76.959,
+   "small": 95.75,
+   "cascade": 92.788
+  },
+  "exact": {
+   "answers_of_the_big_model": 2565,
+   "big": 56.023,
+   "small": 94.581,
+   "cascade": 88.499
+  }
+ },
+ "rate_of_sym_any_repo_under_the_nine": [
+  2.0,
+  3.0,
+  3.0,
+  5.0,
+  7.0,
+  10.0,
+  11.0,
+  15.0,
+  16.0
+ ],
+ "kinds_over_20_and_over_50_when_hidden": [
+  9,
+  7
+ ],
+ "big_answers_with_the_filter": {
+  "file_named type:": 0,
+  "case_exact_no_tests case:": 0
+ },
+ "mean_cascade_accuracy_without_the_bare_bar_answer": 27.503,
+ "test_requests_already_answered_by_pilot_models": {
+  "all": 146,
+  "or_terms": 98,
+  "other_kinds": 48
+ }
+}

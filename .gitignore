@@ -4,6 +4,8 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 data/
+!cascade-shift/data/
+cascade-shift/data/train/
 index/
 models/
 repos/
@@ -18,3 +20,5 @@ text/
 *.safetensors
 *.parquet
 gpu.lock
+cascade-shift/raw/zoekt.log
+*.part

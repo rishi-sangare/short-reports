@@ -1,0 +1,12 @@
+{
+ "G2": {
+  "n": 64,
+  "same": 64,
+  "pass": true
+ },
+ "G3": {
+  "model": "all",
+  "same_files_accuracy": 0.941,
+  "pass": true
+ }
+}

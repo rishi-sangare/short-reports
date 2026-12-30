@@ -1,0 +1,13 @@
+{
+ "seconds": 102.4,
+ "dtype": "float32",
+ "batch": 32,
+ "decoding": "greedy",
+ "versions": {
+  "python": "3.12.14",
+  "macos": "27.0.1",
+  "mlx": "0.33.0",
+  "mlx_lm": "0.32.2",
+  "transformers": "5.27.1"
+ }
+}

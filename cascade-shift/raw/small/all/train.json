@@ -1,0 +1,17 @@
+{
+ "fold": "all",
+ "seed": 6,
+ "iters": 500,
+ "seconds": 390.9,
+ "adapter_sha256": "95653e663b770a1f27ff8e7b2ce843140244ef5b92574231f2303fc2548bda03",
+ "model": "mlx-community/Qwen2.5-Coder-1.5B-Instruct-bf16",
+ "model_revision": "7bbfcac4ac726229801bc0fa6eac1abaf1918f93",
+ "versions": {
+  "python": "3.12.14",
+  "macos": "27.0.1",
+  "mlx": "0.33.0",
+  "mlx_lm": "0.32.2",
+  "transformers": "5.27.1"
+ },
+ "finished": "2026-12-30T11:15:56+0530"
+}

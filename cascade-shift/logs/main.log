@@ -1,0 +1,307 @@
+run_main.sh started Wed Dec 30 11:09:25 IST 2026
+[gpu] waited 0s
+[11:09:25 +  0.0m] data matches the manifest
+[11:09:25 +  0.0m] train all
+         1    [1mval[0m [1m2.623[0m    8.52s
+       250    [1mval[0m [1m0.051[0m    8.47s
+       500    [1mval[0m [1m0.023[0m    8.16s
+  all valid batch 1/9  2s
+  all valid batch 6/9  9s
+  all valid batch 9/9  13s
+  all test batch 1/30  1s
+  all test batch 6/30  8s
+  all test batch 11/30  49s
+  all test batch 16/30  62s
+  all test batch 21/30  82s
+  all test batch 26/30  110s
+  all test batch 30/30  138s
+[11:18:31 +  9.1m] small model all done (1/1)
+[11:18:31 +  9.1m] finished small
+[gpu] ran 546s, exit 0
+[gpu] waited 0s
+[11:18:31 +  0.0m] data matches the manifest
+  repeat batch 1/2  1s
+  repeat batch 2/2  3s
+[11:18:37 +  0.1m] finished repeat
+[gpu] ran 6s, exit 0
+[11:18:37 +  0.0m] data matches the manifest
+2577 queries, 27s, unstable 0, incomplete 0, invalid 3, gold finding at least one file: 2501/2501
+[11:19:04 +  0.5m] finished score
+gate G2: pass  {'n': 64, 'same': 64}
+gate G3: pass  {'model': 'all', 'same_files_accuracy': 0.941}
+[gpu] waited 0s
+[11:19:05 +  0.0m] data matches the manifest
+[11:19:05 +  0.0m] train hide_sym_in_repo
+         1    [1mval[0m [1m2.623[0m    8.15s
+       250    [1mval[0m [1m0.022[0m    8.55s
+       500    [1mval[0m [1m0.028[0m    8.57s
+  hide_sym_in_repo valid batch 1/9  1s
+  hide_sym_in_repo valid batch 6/9  26s
+  hide_sym_in_repo valid batch 9/9  31s
+  hide_sym_in_repo test batch 1/30  2s
+  hide_sym_in_repo test batch 6/30  11s
+  hide_sym_in_repo test batch 11/30  52s
+  hide_sym_in_repo test batch 16/30  61s
+  hide_sym_in_repo test batch 21/30  90s
+  hide_sym_in_repo test batch 26/30  114s
+  hide_sym_in_repo test batch 30/30  134s
+[11:28:37 +  9.5m] small model hide_sym_in_repo done (1/1)
+[11:28:37 +  9.5m] finished small
+[gpu] ran 572s, exit 0
+[gpu] waited 0s
+[11:28:37 +  0.0m] data matches the manifest
+[11:28:37 +  0.0m] train hide_sym_any_repo
+         1    [1mval[0m [1m2.607[0m    8.19s
+       250    [1mval[0m [1m0.033[0m    8.88s
+       500    [1mval[0m [1m0.023[0m    8.62s
+  hide_sym_any_repo valid batch 1/9  1s
+  hide_sym_any_repo valid batch 6/9  9s
+  hide_sym_any_repo valid batch 9/9  14s
+  hide_sym_any_repo test batch 1/30  1s
+  hide_sym_any_repo test batch 6/30  12s
+  hide_sym_any_repo test batch 11/30  48s
+  hide_sym_any_repo test batch 16/30  58s
+  hide_sym_any_repo test batch 21/30  74s
+  hide_sym_any_repo test batch 26/30  98s
+  hide_sym_any_repo test batch 30/30  119s
+[11:37:30 +  8.9m] small model hide_sym_any_repo done (1/1)
+[11:37:30 +  8.9m] finished small
+[gpu] ran 534s, exit 0
+[gpu] waited 0s
+[11:37:31 +  0.0m] data matches the manifest
+[11:37:31 +  0.0m] train hide_error_string
+    Loading configuration file [path]
+    │  [1mdata/train/hide_error_string[0m
+         1    [1mval[0m [1m2.647[0m    8.18s
+       250    [1mval[0m [1m0.026[0m    8.61s
+       500    [1mval[0m [1m0.023[0m    8.65s
+  hide_error_string valid batch 1/9  1s
+  hide_error_string valid batch 6/9  13s
+  hide_error_string valid batch 9/9  17s
+  hide_error_string test batch 1/30  1s
+  hide_error_string test batch 6/30  8s
+  hide_error_string test batch 11/30  39s
+  hide_error_string test batch 16/30  49s
+  hide_error_string test batch 21/30  79s
+  hide_error_string test batch 26/30  102s
+  hide_error_string test batch 30/30  123s
+[11:46:28 +  9.0m] small model hide_error_string done (1/1)
+[11:46:28 +  9.0m] finished small
+[gpu] ran 537s, exit 0
+[gpu] waited 0s
+[11:46:28 +  0.0m] data matches the manifest
+[11:46:28 +  0.0m] train hide_file_named
+         1    [1mval[0m [1m2.628[0m    8.35s
+       250    [1mval[0m [1m0.035[0m    9.76s
+       500    [1mval[0m [1m0.028[0m    9.60s
+  hide_file_named valid batch 1/9  1s
+  hide_file_named valid batch 6/9  9s
+  hide_file_named valid batch 9/9  14s
+  hide_file_named test batch 1/30  1s
+  hide_file_named test batch 6/30  9s
+  hide_file_named test batch 11/30  46s
+  hide_file_named test batch 16/30  54s
+  hide_file_named test batch 21/30  90s
+  hide_file_named test batch 26/30  123s
+  hide_file_named test batch 30/30  146s
+[11:56:25 +  9.9m] small model hide_file_named done (1/1)
+[11:56:25 +  9.9m] finished small
+[gpu] ran 597s, exit 0
+[gpu] waited 0s
+[11:56:25 +  0.0m] data matches the manifest
+[11:56:25 +  0.0m] train hide_error_not_tests
+    Loading configuration file [path]
+    │  [1mdata/train/hide_error_not_tests[0m
+         1    [1mval[0m [1m2.695[0m    8.53s
+       250    [1mval[0m [1m0.039[0m    9.48s
+       500    [1mval[0m [1m0.021[0m    9.70s
+  hide_error_not_tests valid batch 1/9  1s
+  hide_error_not_tests valid batch 6/9  10s
+  hide_error_not_tests valid batch 9/9  14s
+  hide_error_not_tests test batch 1/30  1s
+  hide_error_not_tests test batch 6/30  9s
+  hide_error_not_tests test batch 11/30  71s
+  hide_error_not_tests test batch 16/30  96s
+  hide_error_not_tests test batch 21/30  122s
+  hide_error_not_tests test batch 26/30  144s
+  hide_error_not_tests test batch 30/30  166s
+[12:06:44 + 10.3m] small model hide_error_not_tests done (1/1)
+[12:06:44 + 10.3m] finished small
+[gpu] ran 619s, exit 0
+[gpu] waited 0s
+[12:06:44 +  0.0m] data matches the manifest
+[12:06:44 +  0.0m] train hide_term_in_dir
+         1    [1mval[0m [1m2.593[0m    8.37s
+       250    [1mval[0m [1m0.032[0m    9.30s
+       500    [1mval[0m [1m0.024[0m    9.42s
+  hide_term_in_dir valid batch 1/9  1s
+  hide_term_in_dir valid batch 6/9  21s
+  hide_term_in_dir valid batch 9/9  26s
+  hide_term_in_dir test batch 1/30  1s
+  hide_term_in_dir test batch 6/30  8s
+  hide_term_in_dir test batch 11/30  51s
+  hide_term_in_dir test batch 16/30  58s
+  hide_term_in_dir test batch 21/30  79s
+  hide_term_in_dir test batch 26/30  108s
+  hide_term_in_dir test batch 30/30  130s
+[12:16:28 +  9.7m] small model hide_term_in_dir done (1/1)
+[12:16:28 +  9.7m] finished small
+[gpu] ran 584s, exit 0
+[gpu] waited 0s
+[12:16:28 +  0.0m] data matches the manifest
+[12:16:28 +  0.0m] train hide_case_exact_no_tests
+         1    [1mval[0m [1m2.686[0m    8.50s
+       250    [1mval[0m [1m0.029[0m    9.12s
+       500    [1mval[0m [1m0.026[0m    9.28s
+  hide_case_exact_no_tests valid batch 1/9  1s
+  hide_case_exact_no_tests valid batch 6/9  11s
+  hide_case_exact_no_tests valid batch 9/9  16s
+  hide_case_exact_no_tests test batch 1/30  1s
+  hide_case_exact_no_tests test batch 6/30  9s
+  hide_case_exact_no_tests test batch 11/30  41s
+  hide_case_exact_no_tests test batch 16/30  50s
+  hide_case_exact_no_tests test batch 21/30  73s
+  hide_case_exact_no_tests test batch 26/30  90s
+  hide_case_exact_no_tests test batch 30/30  104s
+[12:25:35 +  9.1m] small model hide_case_exact_no_tests done (1/1)
+[12:25:35 +  9.1m] finished small
+[gpu] ran 548s, exit 0
+[gpu] waited 0s
+[12:25:36 +  0.0m] data matches the manifest
+[12:25:36 +  0.0m] train hide_sym_in_dir
+         1    [1mval[0m [1m2.639[0m    8.72s
+       250    [1mval[0m [1m0.027[0m    9.03s
+       500    [1mval[0m [1m0.017[0m    9.03s
+  hide_sym_in_dir valid batch 1/9  1s
+  hide_sym_in_dir valid batch 6/9  13s
+  hide_sym_in_dir valid batch 9/9  17s
+  hide_sym_in_dir test batch 1/30  1s
+  hide_sym_in_dir test batch 6/30  9s
+  hide_sym_in_dir test batch 11/30  47s
+  hide_sym_in_dir test batch 16/30  56s
+  hide_sym_in_dir test batch 21/30  71s
+  hide_sym_in_dir test batch 26/30  89s
+  hide_sym_in_dir test batch 30/30  110s
+[12:34:44 +  9.1m] small model hide_sym_in_dir done (1/1)
+[12:34:44 +  9.1m] finished small
+[gpu] ran 549s, exit 0
+[gpu] waited 0s
+[12:34:44 +  0.0m] data matches the manifest
+[12:34:44 +  0.0m] train hide_go_method_on_type
+         1    [1mval[0m [1m2.579[0m    8.31s
+       250    [1mval[0m [1m0.032[0m    9.42s
+       500    [1mval[0m [1m0.025[0m    9.09s
+  hide_go_method_on_type valid batch 1/9  1s
+  hide_go_method_on_type valid batch 6/9  13s
+  hide_go_method_on_type valid batch 9/9  17s
+  hide_go_method_on_type test batch 1/30  1s
+  hide_go_method_on_type test batch 6/30  7s
+  hide_go_method_on_type test batch 11/30  42s
+  hide_go_method_on_type test batch 16/30  51s
+  hide_go_method_on_type test batch 21/30  66s
+  hide_go_method_on_type test batch 26/30  77s
+  hide_go_method_on_type test batch 30/30  84s
+[12:43:24 +  8.7m] small model hide_go_method_on_type done (1/1)
+[12:43:24 +  8.7m] finished small
+[gpu] ran 520s, exit 0
+[gpu] waited 0s
+[12:43:24 +  0.0m] data matches the manifest
+[12:43:24 +  0.0m] train hide_or_terms
+         1    [1mval[0m [1m2.654[0m    8.41s
+       250    [1mval[0m [1m0.035[0m    9.25s
+       500    [1mval[0m [1m0.032[0m    8.89s
+  hide_or_terms valid batch 1/9  4s
+  hide_or_terms valid batch 6/9  16s
+  hide_or_terms valid batch 9/9  21s
+  hide_or_terms test batch 1/30  1s
+  hide_or_terms test batch 6/30  14s
+  hide_or_terms test batch 11/30  38s
+  hide_or_terms test batch 16/30  47s
+  hide_or_terms test batch 21/30  59s
+  hide_or_terms test batch 26/30  94s
+  hide_or_terms test batch 30/30  113s
+[12:52:32 +  9.1m] small model hide_or_terms done (1/1)
+[12:52:32 +  9.1m] finished small
+[gpu] ran 547s, exit 0
+[gpu] waited 0s
+[12:52:32 +  0.0m] data matches the manifest
+  big hide_sym_in_repo batch 1/23  1s
+  big hide_sym_in_repo batch 6/23  6s
+  big hide_sym_in_repo batch 11/23  10s
+  big hide_sym_in_repo batch 16/23  15s
+  big hide_sym_in_repo batch 21/23  19s
+  big hide_sym_in_repo batch 23/23  20s
+[12:52:54 +  0.4m] big hide_sym_in_repo done
+  big hide_sym_any_repo batch 1/23  2s
+  big hide_sym_any_repo batch 6/23  8s
+  big hide_sym_any_repo batch 11/23  13s
+  big hide_sym_any_repo batch 16/23  20s
+  big hide_sym_any_repo batch 21/23  25s
+  big hide_sym_any_repo batch 23/23  27s
+[12:53:21 +  0.8m] big hide_sym_any_repo done
+  big hide_error_string batch 1/22  1s
+  big hide_error_string batch 6/22  6s
+  big hide_error_string batch 11/22  11s
+  big hide_error_string batch 16/22  16s
+  big hide_error_string batch 21/22  21s
+  big hide_error_string batch 22/22  22s
+[12:53:43 +  1.2m] big hide_error_string done
+  big hide_file_named batch 1/23  1s
+  big hide_file_named batch 6/23  6s
+  big hide_file_named batch 11/23  12s
+  big hide_file_named batch 16/23  16s
+  big hide_file_named batch 21/23  21s
+  big hide_file_named batch 23/23  22s
+[12:54:05 +  1.6m] big hide_file_named done
+  big hide_error_not_tests batch 1/22  1s
+  big hide_error_not_tests batch 6/22  7s
+  big hide_error_not_tests batch 11/22  13s
+  big hide_error_not_tests batch 16/22  18s
+  big hide_error_not_tests batch 21/22  25s
+  big hide_error_not_tests batch 22/22  26s
+[12:54:31 +  2.0m] big hide_error_not_tests done
+  big hide_term_in_dir batch 1/22  3s
+  big hide_term_in_dir batch 6/22  8s
+  big hide_term_in_dir batch 11/22  14s
+  big hide_term_in_dir batch 16/22  19s
+  big hide_term_in_dir batch 21/22  25s
+  big hide_term_in_dir batch 22/22  27s
+[12:54:59 +  2.4m] big hide_term_in_dir done
+  big hide_case_exact_no_tests batch 1/23  2s
+  big hide_case_exact_no_tests batch 6/23  8s
+  big hide_case_exact_no_tests batch 11/23  14s
+  big hide_case_exact_no_tests batch 16/23  20s
+  big hide_case_exact_no_tests batch 21/23  25s
+  big hide_case_exact_no_tests batch 23/23  27s
+[12:55:25 +  2.9m] big hide_case_exact_no_tests done
+  big hide_sym_in_dir batch 1/22  2s
+  big hide_sym_in_dir batch 6/22  7s
+  big hide_sym_in_dir batch 11/22  13s
+  big hide_sym_in_dir batch 16/22  20s
+  big hide_sym_in_dir batch 21/22  26s
+  big hide_sym_in_dir batch 22/22  27s
+[12:55:52 +  3.3m] big hide_sym_in_dir done
+  big hide_go_method_on_type batch 1/22  3s
+  big hide_go_method_on_type batch 6/22  9s
+  big hide_go_method_on_type batch 11/22  16s
+  big hide_go_method_on_type batch 16/22  21s
+  big hide_go_method_on_type batch 21/22  27s
+  big hide_go_method_on_type batch 22/22  31s
+[12:56:24 +  3.9m] big hide_go_method_on_type done
+  big hide_or_terms batch 1/23  2s
+  big hide_or_terms batch 6/23  9s
+  big hide_or_terms batch 11/23  16s
+  big hide_or_terms batch 16/23  23s
+  big hide_or_terms batch 21/23  29s
+  big hide_or_terms batch 23/23  32s
+[12:56:56 +  4.4m] big hide_or_terms done
+[12:56:56 +  4.4m] finished big
+[gpu] ran 265s, exit 0
+[12:56:57 +  0.0m] data matches the manifest
+4668 queries, 38s, unstable 0, incomplete 0, invalid 65, gold finding at least one file: 2501/2501
+[12:57:35 +  0.6m] finished score
+gate G1: pass  {'missing': []}
+gate G5: pass  {'queries': 4668, 'unstable': 0, 'incomplete': 0}
+primary: +0.479 (95% CI +0.263 to +0.694), sign-flip p 0.0039, verdict: rise
+gates: {'G1_complete': True, 'G2_repeatable': True, 'G3_small_model_works': True, 'G4_familiar_rate_steady': True, 'G5_search_stable': True}
+run_main.sh finished Wed Dec 30 12:58:16 IST 2026

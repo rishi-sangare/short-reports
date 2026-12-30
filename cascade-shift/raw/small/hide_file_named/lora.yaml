@@ -1,0 +1,25 @@
+{
+ "model": "mlx-community/Qwen2.5-Coder-1.5B-Instruct-bf16",
+ "train": true,
+ "data": "data/train/hide_file_named",
+ "adapter_path": "adapters/hide_file_named",
+ "fine_tune_type": "lora",
+ "mask_prompt": true,
+ "num_layers": 16,
+ "lora_parameters": {
+  "rank": 16,
+  "scale": 20.0,
+  "dropout": 0.05
+ },
+ "batch_size": 8,
+ "iters": 500,
+ "learning_rate": 0.0001,
+ "optimizer": "adamw",
+ "steps_per_report": 25,
+ "steps_per_eval": 250,
+ "val_batches": 25,
+ "save_every": 500,
+ "max_seq_length": 768,
+ "grad_checkpoint": true,
+ "seed": 6
+}

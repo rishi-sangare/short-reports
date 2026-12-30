@@ -1,0 +1,19 @@
+  sym_in_repo          wrong and kept  16, of these no file found or invalid 2
+  sym_any_repo         wrong and kept  92, of these no file found or invalid 91
+  error_string         wrong and kept  43, of these no file found or invalid 2
+  file_named           wrong and kept   3, of these no file found or invalid 1
+  error_not_tests      wrong and kept   1, of these no file found or invalid 1
+  term_in_dir          wrong and kept  60, of these no file found or invalid 1
+  case_exact_no_tests  wrong and kept   8, of these no file found or invalid 2
+  sym_in_dir           wrong and kept  20, of these no file found or invalid 0
+  go_method_on_type    wrong and kept  11, of these no file found or invalid 6
+  or_terms             wrong and kept  45, of these no file found or invalid 0
+sum 299 no file 106 | kinds with 0 files when the model is right by files rule: 0 by construction
+right answers seen by nine models with 0 files: impossible, all references find files
+own-threshold accuracy below plain cascade (filters): [('sym_in_repo', 18.0, 80.0), ('error_string', 17.2, 36.8), ('error_not_tests', 18.9, 42.1), ('term_in_dir', 1.1, 3.3), ('sym_in_dir', 10.3, 62.1), ('go_method_on_type', 4.3, 18.3), ('or_terms', 12.2, 27.6)]
+running rate min/max 0.194977 0.242028 error_not_tests
+fixed rate min/max 0.108926 0.66769
+streams where running beats fixed accuracy (filters) [(0.1, 8), (0.3, 6), (0.6, 3)]
+files-rule AUROC when hidden [('sym_in_repo', 0.658), ('error_string', 0.709), ('file_named', 0.721), ('term_in_dir', 0.531), ('case_exact_no_tests', 0.757), ('sym_in_dir', 0.472), ('go_method_on_type', 0.563)] mean 0.6303139935109808
+files-rule AUROC on the kinds each hide model saw 0.8666587202256789 0.9560422282120395 0.9235302072610342
+main-rule same 0.8789974356853337 0.9558901918976546 0.9243148866449641

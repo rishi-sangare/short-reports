@@ -1,0 +1,29 @@
+{
+ "what": "SHA-256 of the files in the author's private git commit 3432f56, made before the main run. Written by the export script from that commit.",
+ "commit_date": "2026-12-30 08:22:20 +0530",
+ "sha256": {
+  "PROTOCOL.md": "69dc68fe0c2c4781dded755dc3fe69a8f2bd5257f6cab9c5016788fa9709da03",
+  "REVIEW-LOG.md": "6621df70843b9563bc6a20dfe29e17f22ea9cc5483a3ce7cd2f45206d5d02fe6",
+  "code/analyze.py": "88b42578b30281ff319446ad6312ae7e847c1a2b3ab0daf7c39de7affc4a2ef3",
+  "code/build_data.py": "e6052c070544e89ea5d5e87825c0e21d21e8343980449a17ecba6eaf78421515",
+  "code/common.py": "d45ffd5b1628176276206b20e1767c662d258f5141e456945411a10589d3207e",
+  "code/gate.py": "e8357806e4729208cd7884ac7392d9013488e5524ba76fd1f5696a3bb946df77",
+  "code/generate.py": "0bbf29470c257b106261f701249932ea52230d3979d7d0aa3cb3158cee77907f",
+  "code/run.py": "9e9fde6ae7f54cdbb1508566daeb46fcc745834f22bc3c900ac9abbe731142bf",
+  "code/score.py": "2ffd73a00b447bdae87b8d8104c31853ccba7adb091b6ab3360b97464729ee6b",
+  "data/big_requests.json": "b10a7bd625c9342cfe6673efed2c926bd2a85c9078805ca9282074073effcac6",
+  "data/items.jsonl": "9000b3ebf063c7048102f526a60e3c3ce975baac0274324c06ae64af179eb0fb",
+  "data/kinds.json": "5411efc7ed5f921f00d8a672da119c22fe14a9a2c519d9fc253ebd053f45ca5a",
+  "data/manifest.json": "3afd6ff9c84374c2126ce630d3a38d0c71e1206f9b973a663501bd841506dfd7",
+  "data/shots.json": "9f4b5ee2d3b81fcf3a386ec449d30761128b3fb09e35842a199555f3502a0aea",
+  "data/source/old_lora.yaml": "533d0ee5a990a2e231f9e759a23a2b5bb3143860e05d2976f330679453e1c903",
+  "data/source/old_split.jsonl": "8da2a3be5197c46818467e7a3c126a199e22dcde9e7cf7e05029d57b92ac42eb",
+  "data/test.jsonl": "08fa0d9fe184f6b8de12b4129013f982d27d0d12125042fe2d8bec0924c82b75",
+  "data/valid.jsonl": "392b0807c054b42e51f76857fd94baadd13f27fc90cc4055efd7546a81840984",
+  "run_main.sh": "2831d52219a75f383ca985c19c50d79739d3d74ad5bf6b0a567018bf1c5140c3",
+  "tests/smoke.py": "ce8497bb46a63335665083236fa64c2a405561c34b936671992c51c77c2caa74",
+  "tests/smoke_main.py": "60ca343613c70e281ad77598cf6f6db614b6f1109ed6eae65c8e070b9d299a03",
+  "tests/test_analyze.py": "fafd85a9cb646e3e78549840afab8fa0b0e11ad966436c5e20408c6026507532",
+  "tests/test_pipeline.py": "c3dec984b3eb8b20eba8fe20c7fe3544c06715e3017aeafbec7b934b29ee3499"
+ }
+}

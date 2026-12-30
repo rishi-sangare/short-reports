@@ -1,0 +1,59 @@
+Per hidden kind, main rule: wrong; wrong and kept (not escalated); share of all; share of the wrong
+  sym_in_repo          {'n': 100, 'right': 0, 'right_kept': 0, 'wrong': 100, 'wrong_kept': 16, 'share_of_requests': 16.0, 'share_of_wrong': 16.0, 'same_measure_when_seen_nine': 0.2, 'escalated_big_wrong': 4, 'delivered_wrong': 20.0}
+  sym_any_repo         {'n': 100, 'right': 0, 'right_kept': 0, 'wrong': 100, 'wrong_kept': 92, 'share_of_requests': 92.0, 'share_of_wrong': 92.0, 'same_measure_when_seen_nine': 0.1, 'escalated_big_wrong': 2, 'delivered_wrong': 94.0}
+  error_string         {'n': 87, 'right': 3, 'right_kept': 1, 'wrong': 84, 'wrong_kept': 43, 'share_of_requests': 49.4, 'share_of_wrong': 51.2, 'same_measure_when_seen_nine': 0.8, 'escalated_big_wrong': 12, 'delivered_wrong': 63.2}
+  file_named           {'n': 99, 'right': 0, 'right_kept': 0, 'wrong': 99, 'wrong_kept': 3, 'share_of_requests': 3.0, 'share_of_wrong': 3.0, 'same_measure_when_seen_nine': 0.4, 'escalated_big_wrong': 96, 'delivered_wrong': 100.0}
+  error_not_tests      {'n': 95, 'right': 8, 'right_kept': 0, 'wrong': 87, 'wrong_kept': 1, 'share_of_requests': 1.1, 'share_of_wrong': 1.1, 'same_measure_when_seen_nine': 0.6, 'escalated_big_wrong': 54, 'delivered_wrong': 57.9}
+  term_in_dir          {'n': 92, 'right': 2, 'right_kept': 0, 'wrong': 90, 'wrong_kept': 60, 'share_of_requests': 65.2, 'share_of_wrong': 66.7, 'same_measure_when_seen_nine': 0.6, 'escalated_big_wrong': 29, 'delivered_wrong': 96.7}
+  case_exact_no_tests  {'n': 98, 'right': 0, 'right_kept': 0, 'wrong': 98, 'wrong_kept': 8, 'share_of_requests': 8.2, 'share_of_wrong': 8.2, 'same_measure_when_seen_nine': 1.6, 'escalated_big_wrong': 90, 'delivered_wrong': 100.0}
+  sym_in_dir           {'n': 87, 'right': 0, 'right_kept': 0, 'wrong': 87, 'wrong_kept': 20, 'share_of_requests': 23.0, 'share_of_wrong': 23.0, 'same_measure_when_seen_nine': 2.4, 'escalated_big_wrong': 13, 'delivered_wrong': 37.9}
+  go_method_on_type    {'n': 93, 'right': 2, 'right_kept': 0, 'wrong': 91, 'wrong_kept': 11, 'share_of_requests': 11.8, 'share_of_wrong': 12.1, 'same_measure_when_seen_nine': 0.7, 'escalated_big_wrong': 65, 'delivered_wrong': 81.7}
+  or_terms             {'n': 98, 'right': 1, 'right_kept': 0, 'wrong': 97, 'wrong_kept': 45, 'share_of_requests': 45.9, 'share_of_wrong': 46.4, 'same_measure_when_seen_nine': 0.2, 'escalated_big_wrong': 26, 'delivered_wrong': 72.4}
+{'note': 'computed after the run, not planned', 'right_total': 16, 'n_total': 949, 'mean_share_of_requests': 0.3156237086593551, 'mean_share_of_wrong': 0.3196683068932828, 'pooled_share_of_wrong': 0.3204715969989282, 'wrong_total': 933, 'wrong_kept_total': 299, 'mean_same_measure_when_seen': 0.00769468002702392}
+syntax mark {'new': 0.5173401042832687, 'shared': 0.4402833495532935, 'new_values': {'sym_any_repo': 0.0, 'file_named': 0.8092031425364759, 'case_exact_no_tests': 0.854875283446712, 'go_method_on_type': 0.5722819593787336, 'or_terms': 0.3503401360544218}, 'shared_values': {'sym_in_repo': 0.7422222222222222, 'error_string': 0.21711366538952742, 'error_not_tests': 0.6830409356725146, 'term_in_dir': 0.11714975845410625, 'sym_in_dir': 0.441890166028097}} permutation p of the difference (252 splits) 0.6904761904761905
+--- hide_sym_any_repo
+   91 ('lang:go', 'sym:X repo:^go$', 'kept')
+   7 ('lang:go', 'sym:X repo:^go$', 'escalated')
+   1 ('lang:go', 'other: "func \\\\(\\\\w+ \\\\*?FakeSchedulingV1beta1\\\\) FakeSchedulingV1beta1\\\\(" repo:^go$', 'escalated')
+   1 ('lang:go', 'sym:X repo:^other$ ^hugo$', 'kept')
+   median lowest token prob 0.9934327235887831 cut-off as prob 0.9323016322036181 zero files 99 gold langs Counter({'lang:go': 100})
+how the same requests look in the pilot repo list? repo:^go$ is not one of the 12 repositories
+--- the 16 right answers on hidden kinds (main rule)
+   error_string-0184#1 | gold "invalid refreshable credential expiration timestamp" repo:^cli$ | pred "invalid refreshable credential expiration timestamp" repo:^cli$ | ESC
+   error_string-0054#0 | gold "too many arguments" repo:^hugo$ | pred "too many arguments" repo:^hugo$ | kept
+   error_string-0260#0 | gold "obj cannot be nil" repo:^kubernetes$ | pred "obj cannot be nil" repo:^kubernetes$ | ESC
+   error_not_tests-0226#1 | gold "loaded illegal policy with 0 rules" -file:_test\.go$ | pred "loaded illegal policy with 0 rules" repo:^kubernetes$ -file:_test\.go$ | ESC
+   error_not_tests-0041#1 | gold "resource not found, please check the URL" -file:_test\.go$ | pred "resource not found, please check the URL" repo:^cli$ -file:_test\.go$ | ESC
+   error_not_tests-0168#1 | gold "terminal capability probe failed" -file:_test\.go$ | pred "terminal capability probe failed" repo:^cli$ -file:_test\.go$ | ESC
+   error_not_tests-0005#0 | gold "kubelet-start phase invoked with an invalid data struct" -file:_test\.go$ | pred "kubelet-start phase invoked with an invalid data struct" repo:^kubernetes$ -file:_test\.go$ | ESC
+   error_not_tests-0204#1 | gold "invalid object to validate" -file:_test\.go$ | pred "invalid object to validate" repo:^kubernetes$ -file:_test\.go$ | ESC
+   error_not_tests-0107#1 | gold "env config file cannot be a directory" -file:_test\.go$ | pred "env config file cannot be a directory" repo:^kubernetes$ -file:_test\.go$ | ESC
+   error_not_tests-0223#0 | gold "Operating System Not Supported" -file:_test\.go$ | pred "Operating System Not Supported" repo:^kubernetes$ -file:_test\.go$ | ESC
+   error_not_tests-0142#0 | gold "old recycler pod found, will retry later" -file:_test\.go$ | pred "old recycler pod found, will retry later" repo:^kubernetes$ -file:_test\.go$ | ESC
+   term_in_dir-0282#0 | gold WarningsOnUpdate file:^pkg/registry/ repo:^kubernetes$ | pred "WarningsOnUpdate" file:^pkg/registry/ repo:^kubernetes$ | ESC
+   term_in_dir-0282#1 | gold WarningsOnUpdate file:^pkg/registry/ repo:^kubernetes$ | pred "WarningsOnUpdate" file:^pkg/registry/ repo:^kubernetes$ | ESC
+   go_method_on_type-0178#0 | gold "func \\(\\w+ \\*?namespacedResourcesDeleter\\) deleteAllContentForGroupVersionResource\\(" repo:^kubernetes$ | pred deleteAllContentForGroupVersionResource namespacedResourcesDeleter repo:^kubernetes$ | ESC
+   go_method_on_type-0086#0 | gold "func \\(\\w+ \\*?Registerables\\) Append\\(" repo:^kubernetes$ | pred sym:Append Registerables repo:^kubernetes$ | ESC
+   or_terms-0192#0 | gold (cmpFunc or narrowestHint) file:^pkg/kubelet/ repo:^kubernetes$ | pred cmpFunc or narrowestHint file:^pkg/kubelet/ repo:^kubernetes$ | ESC
+--- big model on kinds it had no example of: most common shapes for file_named and case_exact
+   file_named-0105#1 type:file file:topology\.go$ repo:^kubernetes$ => file:^topology\.go$ repo:^kubernetes$
+   file_named-0083#1 type:file file:labels_common\.go$ repo:^prometheus$ => file:labels_common\.go repo:^prometheus$
+   file_named-0010#1 type:file file:server\.go$ repo:^grpc-go$ => file:^server\.go$ repo:^grpc-go$
+   file_named-0107#1 type:file file:ooo_head_read\.go$ repo:^prometheus$ => file:^ooo_head_read\.go$ repo:^prometheus$
+   has type: 0 case: 0
+   case_exact_no_tests-0015#0 case:yes EventsGetter repo:^kubernetes$ -file:_test\.go$ => "EventsGetter$" -file:_test\.go$ repo:^kubernetes$
+   case_exact_no_tests-0015#1 case:yes EventsGetter repo:^kubernetes$ -file:_test\.go$ => "EventsGetter$" -file:_test\.go$ repo:^kubernetes$
+   case_exact_no_tests-0261#1 case:yes ErrExtensionExecutableNotFound repo:^cli$ -file:_test\.go$ => "ErrExtensionExecutableNotFound" -file:_test\.go$ repo:^cli$
+   case_exact_no_tests-0069#1 case:yes FakeAdmissionregistrationV1 repo:^kubernetes$ -file:_test\.go$ => "FakeAdmissionregistrationV1" -file:_test\.go$ repo:^kubernetes$
+   has type: 0 case: 0
+--- are the kinds the hidden answers turn into: share of hidden answers whose filter set equals that of another kind
+   sym_in_repo [('error_string / go_method_on_type', 56), ('sym_any_repo', 41), ('none', 2), ('term_in_dir / or_terms', 1)]
+   sym_any_repo [('sym_in_repo', 99), ('error_string / go_method_on_type', 1)]
+   error_string [('error_not_tests', 74), ('go_method_on_type', 10), ('none', 3)]
+   file_named [('term_in_dir / or_terms', 68), ('error_string / go_method_on_type', 28), ('none', 3)]
+   error_not_tests [('error_string / go_method_on_type', 46), ('none', 46), ('term_in_dir / or_terms', 3)]
+   term_in_dir [('sym_in_dir', 83), ('error_string / go_method_on_type', 5), ('or_terms', 2), ('sym_in_repo', 1)]
+   case_exact_no_tests [('error_not_tests', 81), ('error_string / go_method_on_type', 15), ('none', 2)]
+   sym_in_dir [('term_in_dir / or_terms', 87)]
+   go_method_on_type [('term_in_dir / or_terms', 34), ('sym_in_repo', 27), ('error_string', 26), ('sym_in_dir', 5)]
+   or_terms [('term_in_dir', 92), ('sym_in_dir', 4), ('none', 2)]

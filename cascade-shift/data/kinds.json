@@ -1,0 +1,109 @@
+{
+ "sym_in_repo": {
+  "syntax": [
+   "repo:",
+   "sym:"
+  ],
+  "syntax_no_other_kind_has": [],
+  "new_syntax": false,
+  "example": "sym:Less repo:^kubernetes$"
+ },
+ "sym_any_repo": {
+  "syntax": [
+   "lang:",
+   "sym:"
+  ],
+  "syntax_no_other_kind_has": [
+   "lang:"
+  ],
+  "new_syntax": true,
+  "example": "lang:go sym:bootstrapWALFromSnapshot"
+ },
+ "error_string": {
+  "syntax": [
+   "\"text\"",
+   "repo:"
+  ],
+  "syntax_no_other_kind_has": [],
+  "new_syntax": false,
+  "example": "\"histogram counter reset\" repo:^prometheus$"
+ },
+ "file_named": {
+  "syntax": [
+   "file:name$",
+   "repo:",
+   "type:file"
+  ],
+  "syntax_no_other_kind_has": [
+   "file:name$",
+   "type:file"
+  ],
+  "new_syntax": true,
+  "example": "type:file file:validation\\.go$ repo:^kubernetes$"
+ },
+ "error_not_tests": {
+  "syntax": [
+   "\"text\"",
+   "-file:_test"
+  ],
+  "syntax_no_other_kind_has": [],
+  "new_syntax": false,
+  "example": "\"composite value produced no series\" -file:_test\\.go$"
+ },
+ "term_in_dir": {
+  "syntax": [
+   "bare word",
+   "file:^dir/",
+   "repo:"
+  ],
+  "syntax_no_other_kind_has": [],
+  "new_syntax": false,
+  "example": "NewDefaultingCodecForScheme file:^staging/src/ repo:^kubernetes$"
+ },
+ "case_exact_no_tests": {
+  "syntax": [
+   "-file:_test",
+   "bare word",
+   "case:yes",
+   "repo:"
+  ],
+  "syntax_no_other_kind_has": [
+   "case:yes"
+  ],
+  "new_syntax": true,
+  "example": "case:yes FakeDiscoveryV1beta1 repo:^kubernetes$ -file:_test\\.go$"
+ },
+ "sym_in_dir": {
+  "syntax": [
+   "file:^dir/",
+   "repo:",
+   "sym:"
+  ],
+  "syntax_no_other_kind_has": [],
+  "new_syntax": false,
+  "example": "sym:verifyExternalAPIVersionFunc file:^staging/src/k8s\\.io/ repo:^kubernetes$"
+ },
+ "go_method_on_type": {
+  "syntax": [
+   "func regex",
+   "repo:"
+  ],
+  "syntax_no_other_kind_has": [
+   "func regex"
+  ],
+  "new_syntax": true,
+  "example": "\"func \\\\(\\\\w+ \\\\*?pagePathBuilder\\\\) ConcatLast\\\\(\" repo:^hugo$"
+ },
+ "or_terms": {
+  "syntax": [
+   "(a or b)",
+   "file:^dir/",
+   "repo:"
+  ],
+  "syntax_no_other_kind_has": [
+   "(a or b)"
+  ],
+  "new_syntax": true,
+  "example": "(NewForConfigAndClient or WithRequestInfo) file:^staging/src/ repo:^kubernetes$"
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "note": "computed after the run, not planned",
+ "per_kind": {
+  "sym_in_repo": {
+   "n": 100,
+   "right": 0,
+   "right_kept": 0,
+   "wrong": 100,
+   "wrong_kept": 16,
+   "share_of_requests": 0.16,
+   "share_of_wrong": 0.16,
+   "same_measure_when_seen_nine": 0.0022222222222222222,
+   "escalated_big_wrong": 4,
+   "delivered_wrong": 0.2
+  },
+  "sym_any_repo": {
+   "n": 100,
+   "right": 0,
+   "right_kept": 0,
+   "wrong": 100,
+   "wrong_kept": 92,
+   "share_of_requests": 0.92,
+   "share_of_wrong": 0.92,
+   "same_measure_when_seen_nine": 0.0011111111111111111,
+   "escalated_big_wrong": 2,
+   "delivered_wrong": 0.94
+  },
+  "error_string": {
+   "n": 87,
+   "right": 3,
+   "right_kept": 1,
+   "wrong": 84,
+   "wrong_kept": 43,
+   "share_of_requests": 0.4942528735632184,
+   "share_of_wrong": 0.5119047619047619,
+   "same_measure_when_seen_nine": 0.007662835249042145,
+   "escalated_big_wrong": 12,
+   "delivered_wrong": 0.632183908045977
+  },
+  "file_named": {
+   "n": 99,
+   "right": 0,
+   "right_kept": 0,
+   "wrong": 99,
+   "wrong_kept": 3,
+   "share_of_requests": 0.030303030303030304,
+   "share_of_wrong": 0.030303030303030304,
+   "same_measure_when_seen_nine": 0.004489337822671156,
+   "escalated_big_wrong": 96,
+   "delivered_wrong": 1.0
+  },
+  "error_not_tests": {
+   "n": 95,
+   "right": 8,
+   "right_kept": 0,
+   "wrong": 87,
+   "wrong_kept": 1,
+   "share_of_requests": 0.010526315789473684,
+   "share_of_wrong": 0.011494252873563218,
+   "same_measure_when_seen_nine": 0.005847953216374269,
+   "escalated_big_wrong": 54,
+   "delivered_wrong": 0.5789473684210527
+  },
+  "term_in_dir": {
+   "n": 92,
+   "right": 2,
+   "right_kept": 0,
+   "wrong": 90,
+   "wrong_kept": 60,
+   "share_of_requests": 0.6521739130434783,
+   "share_of_wrong": 0.6666666666666666,
+   "same_measure_when_seen_nine": 0.006038647342995169,
+   "escalated_big_wrong": 29,
+   "delivered_wrong": 0.967391304347826
+  },
+  "case_exact_no_tests": {
+   "n": 98,
+   "right": 0,
+   "right_kept": 0,
+   "wrong": 98,
+   "wrong_kept": 8,
+   "share_of_requests": 0.08163265306122448,
+   "share_of_wrong": 0.08163265306122448,
+   "same_measure_when_seen_nine": 0.015873015873015872,
+   "escalated_big_wrong": 90,
+   "delivered_wrong": 1.0
+  },
+  "sym_in_dir": {
+   "n": 87,
+   "right": 0,
+   "right_kept": 0,
+   "wrong": 87,
+   "wrong_kept": 20,
+   "share_of_requests": 0.22988505747126436,
+   "share_of_wrong": 0.22988505747126436,
+   "same_measure_when_seen_nine": 0.024265644955300127,
+   "escalated_big_wrong": 13,
+   "delivered_wrong": 0.3793103448275862
+  },
+  "go_method_on_type": {
+   "n": 93,
+   "right": 2,
+   "right_kept": 0,
+   "wrong": 91,
+   "wrong_kept": 11,
+   "share_of_requests": 0.11827956989247312,
+   "share_of_wrong": 0.12087912087912088,
+   "same_measure_when_seen_nine": 0.007168458781362007,
+   "escalated_big_wrong": 65,
+   "delivered_wrong": 0.8172043010752689
+  },
+  "or_terms": {
+   "n": 98,
+   "right": 1,
+   "right_kept": 0,
+   "wrong": 97,
+   "wrong_kept": 45,
+   "share_of_requests": 0.45918367346938777,
+   "share_of_wrong": 0.4639175257731959,
+   "same_measure_when_seen_nine": 0.0022675736961451243,
+   "escalated_big_wrong": 26,
+   "delivered_wrong": 0.7244897959183674
+  }
+ },
+ "right_total": 16,
+ "n_total": 949,
+ "mean_share_of_requests": 0.3156237086593551,
+ "mean_share_of_wrong": 0.3196683068932828,
+ "pooled_share_of_wrong": 0.3204715969989282,
+ "wrong_total": 933,
+ "wrong_kept_total": 299,
+ "mean_same_measure_when_seen": 0.00769468002702392,
+ "syntax": {
+  "new": 0.5173401042832687,
+  "shared": 0.4402833495532935,
+  "new_values": {
+   "sym_any_repo": 0.0,
+   "file_named": 0.8092031425364759,
+   "case_exact_no_tests": 0.854875283446712,
+   "go_method_on_type": 0.5722819593787336,
+   "or_terms": 0.3503401360544218
+  },
+  "shared_values": {
+   "sym_in_repo": 0.7422222222222222,
+   "error_string": 0.21711366538952742,
+   "error_not_tests": 0.6830409356725146,
+   "term_in_dir": 0.11714975845410625,
+   "sym_in_dir": 0.441890166028097
+  }
+ },
+ "sym_any_repo_patterns": {
+  "lang:go | sym:X repo:^go$ | kept": 91,
+  "lang:go | sym:X repo:^go$ | escalated": 7,
+  "lang:go | other: \"func \\\\(\\\\w+ \\\\*?FakeSchedulingV1beta1\\\\) FakeSchedulingV1beta1\\\\(\" repo:^go$ | escalated": 1,
+  "lang:go | sym:X repo:^other$ ^hugo$ | kept": 1
+ }
+}

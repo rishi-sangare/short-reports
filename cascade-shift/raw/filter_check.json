@@ -1,0 +1,128 @@
+[
+ {
+  "kind": "sym_in_repo",
+  "change": "repo: left out",
+  "same_files": 31,
+  "queries": 50
+ },
+ {
+  "kind": "sym_in_repo",
+  "change": "sym: becomes a plain word",
+  "same_files": 8,
+  "queries": 50
+ },
+ {
+  "kind": "sym_any_repo",
+  "change": "lang: left out",
+  "same_files": 45,
+  "queries": 50
+ },
+ {
+  "kind": "sym_any_repo",
+  "change": "sym: becomes a plain word",
+  "same_files": 18,
+  "queries": 50
+ },
+ {
+  "kind": "error_string",
+  "change": "repo: left out",
+  "same_files": 46,
+  "queries": 50
+ },
+ {
+  "kind": "file_named",
+  "change": "file: left out",
+  "same_files": 0,
+  "queries": 50
+ },
+ {
+  "kind": "file_named",
+  "change": "repo: left out",
+  "same_files": 33,
+  "queries": 50
+ },
+ {
+  "kind": "file_named",
+  "change": "type: left out",
+  "same_files": 50,
+  "queries": 50
+ },
+ {
+  "kind": "error_not_tests",
+  "change": "-file: left out",
+  "same_files": 35,
+  "queries": 50
+ },
+ {
+  "kind": "term_in_dir",
+  "change": "file: left out",
+  "same_files": 22,
+  "queries": 50
+ },
+ {
+  "kind": "term_in_dir",
+  "change": "repo: left out",
+  "same_files": 50,
+  "queries": 50
+ },
+ {
+  "kind": "case_exact_no_tests",
+  "change": "-file: left out",
+  "same_files": 27,
+  "queries": 50
+ },
+ {
+  "kind": "case_exact_no_tests",
+  "change": "case: left out",
+  "same_files": 49,
+  "queries": 50
+ },
+ {
+  "kind": "case_exact_no_tests",
+  "change": "repo: left out",
+  "same_files": 38,
+  "queries": 50
+ },
+ {
+  "kind": "sym_in_dir",
+  "change": "file: left out",
+  "same_files": 30,
+  "queries": 50
+ },
+ {
+  "kind": "sym_in_dir",
+  "change": "repo: left out",
+  "same_files": 50,
+  "queries": 50
+ },
+ {
+  "kind": "sym_in_dir",
+  "change": "sym: becomes a plain word",
+  "same_files": 18,
+  "queries": 50
+ },
+ {
+  "kind": "go_method_on_type",
+  "change": "repo: left out",
+  "same_files": 46,
+  "queries": 50
+ },
+ {
+  "kind": "or_terms",
+  "change": "file: left out",
+  "same_files": 8,
+  "queries": 50
+ },
+ {
+  "kind": "or_terms",
+  "change": "repo: left out",
+  "same_files": 50,
+  "queries": 50
+ },
+ {
+  "kind": "or_terms",
+  "change": "second name left out",
+  "same_files": 4,
+  "queries": 50
+ }
+]

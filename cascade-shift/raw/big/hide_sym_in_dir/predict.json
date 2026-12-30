@@ -1,0 +1,25 @@
+{
+ "seconds": 27.0,
+ "model": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+ "model_revision": "c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed",
+ "shots": [
+  "sym_in_repo-0122",
+  "sym_any_repo-0015",
+  "error_string-0052",
+  "file_named-0061",
+  "error_not_tests-0209",
+  "term_in_dir-0243",
+  "case_exact_no_tests-0248",
+  "go_method_on_type-0215",
+  "or_terms-0038"
+ ],
+ "batch": 16,
+ "decoding": "greedy",
+ "versions": {
+  "python": "3.12.14",
+  "macos": "27.0.1",
+  "mlx": "0.33.0",
+  "mlx_lm": "0.32.2",
+  "transformers": "5.27.1"
+ }
+}

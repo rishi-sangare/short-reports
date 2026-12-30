@@ -1,0 +1,22 @@
+kind,change,same_files,queries
+sym_in_repo,repo: left out,31,50
+sym_in_repo,sym: becomes a plain word,8,50
+sym_any_repo,lang: left out,45,50
+sym_any_repo,sym: becomes a plain word,18,50
+error_string,repo: left out,46,50
+file_named,file: left out,0,50
+file_named,repo: left out,33,50
+file_named,type: left out,50,50
+error_not_tests,-file: left out,35,50
+term_in_dir,file: left out,22,50
+term_in_dir,repo: left out,50,50
+case_exact_no_tests,-file: left out,27,50
+case_exact_no_tests,case: left out,49,50
+case_exact_no_tests,repo: left out,38,50
+sym_in_dir,file: left out,30,50
+sym_in_dir,repo: left out,50,50
+sym_in_dir,sym: becomes a plain word,18,50
+go_method_on_type,repo: left out,46,50
+or_terms,file: left out,8,50
+or_terms,repo: left out,50,50
+or_terms,second name left out,4,50

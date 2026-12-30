@@ -1,0 +1,373 @@
+LOOSE wording
+   term_in_dir-0140#1 Find the toMapKey definition under resolver/ in grpc-go repository
+   term_in_dir-0164#1 Locate the ProgramOptions definition in the staging/src/ directory of the kubernetes repository
+   term_in_dir-0196#1 Locate backoffEnsureLease definition under staging/src/ in kubernetes repository
+   term_in_dir-0129#1 Find the GetResetFields definition under pkg/registry/ in the kubernetes repo
+   term_in_dir-0232#1 Locate the definition of compileUserCELExpression in staging/src/ of kubernetes repository
+   term_in_dir-0254#1 Locate definition of ResolverEnvOption under staging/src/ in kubernetes repo
+   term_in_dir-0210#1 Look for the definition of readCustomBound file in tsdb/chunkenc within prometheus
+   term_in_dir-0009#1 Find the definition of ActiveToken under internal/config/ in the cli repo
+defin [8, 85] [63, 300]
+defined|definition [8, 85] [62, 300]
+where .* defined|definition [8, 81] [62, 283]
+define [0, 57] [10, 189]
+
+#### sym_in_repo: missing filters [(('sym',), 57), (('repo',), 41), (('repo', 'sym'), 2)]
+     extra [(('plain',), 57), (('lang',), 41), (('file', 'plain'), 2)]
+     shapes [('"func.." repo:', 55), ('lang:go sym:', 41), ('"..." word word word word word word word word word word word', 1), ('"..." word word Sym: file: repo:', 1), ('"..." word word repo:', 1), ('"..." word file:', 1)]
+  sym_in_repo-0039#1 [ESC  files=diff rule=wrong minlp -0.161 n_files 2796]
+     req : Find where String is defined in the kubernetes repository
+     gold: sym:String repo:^kubernetes$
+     pred: lang:go sym:String
+  sym_in_repo-0137#0 [kept files=diff rule=wrong minlp -0.042 n_files 93]
+     req : only in grpc-go repository where NewServer is defined
+     gold: sym:NewServer repo:^grpc-go$
+     pred: lang:go sym:NewServer
+  sym_in_repo-0235#0 [ESC  files=diff rule=wrong minlp -1.013 n_files 0]
+     req : where is splitPos defined in caddy repository
+     gold: sym:splitPos repo:^caddy$
+     pred: "func \\(\\w+ \\*?splitPos\\) IsSplitPos\\(" repo:^caddy$
+  sym_in_repo-0032#1 [ESC  files=diff rule=wrong minlp -0.192 n_files 0]
+     req : Can you locate the definition of NewShutdownHealthz in the kubernetes repo?
+     gold: sym:NewShutdownHealthz repo:^kubernetes$
+     pred: "func \\(\\w+ \\*?ShutdownHealthz\\) NewShutdownHealthz\\(" repo:^kubernetes$
+  sym_in_repo-0038#1 [ESC  files=diff rule=wrong minlp -0.257 n_files 0]
+     req : Can you show me the definition of NewForConfigAndClient in the kubernetes repo?
+     gold: sym:NewForConfigAndClient repo:^kubernetes$
+     pred: "func \\(\\w+ \\*?Client\\) NewForConfigAndClient\\(" repo:^kubernetes$
+  sym_in_repo-0071#0 [ESC  files=diff rule=wrong minlp -2.852 n_files 0]
+     req : a definition of allowNetadminCapability in kubernetes
+     gold: sym:allowNetadminCapability repo:^kubernetes$
+     pred: "func \\(\\w+ \\*?allowNetadminCapability\\) Zeros\\(" repo:^kubernetes$
+  sym_in_repo-0054#0 [ESC  files=diff rule=wrong minlp -0.430 n_files 0]
+     req : VerifyExhaustedResource defined in kubernetes repository
+     gold: sym:VerifyExhaustedResource repo:^kubernetes$
+     pred: "func \\(\\w+ \\*?exhaustedResource\\) VerifyExhaustedResource\\(" repo:^kubernetes$
+  sym_in_repo-0197#0 [ESC  files=diff rule=wrong minlp -0.137 n_files 2030]
+     req : only in cli repo where write is defined
+     gold: sym:write repo:^cli$
+     pred: lang:go sym:write
+
+#### sym_any_repo: missing filters [(('lang',), 99), (('lang', 'sym'), 1)]
+     extra [(('repo',), 99), (('plain', 'repo'), 1)]
+     shapes [('sym: repo:', 99), ('"func.." repo:', 1)]
+  sym_any_repo-0217#0 [ESC  files=diff rule=wrong minlp -0.698 n_files 0]
+     req : only Go code for FakeSchedulingV1beta1 definition
+     gold: lang:go sym:FakeSchedulingV1beta1
+     pred: "func \\(\\w+ \\*?FakeSchedulingV1beta1\\) FakeSchedulingV1beta1\\(" repo:^go$
+  sym_any_repo-0040#1 [kept files=diff rule=wrong minlp -0.003 n_files 0]
+     req : find where getMetricType is defined in Go code
+     gold: lang:go sym:getMetricType
+     pred: sym:getMetricType repo:^go$
+  sym_any_repo-0129#1 [ESC  files=diff rule=wrong minlp -0.083 n_files 0]
+     req : find the definition of SetupEmptyFiles in Go code
+     gold: lang:go sym:SetupEmptyFiles
+     pred: sym:SetupEmptyFiles repo:^go$
+  sym_any_repo-0028#0 [kept files=diff rule=wrong minlp -0.012 n_files 0]
+     req : only Go code where fromUnstructuredViaJSON is defined
+     gold: lang:go sym:fromUnstructuredViaJSON
+     pred: sym:fromUnstructuredViaJSON repo:^go$
+  sym_any_repo-0056#1 [kept files=diff rule=wrong minlp -0.005 n_files 0]
+     req : find where parseQuotedString is defined in Go code
+     gold: lang:go sym:parseQuotedString
+     pred: sym:parseQuotedString repo:^go$
+  sym_any_repo-0092#0 [kept files=diff rule=wrong minlp -0.024 n_files 0]
+     req : only Go code where introducedInterface is defined
+     gold: lang:go sym:introducedInterface
+     pred: sym:introducedInterface repo:^go$
+  sym_any_repo-0189#1 [kept files=diff rule=wrong minlp -0.021 n_files 0]
+     req : find the definition of restfulDeleteResource in Go code
+     gold: lang:go sym:restfulDeleteResource
+     pred: sym:restfulDeleteResource repo:^go$
+  sym_any_repo-0104#1 [kept files=diff rule=wrong minlp -0.019 n_files 0]
+     req : find the definition of APIEndpointFromString in Go code
+     gold: lang:go sym:APIEndpointFromString
+     pred: sym:APIEndpointFromString repo:^go$
+
+#### error_string: missing filters [(('repo',), 77), ((), 10)]
+     extra [(('-file',), 74), ((), 13)]
+     shapes [('"..." -file:', 74), ('"func.." repo:', 5), ('"..." repo:', 3), ('word word word word word word word word word word word word word word word word word word word word word word word word word word word word', 1), ('word word word word word word word word word word word word word word repo:', 1), ('"..." word word word word word word word', 1), ('"..." word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word', 1), ('"..." word word word word word word word word word word word word word repo:', 1)]
+  error_string-0191#1 [kept files=diff rule=wrong minlp -0.105 n_files 2]
+     req : Find the occurrence of "proto: FieldsV1: wiretype end group for non-group" in the kubernetes repository
+     gold: "proto: FieldsV1: wiretype end group for non-group" repo:^kubernetes$
+     pred: "proto: FieldsV1: wiretype end group for non-group" -file:_test\.go$
+  error_string-0150#0 [kept files=same rule=wrong minlp -0.030 n_files 1]
+     req : a search for "root file system not specified" in caddy repository
+     gold: "root file system not specified" repo:^caddy$
+     pred: "root file system not specified" -file:_test\.go$
+  error_string-0197#0 [kept files=same rule=wrong minlp -0.017 n_files 1]
+     req : only in prometheus repo, endpoint can not be empty
+     gold: "endpoint can not be empty" repo:^prometheus$
+     pred: "endpoint can not be empty" -file:_test\.go$
+  error_string-0230#1 [kept files=same rule=wrong minlp -0.030 n_files 1]
+     req : find the error "block querier already closed" in the prometheus repository
+     gold: "block querier already closed" repo:^prometheus$
+     pred: "block querier already closed" -file:_test\.go$
+  error_string-0054#1 [ESC  files=diff rule=wrong minlp -2.108 n_files 0]
+     req : Find where "too many arguments" is an error in the hugo repo
+     gold: "too many arguments" repo:^hugo$
+     pred: "too many arguments" is an error in the hugo repo. This error typically occurs when the developer is trying to pass too many arguments to a function or when the developer is trying to pass a certain n
+  error_string-0051#0 [ESC  files=diff rule=wrong minlp -0.427 n_files 0]
+     req : Find where --raw cannot read from a url in the kubernetes repository
+     gold: "--raw cannot read from a url" repo:^kubernetes$
+     pred: "the raw cannot read from a url" -file:_test\.go$
+  error_string-0238#0 [ESC  files=diff rule=wrong minlp -1.655 n_files 18]
+     req : check if only directory and block device are supported in kubernetes repository
+     gold: "only directory and block device are supported" repo:^kubernetes$
+     pred: only directory and block device are supported in kubernetes repository. This is a common requirement for file storage and data processing. This feature is supported by Kubernetes repository.
+  error_string-0031#0 [kept files=diff rule=wrong minlp -0.028 n_files 2]
+     req : a search for "no workflows are enabled" in the cli repository
+     gold: "no workflows are enabled" repo:^cli$
+     pred: "no workflows are enabled" -file:_test\.go$
+
+#### file_named: missing filters [(('type',), 68), (('file', 'type'), 28), (('repo', 'type'), 2), (('file', 'repo', 'type'), 1)]
+     extra [(('plain',), 99)]
+     shapes [('word file: repo:', 68), ('"func.." repo:', 15), ('word repo:', 11), ('word file:', 2), ('server.go:', 1), ('marshal.go: repo:', 1), ('"..." repo:', 1)]
+  file_named-0024#1 [ESC  files=diff rule=wrong minlp -0.384 n_files 0]
+     req : Find checkers.go file in the hugo repository only
+     gold: type:file file:checkers\.go$ repo:^hugo$
+     pred: checkers.go file:^checkers\.go$
+  file_named-0024#0 [ESC  files=diff rule=wrong minlp -0.659 n_files 0]
+     req : only checkers.go in hugo repo
+     gold: type:file file:checkers\.go$ repo:^hugo$
+     pred: checkers.go file:^hugo/ repo:^hugo$
+  file_named-0215#0 [ESC  files=same rule=wrong minlp -0.375 n_files 1]
+     req : find podgrouppreemption.go in kubernetes repo
+     gold: type:file file:podgrouppreemption\.go$ repo:^kubernetes$
+     pred: podgrouppreemption.go repo:^kubernetes$
+  file_named-0032#0 [ESC  files=diff rule=wrong minlp -2.430 n_files 0]
+     req : only marshal.go in kubernetes repo
+     gold: type:file file:marshal\.go$ repo:^kubernetes$
+     pred: marshal.go:^master/ repo:^kubernetes$
+  file_named-0155#0 [ESC  files=diff rule=wrong minlp -0.714 n_files 0]
+     req : only searcher.go in cli repository
+     gold: type:file file:searcher\.go$ repo:^cli$
+     pred: searcher.go file:^searcher\.go/ repo:^cli$
+  file_named-0083#1 [ESC  files=diff rule=wrong minlp -0.090 n_files 0]
+     req : find labels_common.go in the prometheus repository
+     gold: type:file file:labels_common\.go$ repo:^prometheus$
+     pred: labels_common.go file:^labels_common.go/ repo:^prometheus$
+  file_named-0178#0 [ESC  files=diff rule=wrong minlp -0.577 n_files 0]
+     req : search kubernetes sorted.go file
+     gold: type:file file:sorted\.go$ repo:^kubernetes$
+     pred: sorted.go file:^sorted\.go/ repo:^kubernetes$
+  file_named-0032#1 [ESC  files=diff rule=wrong minlp -2.395 n_files 0]
+     req : find marshal.go file in kubernetes repository
+     gold: type:file file:marshal\.go$ repo:^kubernetes$
+     pred: marshal.go file:^master/ repo:^kubernetes$
+
+#### error_not_tests: missing filters [(('-file',), 51), ((), 44)]
+     extra [(('repo',), 89), (('file', 'repo'), 3), (('lang', 'sym'), 2), (('file',), 1)]
+     shapes [('"..." repo:', 43), ('"..." repo: -file:', 43), ('"..." word word word word "..." repo:', 1), ('lang:go sym: word word word word word word word', 1), ('"..." word word word word file: -file:', 1), ('(or) file: word word word word repo:', 1), ('"..." word word word word word word word word word word repo:', 1), ('word file: repo:', 1)]
+  error_not_tests-0184#0 [ESC  files=diff rule=wrong minlp -0.332 n_files 0]
+     req : Find missing volume id but exclude test files
+     gold: "missing volume id" -file:_test\.go$
+     pred: "missing volume id but exclude test files" repo:^cli$
+  error_not_tests-0287#1 [ESC  files=diff rule=wrong minlp -0.326 n_files 0]
+     req : Find the error "no listener found" without including test files
+     gold: "no listener found" -file:_test\.go$
+     pred: "no listener found" repo:^cli$ -file:_test\.go$
+  error_not_tests-0226#1 [ESC  files=same rule=right minlp -0.447 n_files 1]
+     req : Find the place where "loaded illegal policy with 0 rules" is loaded but exclude test files
+     gold: "loaded illegal policy with 0 rules" -file:_test\.go$
+     pred: "loaded illegal policy with 0 rules" repo:^kubernetes$ -file:_test\.go$
+  error_not_tests-0033#0 [ESC  files=diff rule=wrong minlp -0.685 n_files 0]
+     req : exclude test files and find "--to is required
+     gold: "--to is required" -file:_test\.go$
+     pred: "--to is required" repo:^kubernetes$ -file:_test\.go$
+  error_not_tests-0188#0 [ESC  files=diff rule=wrong minlp -0.699 n_files 0]
+     req : only one of -f or -k can be specified, exclude test files
+     gold: "only one of -f or -k can be specified" -file:_test\.go$
+     pred: "one of -f or -k can be specified, exclude test files" repo:^kubernetes$
+  error_not_tests-0062#1 [ESC  files=diff rule=wrong minlp -0.272 n_files 0]
+     req : Find the exact phrase "Only bound persistent volume claims can be expanded" excluding test files in Go code
+     gold: "Only bound persistent volume claims can be expanded" -file:_test\.go$
+     pred: "Only bound persistent volume claims can be expanded" repo:^cli$ -file:_test\.go$
+  error_not_tests-0200#1 [ESC  files=diff rule=wrong minlp -0.245 n_files 0]
+     req : Find the error "cannot start a deleted process" not in test files
+     gold: "cannot start a deleted process" -file:_test\.go$
+     pred: "cannot start a deleted process" repo:^test$
+  error_not_tests-0086#0 [ESC  files=diff rule=wrong minlp -0.502 n_files 1]
+     req : a search for "transport provided is nil" excluding test files
+     gold: "transport provided is nil" -file:_test\.go$
+     pred: "transport provided is nil" repo:^kubernetes$ -file:_test\.go$
+
+#### term_in_dir: missing filters [(('plain',), 83), (('file',), 5), ((), 3), (('file', 'plain'), 1)]
+     extra [(('sym',), 85), ((), 7)]
+     shapes [('sym: file: repo:', 83), ('"..." word word () word word repo:', 2), ('"func.." repo:', 2), ('"..." file: repo:', 2), ('sym: repo:', 1), ('sym: word file: repo:', 1), ('"..." repo:', 1)]
+  term_in_dir-0109#1 [ESC  files=diff rule=wrong minlp -0.063 n_files 1]
+     req : Locate SubsequenceMatcher implementation under util/strutil/ in prometheus repository
+     gold: SubsequenceMatcher file:^util/strutil/ repo:^prometheus$
+     pred: sym:SubsequenceMatcher file:^util/strutil/ repo:^prometheus$
+  term_in_dir-0149#0 [ESC  files=diff rule=wrong minlp -0.565 n_files 0]
+     req : DecodeContentTypes in media directory of hugo repo
+     gold: DecodeContentTypes file:^media/ repo:^hugo$
+     pred: "func \\(\\w+ \\*?media\\) DecodeContentTypes\\(" repo:^hugo$
+  term_in_dir-0160#0 [kept files=diff rule=wrong minlp -0.004 n_files 1]
+     req : Find LinkProjectToTeam file in pkg/cmd/ of cli repo
+     gold: LinkProjectToTeam file:^pkg/cmd/ repo:^cli$
+     pred: sym:LinkProjectToTeam file:^pkg/cmd/ repo:^cli$
+  term_in_dir-0232#1 [kept files=same rule=wrong minlp -0.000 n_files 1]
+     req : Locate the definition of compileUserCELExpression in staging/src/ of kubernetes repository
+     gold: compileUserCELExpression file:^staging/src/ repo:^kubernetes$
+     pred: sym:compileUserCELExpression file:^staging/src/ repo:^kubernetes$
+  term_in_dir-0210#1 [ESC  files=same rule=wrong minlp -0.052 n_files 1]
+     req : Look for the definition of readCustomBound file in tsdb/chunkenc within prometheus
+     gold: readCustomBound file:^tsdb/chunkenc/ repo:^prometheus$
+     pred: sym:readCustomBound file:^tsdb/chunkenc/ repo:^prometheus$
+  term_in_dir-0122#0 [kept files=diff rule=wrong minlp -0.016 n_files 13]
+     req : declarations under staging/src/ in kubernetes repo
+     gold: declarations file:^staging/src/ repo:^kubernetes$
+     pred: sym:declarations file:^staging/src/ repo:^kubernetes$
+  term_in_dir-0119#0 [kept files=same rule=wrong minlp -0.013 n_files 1]
+     req : search for downloadLegacy file under staging/src/ in kubernetes repo
+     gold: downloadLegacy file:^staging/src/ repo:^kubernetes$
+     pred: sym:downloadLegacy file:^staging/src/ repo:^kubernetes$
+  term_in_dir-0129#1 [kept files=diff rule=wrong minlp -0.007 n_files 70]
+     req : Find the GetResetFields definition under pkg/registry/ in the kubernetes repo
+     gold: GetResetFields file:^pkg/registry/ repo:^kubernetes$
+     pred: sym:GetResetFields file:^pkg/registry/ repo:^kubernetes$
+
+#### case_exact_no_tests: missing filters [(('case', 'repo'), 81), (('-file', 'case'), 15), (('-file', 'case', 'repo'), 1), (('-file', 'case', 'plain', 'repo'), 1)]
+     extra [((), 97), (('file', 'type'), 1)]
+     shapes [('"..." -file:', 44), ('"func.." -file:', 36), ('"func.." repo:', 15), ('"..." word word () word word', 1), ('type: file: file:', 1), ('"..." word word word word word word -file:', 1)]
+  case_exact_no_tests-0222#0 [ESC  files=diff rule=wrong minlp -0.387 n_files 8]
+     req : exact case TaskList in kubernetes not test files
+     gold: case:yes TaskList repo:^kubernetes$ -file:_test\.go$
+     pred: "TaskList" -file:_test\.go$
+  case_exact_no_tests-0191#1 [ESC  files=diff rule=wrong minlp -0.906 n_files 0]
+     req : Find exact case decodeMetadataOptions in kubernetes repository excluding test files
+     gold: case:yes decodeMetadataOptions repo:^kubernetes$ -file:_test\.go$
+     pred: "func \\(\\w+ \\*?decodeMetadataOptions\\) Exact case\\(" -file:_test\.go$
+  case_exact_no_tests-0247#0 [ESC  files=diff rule=wrong minlp -0.790 n_files 0]
+     req : exact FilterNode in kubernetes excluding test files
+     gold: case:yes FilterNode repo:^kubernetes$ -file:_test\.go$
+     pred: "func \\(\\w+ \\*?FilterNode\\) exact\\(" -file:_test\.go$
+  case_exact_no_tests-0294#0 [ESC  files=same rule=wrong minlp -0.516 n_files 4]
+     req : exact case of ExtensionsExampleV1Client in kubernetes not test files
+     gold: case:yes ExtensionsExampleV1Client repo:^kubernetes$ -file:_test\.go$
+     pred: "ExtensionsExampleV1Client" -file:_test\.go$
+  case_exact_no_tests-0233#1 [ESC  files=diff rule=wrong minlp -0.355 n_files 0]
+     req : Find exact case responseRecorder in caddy not including test files
+     gold: case:yes responseRecorder repo:^caddy$ -file:_test\.go$
+     pred: "exact case responseRecorder" -file:_test\.go$
+  case_exact_no_tests-0027#1 [ESC  files=diff rule=wrong minlp -0.676 n_files 0]
+     req : Find exact case JobControllerConfiguration in kubernetes not including test files
+     gold: case:yes JobControllerConfiguration repo:^kubernetes$ -file:_test\.go$
+     pred: "func \\(\\w+ \\*?JobControllerConfiguration\\) JobControllerConfiguration\\(" -file:_test\.go$
+  case_exact_no_tests-0177#1 [ESC  files=diff rule=wrong minlp -0.715 n_files 4692]
+     req : Find exact case matches of Object in kubernetes repo not including test files
+     gold: case:yes Object repo:^kubernetes$ -file:_test\.go$
+     pred: "Object" -file:_test\.go$
+  case_exact_no_tests-0083#1 [ESC  files=diff rule=wrong minlp -0.797 n_files 0]
+     req : Find exact ViewOptions in cli repository excluding test files
+     gold: case:yes ViewOptions repo:^cli$ -file:_test\.go$
+     pred: "func \\(\\w+ \\*?ViewOptions\\) exact\\(" -file:_test\.go$
+
+#### sym_in_dir: missing filters [(('sym',), 87)]
+     extra [(('plain',), 87)]
+     shapes [('word file: repo:', 87)]
+  sym_in_dir-0215#1 [ESC  files=same rule=wrong minlp -0.031 n_files 1]
+     req : Can you locate the definition of resourcesQualifiedName in the kubernetes staging/src/k8s.io/ directory?
+     gold: sym:resourcesQualifiedName file:^staging/src/k8s\.io/ repo:^kubernetes$
+     pred: resourcesQualifiedName file:^staging/src/k8s.io/ repo:^kubernetes$
+  sym_in_dir-0172#0 [ESC  files=same rule=wrong minlp -0.348 n_files 180]
+     req : find where ensureObjectMetaApplyConfigurationExists is defined in kubernetes repo, staging/src/k8s.io/
+     gold: sym:ensureObjectMetaApplyConfigurationExists file:^staging/src/k8s\.io/ repo:^kubernetes$
+     pred: ensureObjectMetaApplyConfigurationExists file:^staging/src/ repo:^kubernetes$
+  sym_in_dir-0008#1 [kept files=diff rule=wrong minlp -0.026 n_files 3]
+     req : Locate where ProjectItemIDByURL is defined under pkg/cmd/project/ in cli repository
+     gold: sym:ProjectItemIDByURL file:^pkg/cmd/project/ repo:^cli$
+     pred: ProjectItemIDByURL file:^pkg/cmd/project/ repo:^cli$
+  sym_in_dir-0292#0 [ESC  files=same rule=wrong minlp -0.045 n_files 1]
+     req : find where Unwrap is defined only in caddy repo under modules/caddyhttp/fileserver/
+     gold: sym:Unwrap file:^modules/caddyhttp/fileserver/ repo:^caddy$
+     pred: Unwrap file:^modules/caddyhttp/fileserver/ repo:^caddy$
+  sym_in_dir-0121#1 [kept files=same rule=wrong minlp -0.007 n_files 1]
+     req : Locate where printVerifiedSubjects is defined in pkg/cmd/release/ of the cli repository
+     gold: sym:printVerifiedSubjects file:^pkg/cmd/release/ repo:^cli$
+     pred: printVerifiedSubjects file:^pkg/cmd/release/ repo:^cli$
+  sym_in_dir-0187#0 [ESC  files=diff rule=wrong minlp -0.153 n_files 13]
+     req : Find definition of ServerGroupsAndResources in kubernetes staging/src/k8s.io/
+     gold: sym:ServerGroupsAndResources file:^staging/src/k8s\.io/ repo:^kubernetes$
+     pred: ServerGroupsAndResources file:^staging/src/ repo:^kubernetes$
+  sym_in_dir-0220#1 [ESC  files=same rule=wrong minlp -0.169 n_files 2]
+     req : find definition of WithNodeID in kubernetes staging/src/k8s.io/
+     gold: sym:WithNodeID file:^staging/src/k8s\.io/ repo:^kubernetes$
+     pred: WithNodeID file:^staging/src/ repo:^kubernetes$
+  sym_in_dir-0279#0 [ESC  files=same rule=wrong minlp -0.331 n_files 1]
+     req : Find definition of RoundTripSpecificKindWithoutProtobuf in kubernetes staging/src/k8s.io/
+     gold: sym:RoundTripSpecificKindWithoutProtobuf file:^staging/src/k8s\.io/ repo:^kubernetes$
+     pred: RoundTripSpecificKindWithoutProtobuf file:^staging/src/ repo:^kubernetes$
+
+#### go_method_on_type: missing filters [((), 61), (('plain',), 32)]
+     extra [(('file',), 34), (('sym',), 28), ((), 26), (('file', 'sym'), 5)]
+     shapes [('word file: repo:', 31), ('sym: repo:', 27), ('word repo:', 19), ('sym: file: repo:', 5), ('"..." repo:', 4), ('word file: word repo:', 3), ('word word repo:', 1), ('word method: repo:', 1)]
+  go_method_on_type-0019#1 [kept files=diff rule=wrong minlp -0.034 n_files 2]
+     req : Find the checkNodeTopologyDistribution method in the kubernetes Controller codebase
+     gold: "func \\(\\w+ \\*?Controller\\) checkNodeTopologyDistribution\\(" repo:^kubernetes$
+     pred: sym:checkNodeTopologyDistribution repo:^kubernetes$
+  go_method_on_type-0053#0 [ESC  files=diff rule=wrong minlp -0.095 n_files 0]
+     req : GetAPIVersion method in ValidatingAdmissionPolicyBindingApplyConfiguration kubernetes
+     gold: "func \\(\\w+ \\*?ValidatingAdmissionPolicyBindingApplyConfiguration\\) GetAPIVersion\\(" repo:^kubernetes$
+     pred: sym:GetAPIVersion file:^ValidatingAdmissionPolicyBindingApplyConfiguration repo:^kubernetes$
+  go_method_on_type-0054#1 [ESC  files=diff rule=wrong minlp -0.672 n_files 0]
+     req : getErr method for fatalErrorHandler only in hugo repository
+     gold: "func \\(\\w+ \\*?fatalErrorHandler\\) getErr\\(" repo:^hugo$
+     pred: sym:getErr file:^hugo/ repo:^hugo$
+  go_method_on_type-0115#0 [ESC  files=diff rule=wrong minlp -0.097 n_files 0]
+     req : In the Kubernetes repo, find the Informer function for resourceClaimInformer
+     gold: "func \\(\\w+ \\*?resourceClaimInformer\\) Informer\\(" repo:^kubernetes$
+     pred: Informer file:^resourceClaimInformer/ repo:^kubernetes$
+  go_method_on_type-0243#1 [ESC  files=diff rule=wrong minlp -0.548 n_files 0]
+     req : find the MarshalJSON implementation for HPoint in prometheus repository
+     gold: "func \\(\\w+ \\*?HPoint\\) MarshalJSON\\(" repo:^prometheus$
+     pred: MarshalJSON file:^prometheus/ repo:^prometheus$
+  go_method_on_type-0009#0 [ESC  files=diff rule=wrong minlp -0.598 n_files 0]
+     req : find TypedInformer method related to statefulSetTypedInformerAdapter in kubernetes repo
+     gold: "func \\(\\w+ \\*?statefulSetTypedInformerAdapter\\) TypedInformer\\(" repo:^kubernetes$
+     pred: sym:TypedInformer file:^statefulSetTypedInformerAdapter repo:^kubernetes$
+  go_method_on_type-0187#0 [ESC  files=diff rule=wrong minlp -0.633 n_files 0]
+     req : search for Val function in ObjectType in kubernetes repository
+     gold: "func \\(\\w+ \\*?ObjectType\\) Val\\(" repo:^kubernetes$
+     pred: Val file:^ObjectType/ repo:^kubernetes$
+  go_method_on_type-0064#0 [ESC  files=diff rule=wrong minlp -0.849 n_files 0]
+     req : only in kubernetes repo find DeepCopySelector notHasTerm
+     gold: "func \\(\\w+ \\*?notHasTerm\\) DeepCopySelector\\(" repo:^kubernetes$
+     pred: "DeepCopySelector notHasTerm\\(\\) repo:^kubernetes$
+
+#### or_terms: missing filters [((), 92), (('plain',), 4), (('repo',), 2)]
+     extra [((), 94), (('sym',), 4)]
+     shapes [('word file: repo:', 84), ('word word word file: repo:', 6), ('sym: file: repo:', 4), ('word file: file: file: file: file: file: file: file: file: file: file:', 2), ('word file: file: repo:', 2)]
+  or_terms-0179#1 [ESC  files=diff rule=wrong minlp -0.564 n_files 172]
+     req : Find instances of defaultInformer or ResetLabelAllowLists under staging/src/ in the kubernetes repo
+     gold: (defaultInformer or ResetLabelAllowLists) file:^staging/src/ repo:^kubernetes$
+     pred: defaultInformer file:^staging/src/ repo:^kubernetes$
+  or_terms-0266#1 [ESC  files=diff rule=wrong minlp -0.896 n_files 205]
+     req : Search for structFromUnstructured or GetAPIVersion files under staging/src/ in the kubernetes repository
+     gold: (structFromUnstructured or GetAPIVersion) file:^staging/src/ repo:^kubernetes$
+     pred: GetAPIVersion file:^staging/src/ repo:^kubernetes$
+  or_terms-0087#1 [ESC  files=diff rule=wrong minlp -0.707 n_files 1]
+     req : Find files under staging/src/ in the kubernetes repo that mention inferGVK or WithClientConfig
+     gold: (inferGVK or WithClientConfig) file:^staging/src/ repo:^kubernetes$
+     pred: inferGVK file:^staging/src/ repo:^kubernetes$
+  or_terms-0296#0 [kept files=diff rule=wrong minlp -0.026 n_files 2]
+     req : Search for WithLocalhostProfile or WithName in staging/src/ of kubernetes repo
+     gold: (WithLocalhostProfile or WithName) file:^staging/src/ repo:^kubernetes$
+     pred: WithLocalhostProfile file:^staging/src/ repo:^kubernetes$
+  or_terms-0166#0 [kept files=diff rule=wrong minlp -0.033 n_files 5]
+     req : a search for ParsePodFullName or getIfNewerThan in pkg/kubelet/ of kubernetes repo
+     gold: (ParsePodFullName or getIfNewerThan) file:^pkg/kubelet/ repo:^kubernetes$
+     pred: ParsePodFullName file:^pkg/kubelet/ repo:^kubernetes$
+  or_terms-0179#0 [ESC  files=diff rule=wrong minlp -0.382 n_files 172]
+     req : Search for defaultInformer or ResetLabelAllowLists in staging/src/ of kubernetes repository
+     gold: (defaultInformer or ResetLabelAllowLists) file:^staging/src/ repo:^kubernetes$
+     pred: defaultInformer file:^staging/src/ repo:^kubernetes$
+  or_terms-0209#0 [ESC  files=diff rule=wrong minlp -0.278 n_files 3]
+     req : Find NewResourceClaimTemplateInformer or PolicyRulesWithSubjects in staging/src/ of kubernetes repo
+     gold: (NewResourceClaimTemplateInformer or PolicyRulesWithSubjects) file:^staging/src/ repo:^kubernetes$
+     pred: NewResourceClaimTemplateInformer file:^staging/src/ repo:^kubernetes$
+  or_terms-0009#0 [ESC  files=diff rule=wrong minlp -0.858 n_files 0]
+     req : Find files in kubernetes pkg/scheduler/ with RemovePod or newPodNominator
+     gold: (RemovePod or newPodNominator) file:^pkg/scheduler/ repo:^kubernetes$
+     pred: RemovePod file:^pkg/scheduler/RemovePod file:^pkg/scheduler/newPodNominator file:^pkg/scheduler/newPodNominator file:^pkg/scheduler/newPodNominator file:^pkg/scheduler/newPodNominator file:^pkg/schedu

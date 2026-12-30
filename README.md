@@ -6,6 +6,7 @@ Plans, code, raw records and results of small studies. Each folder stands alone.
 
 - [File names in issues and BM25 file search](leaky-localization/README.md), December 2026. The one planned test did not show that the two ways of measuring the worth of a file name differ: 10.6 points, 95% interval -1.0 to 22.3.
 - [Article selection by an LLM agreement filter](noise-balance/README.md), December 2026. In one setup on AG News, training on articles that the judge model agrees with scored 2.9 points lower than training on random articles of the same classes, 95% interval 1.3 to 4.4. This is one judge, one student and one data set.
+- [Escalation Rate on Request Kinds Hidden from Training](cascade-shift/README.md), December 2026. Hiding a kind of request from training raised its escalation rate by 47.9 points on average, 95% interval 26.3 to 69.4, over ten kinds, from 0.0 to 85.5. This is in this task only, with one training seed.
 
 ## How the work was done
 
@@ -36,15 +37,20 @@ Then follow "Repeat the analysis" in the README of a report.
 ## Licences
 
 The code is under the MIT licence, see [LICENSE](LICENSE). The text and figures of the reports are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Neither covers the sources below. No texts, source code or weights from them are in this package. Ids, row numbers, labels, file paths, short names and model answers are.
+One addition: the search requests in [cascade-shift](cascade-shift/README.md) quote single error messages from the searched repositories, of at most 70 characters each.
 
 | Source | Used in | Licence stated by the source, looked up on 30 December 2026 |
 |---|---|---|
 | [Loc-Bench V1](https://huggingface.co/datasets/czlll/Loc-Bench_V1) | leaky-localization | None on the data set page. The LocAgent code repository is under Apache 2.0 |
 | [SWE-bench Verified](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified) | leaky-localization | None on the data set page. The SWE-bench code repository is under MIT |
-| [sleuth](https://github.com/rishi-sangare/sleuth), an older project of the author | leaky-localization | None. It holds issue texts from public repositories |
+| [sleuth](https://github.com/rishi-sangare/sleuth), an older project of the author | leaky-localization, cascade-shift | None. It holds issue texts from public repositories |
 | GitHub issues and the searched repositories | leaky-localization | Issues belong to their writers. Each repository has its own licence |
 | [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) | leaky-localization | Apache 2.0 |
 | [AG News, copy by fancyzhx](https://huggingface.co/datasets/fancyzhx/ag_news) | noise-balance | Listed as unknown |
 | [Qwen2.5-0.5B-Instruct, 4-bit](https://huggingface.co/mlx-community/Qwen2.5-0.5B-Instruct-4bit) | noise-balance | Apache 2.0 |
 | [Qwen2.5-3B-Instruct, 4-bit](https://huggingface.co/mlx-community/Qwen2.5-3B-Instruct-4bit) | noise-balance | Qwen Research License, non-commercial use only |
 | [label-noise-lora](https://github.com/rishi-sangare/label-noise-lora), the author's first report | noise-balance | MIT |
+| Searched repositories: [kubernetes](https://github.com/kubernetes/kubernetes), [prometheus](https://github.com/prometheus/prometheus), [etcd](https://github.com/etcd-io/etcd), [containerd](https://github.com/containerd/containerd), [grpc-go](https://github.com/grpc/grpc-go), [caddy](https://github.com/caddyserver/caddy), [hugo](https://github.com/gohugoio/hugo), [cobra](https://github.com/spf13/cobra) | cascade-shift | Apache 2.0 |
+| Searched repositories: [cli](https://github.com/cli/cli), [gin](https://github.com/gin-gonic/gin), [hono](https://github.com/honojs/hono), [vitest](https://github.com/vitest-dev/vitest) | cascade-shift | MIT |
+| [Qwen2.5-Coder-1.5B-Instruct, bf16](https://huggingface.co/mlx-community/Qwen2.5-Coder-1.5B-Instruct-bf16) | cascade-shift | Apache 2.0 |
+| [Qwen2.5-7B-Instruct, 4-bit](https://huggingface.co/mlx-community/Qwen2.5-7B-Instruct-4bit) | cascade-shift | Apache 2.0 |

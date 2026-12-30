@@ -1,0 +1,3071 @@
+{
+ "blocks_used_primary": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "blocks_used_split": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "blocks_left_out": {},
+ "complete": true,
+ "crashes": [],
+ "primary": {
+  "comparison": "C minus B, test accuracy in points",
+  "n": 15,
+  "mean": 2.853333333333333,
+  "sd": 2.8012412214860003,
+  "ci95": [
+   1.3020576514037623,
+   4.404609015262904
+  ],
+  "p_t": 0.0014660763755709129,
+  "p_signflip": 0.00201416015625,
+  "positive": 13,
+  "negative": 2,
+  "diffs": [
+   1.3,
+   1.4,
+   2.3,
+   8.2,
+   3.8,
+   2.4,
+   6.0,
+   5.6,
+   4.7,
+   -3.1,
+   3.1,
+   2.8,
+   0.9,
+   4.2,
+   -0.8
+  ],
+  "verdict": {
+   "code": "cost",
+   "fragile": false,
+   "fragile_because": [],
+   "text": "Judge selection inside classes cost accuracy in this setup."
+  },
+  "bootstrap": {
+   "articles_only": [
+    1.8,
+    3.92
+   ],
+   "blocks_and_articles": [
+    1.0533333333333332,
+    4.613499999999998
+   ],
+   "reps": 10000,
+   "seed": 0
+  },
+  "accuracy_B": [
+   84.3,
+   85.0,
+   82.0,
+   77.1,
+   81.0,
+   80.6,
+   80.6,
+   79.4,
+   82.7,
+   80.5,
+   83.7,
+   83.7,
+   81.8,
+   81.5,
+   83.7
+  ],
+  "accuracy_C": [
+   85.6,
+   86.4,
+   84.3,
+   85.3,
+   84.8,
+   83.0,
+   86.6,
+   85.0,
+   87.4,
+   77.4,
+   86.8,
+   86.5,
+   82.7,
+   85.7,
+   82.9
+  ]
+ },
+ "key_secondary": {
+  "by_judge_on_test_article": {
+   "not_returned": {
+    "articles": 309,
+    "B": 47.37864077669903,
+    "C": 62.912621359223294,
+    "C-B": {
+     "n": 15,
+     "mean": 15.533980582524274,
+     "sd": 8.755824762762902,
+     "ci95": [
+      10.68516644772959,
+      20.38279471731896
+     ],
+     "p_t": 7.669313615728882e-06,
+     "p_signflip": 6.103515625e-05,
+     "positive": 15,
+     "negative": 0,
+     "diffs": [
+      13.9159,
+      4.2071,
+      12.2977,
+      29.7735,
+      15.534,
+      11.3269,
+      32.3625,
+      22.9773,
+      22.0065,
+      0.9709,
+      15.8576,
+      13.9159,
+      8.4142,
+      20.3883,
+      9.0615
+     ]
+    }
+   },
+   "returned": {
+    "articles": 691,
+    "B": 97.25036179450073,
+    "C": 94.43318861553306,
+    "C-B": {
+     "n": 15,
+     "mean": -2.8171731789676793,
+     "sd": 1.6224875206172067,
+     "ci95": [
+      -3.7156768193048366,
+      -1.9186695386305221
+     ],
+     "p_t": 9.707381642308895e-06,
+     "p_signflip": 0.0001220703125,
+     "positive": 1,
+     "negative": 14,
+     "diffs": [
+      -4.3415,
+      0.1447,
+      -2.1708,
+      -1.4472,
+      -1.4472,
+      -1.5919,
+      -5.7887,
+      -2.1708,
+      -3.0391,
+      -4.9204,
+      -2.6049,
+      -2.1708,
+      -2.4602,
+      -3.0391,
+      -5.2098
+     ]
+    }
+   }
+  },
+  "recall_C-B": {
+   "World": {
+    "n": 15,
+    "mean": 4.266666666666667,
+    "sd": 2.7157389593328176,
+    "ci95": [
+     2.7627405592795684,
+     5.770592774053765
+    ],
+    "p_t": 2.814610658797052e-05,
+    "p_signflip": 6.103515625e-05,
+    "positive": 15,
+    "negative": 0,
+    "diffs": [
+     3.6,
+     8.4,
+     5.6,
+     4.0,
+     2.8,
+     9.2,
+     2.0,
+     2.8,
+     0.8,
+     9.6,
+     2.4,
+     4.0,
+     3.6,
+     2.4,
+     2.8
+    ]
+   },
+   "Sports": {
+    "n": 15,
+    "mean": -0.26666666666666666,
+    "sd": 1.117821009609235,
+    "ci95": [
+     -0.8856953085616657,
+     0.3523619752283324
+    ],
+    "p_t": 0.3711706017433513,
+    "p_signflip": 0.423828125,
+    "positive": 4,
+    "negative": 9,
+    "diffs": [
+     0.8,
+     0.8,
+     -0.8,
+     0.0,
+     -1.6,
+     2.4,
+     -0.8,
+     -0.4,
+     -0.8,
+     0.0,
+     0.4,
+     -0.4,
+     -0.4,
+     -0.8,
+     -2.4
+    ]
+   },
+   "Business": {
+    "n": 15,
+    "mean": -4.986666666666666,
+    "sd": 3.8570652549512805,
+    "ci95": [
+     -7.122638209469876,
+     -2.850695123863456
+    ],
+    "p_t": 0.00019191945237722824,
+    "p_signflip": 0.0001220703125,
+    "positive": 0,
+    "negative": 14,
+    "diffs": [
+     -11.6,
+     0.0,
+     -2.4,
+     -7.2,
+     -1.6,
+     -2.8,
+     -14.0,
+     -5.6,
+     -7.6,
+     -3.2,
+     -6.4,
+     -4.0,
+     -1.6,
+     -4.0,
+     -2.8
+    ]
+   },
+   "Sci/Tech": {
+    "n": 15,
+    "mean": 12.399999999999997,
+    "sd": 15.283978539634239,
+    "ci95": [
+     3.93601480307699,
+     20.863985196923004
+    ],
+    "p_t": 0.007202743952474289,
+    "p_signflip": 0.008544921875,
+    "positive": 12,
+    "negative": 3,
+    "diffs": [
+     12.4,
+     -3.6,
+     6.8,
+     36.0,
+     15.6,
+     0.8,
+     36.8,
+     25.6,
+     26.4,
+     -18.8,
+     16.0,
+     11.6,
+     2.0,
+     19.2,
+     -0.8
+    ]
+   }
+  },
+  "named_pair": [
+   "Sci/Tech",
+   "Business"
+  ]
+ },
+ "exploratory": {
+  "by_class_and_judge": {
+   "World": {
+    "not_returned": {
+     "articles": 106,
+     "C-B": {
+      "n": 15,
+      "mean": 9.182389937106917,
+      "sd": 4.4316198817491355,
+      "ci95": [
+       6.728240647362363,
+       11.636539226851472
+      ],
+      "p_t": 1.320803476588522e-06,
+      "p_signflip": 6.103515625e-05,
+      "positive": 15,
+      "negative": 0,
+      "diffs": [
+       7.5472,
+       13.2075,
+       11.3208,
+       7.5472,
+       7.5472,
+       16.0377,
+       7.5472,
+       5.6604,
+       2.8302,
+       19.8113,
+       6.6038,
+       11.3208,
+       6.6038,
+       5.6604,
+       8.4906
+      ]
+     }
+    },
+    "returned": {
+     "articles": 144,
+     "C-B": {
+      "n": 15,
+      "mean": 0.648148148148148,
+      "sd": 1.9897407356686714,
+      "ci95": [
+       -0.4537335437648632,
+       1.7500298400611594
+      ],
+      "p_t": 0.22770676363156708,
+      "p_signflip": 0.2733154296875,
+      "positive": 8,
+      "negative": 6,
+      "diffs": [
+       0.6944,
+       4.8611,
+       1.3889,
+       1.3889,
+       -0.6944,
+       4.1667,
+       -2.0833,
+       0.6944,
+       -0.6944,
+       2.0833,
+       -0.6944,
+       -1.3889,
+       1.3889,
+       0.0,
+       -1.3889
+      ]
+     }
+    }
+   },
+   "Sports": {
+    "not_returned": {
+     "articles": 3,
+     "C-B": {
+      "n": 15,
+      "mean": -8.88888888888889,
+      "sd": 23.45771835163323,
+      "ci95": [
+       -21.87934031925083,
+       4.1015625414730525
+      ],
+      "p_t": 0.1643178984695999,
+      "p_signflip": 0.2890625,
+      "positive": 2,
+      "negative": 6,
+      "diffs": [
+       0.0,
+       33.3333,
+       -33.3333,
+       0.0,
+       0.0,
+       33.3333,
+       -33.3333,
+       -33.3333,
+       -33.3333,
+       -33.3333,
+       0.0,
+       -33.3333,
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "returned": {
+     "articles": 247,
+     "C-B": {
+      "n": 15,
+      "mean": -0.16194331983805668,
+      "sd": 1.0242194850747786,
+      "ci95": [
+       -0.7291371651835427,
+       0.40525052550742935
+      ],
+      "p_t": 0.5501089544798147,
+      "p_signflip": 0.62890625,
+      "positive": 5,
+      "negative": 7,
+      "diffs": [
+       0.8097,
+       0.4049,
+       -0.4049,
+       0.0,
+       -1.6194,
+       2.0243,
+       -0.4049,
+       0.0,
+       -0.4049,
+       0.4049,
+       0.4049,
+       0.0,
+       -0.4049,
+       -0.8097,
+       -2.4291
+      ]
+     }
+    }
+   },
+   "Business": {
+    "not_returned": {
+     "articles": 15,
+     "C-B": {
+      "n": 15,
+      "mean": 7.555555555555555,
+      "sd": 10.650781822906403,
+      "ci95": [
+       1.657349178795374,
+       13.453761932315736
+      ],
+      "p_t": 0.015723362731249562,
+      "p_signflip": 0.025390625,
+      "positive": 8,
+      "negative": 2,
+      "diffs": [
+       0.0,
+       13.3333,
+       20.0,
+       0.0,
+       6.6667,
+       -6.6667,
+       0.0,
+       20.0,
+       0.0,
+       26.6667,
+       0.0,
+       -6.6667,
+       13.3333,
+       6.6667,
+       20.0
+      ]
+     }
+    },
+    "returned": {
+     "articles": 235,
+     "C-B": {
+      "n": 15,
+      "mean": -5.787234042553193,
+      "sd": 3.8560397080215565,
+      "ci95": [
+       -7.922637656396713,
+       -3.651830428709672
+      ],
+      "p_t": 4.5025638380553345e-05,
+      "p_signflip": 6.103515625e-05,
+      "positive": 0,
+      "negative": 15,
+      "diffs": [
+       -12.3404,
+       -0.8511,
+       -3.8298,
+       -7.6596,
+       -2.1277,
+       -2.5532,
+       -14.8936,
+       -7.234,
+       -8.0851,
+       -5.1064,
+       -6.8085,
+       -3.8298,
+       -2.5532,
+       -4.6809,
+       -4.2553
+      ]
+     }
+    }
+   },
+   "Sci/Tech": {
+    "not_returned": {
+     "articles": 185,
+     "C-B": {
+      "n": 15,
+      "mean": 20.216216216216214,
+      "sd": 16.90036852951045,
+      "ci95": [
+       10.857104078929536,
+       29.57532835350289
+      ],
+      "p_t": 0.00038748608388255,
+      "p_signflip": 0.00067138671875,
+      "positive": 13,
+      "negative": 2,
+      "diffs": [
+       18.9189,
+       -2.1622,
+       12.973,
+       45.4054,
+       21.0811,
+       9.7297,
+       50.2703,
+       34.0541,
+       35.6757,
+       -11.3514,
+       22.7027,
+       17.8378,
+       9.1892,
+       30.2703,
+       8.6486
+      ]
+     }
+    },
+    "returned": {
+     "articles": 65,
+     "C-B": {
+      "n": 15,
+      "mean": -9.846153846153847,
+      "sd": 12.986760928930286,
+      "ci95": [
+       -17.037982333311255,
+       -2.654325358996437
+      ],
+      "p_t": 0.010834120974716152,
+      "p_signflip": 0.007568359375,
+      "positive": 2,
+      "negative": 11,
+      "diffs": [
+       -6.1538,
+       -7.6923,
+       -10.7692,
+       9.2308,
+       0.0,
+       -24.6154,
+       -1.5385,
+       1.5385,
+       0.0,
+       -40.0,
+       -3.0769,
+       -6.1538,
+       -18.4615,
+       -12.3077,
+       -27.6923
+      ]
+     }
+    }
+   }
+  },
+  "steps": {
+   "B-F": {
+    "what": "leftover wrong labels",
+    "n": 10,
+    "mean": 3.660000000000001,
+    "sd": 2.5246341869224853,
+    "ci95": [
+     1.8539854993353675,
+     5.466014500664635
+    ],
+    "p_t": 0.001319512572514817,
+    "p_signflip": 0.005859375,
+    "positive": 9,
+    "negative": 1,
+    "diffs": [
+     6.0,
+     5.1,
+     5.3,
+     4.0,
+     3.8,
+     3.2,
+     1.3,
+     -1.9,
+     3.0,
+     6.8
+    ]
+   },
+   "C-B": {
+    "what": "judge selection inside classes, blocks 0 to 9 only",
+    "n": 10,
+    "mean": 3.259999999999998,
+    "sd": 3.14755637139529,
+    "ci95": [
+     1.0083738127904112,
+     5.511626187209584
+    ],
+    "p_t": 0.00960188378402671,
+    "p_signflip": 0.013671875,
+    "positive": 9,
+    "negative": 1,
+    "diffs": [
+     1.3,
+     1.4,
+     2.3,
+     8.2,
+     3.8,
+     2.4,
+     6.0,
+     5.6,
+     4.7,
+     -3.1
+    ]
+   },
+   "D-C": {
+    "what": "skewed class counts",
+    "n": 10,
+    "mean": 2.0799999999999983,
+    "sd": 3.8299405275336142,
+    "ci95": [
+     -0.6597744058281032,
+     4.8197744058281
+    ],
+    "p_t": 0.12003377311562638,
+    "p_signflip": 0.103515625,
+    "positive": 8,
+    "negative": 2,
+    "diffs": [
+     1.2,
+     -3.9,
+     3.6,
+     3.3,
+     0.1,
+     5.2,
+     0.2,
+     -0.4,
+     1.2,
+     10.3
+    ]
+   },
+   "D-F": {
+    "what": "total",
+    "n": 10,
+    "mean": 8.999999999999996,
+    "sd": 4.122836132782601,
+    "ci95": [
+     6.050700700228575,
+     11.949299299771418
+    ],
+    "p_t": 7.042287917707142e-05,
+    "p_signflip": 0.001953125,
+    "positive": 10,
+    "negative": 0,
+    "diffs": [
+     8.5,
+     2.6,
+     11.2,
+     15.5,
+     7.7,
+     10.8,
+     7.5,
+     3.3,
+     8.9,
+     14.0
+    ]
+   }
+  },
+  "step_gaps": {
+   "(B-F) - (C-B)": {
+    "n": 10,
+    "mean": 0.40000000000000285,
+    "sd": 5.171503112678591,
+    "ci95": [
+     -3.2994704659034158,
+     4.099470465903422
+    ],
+    "p_t": 0.8122572154374927,
+    "p_signflip": 0.81640625,
+    "positive": 5,
+    "negative": 4,
+    "diffs": [
+     4.7,
+     3.7,
+     3.0,
+     -4.2,
+     0.0,
+     0.8,
+     -4.7,
+     -7.5,
+     -1.7,
+     9.9
+    ]
+   },
+   "(D-C) - (C-B)": {
+    "n": 10,
+    "mean": -1.1799999999999997,
+    "sd": 5.989398040612168,
+    "ci95": [
+     -5.464557250959082,
+     3.1045572509590826
+    ],
+    "p_t": 0.5487341569906148,
+    "p_signflip": 0.57421875,
+    "positive": 3,
+    "negative": 7,
+    "diffs": [
+     -0.1,
+     -5.3,
+     1.3,
+     -4.9,
+     -3.7,
+     2.8,
+     -5.8,
+     -6.0,
+     -3.5,
+     13.4
+    ]
+   },
+   "(B-F) - (D-C)": {
+    "n": 10,
+    "mean": 1.5800000000000025,
+    "sd": 3.637703793451148,
+    "ci95": [
+     -1.0222565305209608,
+     4.182256530520966
+    ],
+    "p_t": 0.2028375069745557,
+    "p_signflip": 0.212890625,
+    "positive": 7,
+    "negative": 3,
+    "diffs": [
+     4.8,
+     9.0,
+     1.7,
+     0.7,
+     3.7,
+     -2.0,
+     1.1,
+     -1.5,
+     1.8,
+     -3.5
+    ]
+   }
+  },
+  "recall_diffs": {
+   "B-F": {
+    "World": {
+     "n": 10,
+     "mean": 1.8000000000000014,
+     "sd": 4.350223493620123,
+     "ci95": [
+      -1.3119624186769856,
+      4.911962418676988
+     ],
+     "p_t": 0.22314303240015917,
+     "p_signflip": 0.232421875,
+     "positive": 5,
+     "negative": 5,
+     "diffs": [
+      3.6,
+      -2.4,
+      2.8,
+      6.8,
+      6.8,
+      -3.2,
+      -0.4,
+      -2.8,
+      -1.2,
+      8.0
+     ]
+    },
+    "Sports": {
+     "n": 10,
+     "mean": -0.6399999999999963,
+     "sd": 1.5572054742033539,
+     "ci95": [
+      -1.7539576899866893,
+      0.47395768998669663
+     ],
+     "p_t": 0.22601378054608318,
+     "p_signflip": 0.2734375,
+     "positive": 3,
+     "negative": 6,
+     "diffs": [
+      0.8,
+      -0.8,
+      0.0,
+      -0.8,
+      0.4,
+      -4.0,
+      -1.6,
+      -0.4,
+      1.6,
+      -1.6
+     ]
+    },
+    "Business": {
+     "n": 10,
+     "mean": -1.479999999999994,
+     "sd": 2.1831679326662456,
+     "ci95": [
+      -3.041744257526492,
+      0.08174425752650394
+     ],
+     "p_t": 0.06064999014644788,
+     "p_signflip": 0.01953125,
+     "positive": 1,
+     "negative": 9,
+     "diffs": [
+      -2.0,
+      -7.2,
+      -2.0,
+      -0.4,
+      -0.4,
+      -0.4,
+      -0.8,
+      0.8,
+      -1.6,
+      -0.8
+     ]
+    },
+    "Sci/Tech": {
+     "n": 10,
+     "mean": 14.959999999999999,
+     "sd": 10.110852255538768,
+     "ci95": [
+      7.72713201375127,
+      22.19286798624873
+     ],
+     "p_t": 0.001153994582468268,
+     "p_signflip": 0.00390625,
+     "positive": 9,
+     "negative": 1,
+     "diffs": [
+      21.6,
+      30.8,
+      20.4,
+      10.4,
+      8.4,
+      20.4,
+      8.0,
+      -5.2,
+      13.2,
+      21.6
+     ]
+    }
+   },
+   "D-C": {
+    "World": {
+     "n": 10,
+     "mean": 3.080000000000001,
+     "sd": 2.745825113796495,
+     "ci95": [
+      1.1157550422579923,
+      5.044244957742009
+     ],
+     "p_t": 0.006243855349022019,
+     "p_signflip": 0.015625,
+     "positive": 7,
+     "negative": 3,
+     "diffs": [
+      4.8,
+      4.4,
+      -0.4,
+      5.2,
+      2.0,
+      -0.4,
+      5.6,
+      4.0,
+      6.4,
+      -0.8
+     ]
+    },
+    "Sports": {
+     "n": 10,
+     "mean": -1.8000000000000014,
+     "sd": 3.421500645428358,
+     "ci95": [
+      -4.247594115490264,
+      0.6475941154902609
+     ],
+     "p_t": 0.1305468972920831,
+     "p_signflip": 0.07421875,
+     "positive": 2,
+     "negative": 7,
+     "diffs": [
+      -2.0,
+      -3.2,
+      -1.2,
+      0.0,
+      -10.8,
+      -0.4,
+      0.8,
+      1.2,
+      -0.8,
+      -1.6
+     ]
+    },
+    "Business": {
+     "n": 10,
+     "mean": -8.560000000000004,
+     "sd": 7.761328637689697,
+     "ci95": [
+      -14.112120040479219,
+      -3.007879959520789
+     ],
+     "p_t": 0.006855050512582519,
+     "p_signflip": 0.0078125,
+     "positive": 1,
+     "negative": 8,
+     "diffs": [
+      -12.8,
+      -22.4,
+      -7.6,
+      -7.2,
+      -2.0,
+      -6.4,
+      1.2,
+      -19.2,
+      0.0,
+      -9.2
+     ]
+    },
+    "Sci/Tech": {
+     "n": 10,
+     "mean": 15.600000000000003,
+     "sd": 16.67573086854066,
+     "ci95": [
+      3.670900761081251,
+      27.529099238918754
+     ],
+     "p_t": 0.016004092422986314,
+     "p_signflip": 0.01171875,
+     "positive": 8,
+     "negative": 2,
+     "diffs": [
+      14.8,
+      5.6,
+      23.6,
+      15.2,
+      11.2,
+      28.0,
+      -6.8,
+      12.4,
+      -0.8,
+      52.8
+     ]
+    }
+   },
+   "D-F": {
+    "World": {
+     "n": 10,
+     "mean": 9.760000000000002,
+     "sd": 4.366335865332503,
+     "ci95": [
+      6.636511484946998,
+      12.883488515053006
+     ],
+     "p_t": 5.865106349359594e-05,
+     "p_signflip": 0.001953125,
+     "positive": 10,
+     "negative": 0,
+     "diffs": [
+      12.0,
+      10.4,
+      8.0,
+      16.0,
+      11.6,
+      5.6,
+      7.2,
+      4.0,
+      6.0,
+      16.8
+     ]
+    },
+    "Sports": {
+     "n": 10,
+     "mean": -2.479999999999998,
+     "sd": 3.5667601233861785,
+     "ci95": [
+      -5.031506486205081,
+      0.07150648620508449
+     ],
+     "p_t": 0.05545261206996751,
+     "p_signflip": 0.01171875,
+     "positive": 1,
+     "negative": 8,
+     "diffs": [
+      -0.4,
+      -3.2,
+      -2.0,
+      -0.8,
+      -12.0,
+      -2.0,
+      -1.6,
+      0.4,
+      0.0,
+      -3.2
+     ]
+    },
+    "Business": {
+     "n": 10,
+     "mean": -15.639999999999997,
+     "sd": 8.286964328255415,
+     "ci95": [
+      -21.56813716175006,
+      -9.711862838249935
+     ],
+     "p_t": 0.00021057404462129645,
+     "p_signflip": 0.001953125,
+     "positive": 0,
+     "negative": 10,
+     "diffs": [
+      -26.4,
+      -29.6,
+      -12.0,
+      -14.8,
+      -4.0,
+      -9.6,
+      -13.6,
+      -24.0,
+      -9.2,
+      -13.2
+     ]
+    },
+    "Sci/Tech": {
+     "n": 10,
+     "mean": 44.36,
+     "sd": 10.169147238365445,
+     "ci95": [
+      37.08543029520276,
+      51.63456970479724
+     ],
+     "p_t": 2.3301189667751996e-07,
+     "p_signflip": 0.001953125,
+     "positive": 10,
+     "negative": 0,
+     "diffs": [
+      48.8,
+      32.8,
+      50.8,
+      61.6,
+      35.2,
+      49.2,
+      38.0,
+      32.8,
+      38.8,
+      55.6
+     ]
+    }
+   }
+  },
+  "total_shown": true
+ },
+ "accuracy": {
+  "F": {
+   "mean": 77.66000000000001,
+   "sd": 2.6500314463543013,
+   "per_block": [
+    78.3,
+    79.9,
+    76.7,
+    73.1,
+    77.2,
+    77.4,
+    79.3,
+    81.3,
+    79.7,
+    73.7
+   ]
+  },
+  "B": {
+   "mean": 81.32000000000001,
+   "sd": 2.3117093242879783,
+   "per_block": [
+    84.3,
+    85.0,
+    82.0,
+    77.1,
+    81.0,
+    80.6,
+    80.6,
+    79.4,
+    82.7,
+    80.5
+   ]
+  },
+  "C": {
+   "mean": 84.58,
+   "sd": 2.8137756366372435,
+   "per_block": [
+    85.6,
+    86.4,
+    84.3,
+    85.3,
+    84.8,
+    83.0,
+    86.6,
+    85.0,
+    87.4,
+    77.4
+   ]
+  },
+  "D": {
+   "mean": 86.66,
+   "sd": 2.0331693922980896,
+   "per_block": [
+    86.8,
+    82.5,
+    87.9,
+    88.6,
+    84.9,
+    88.2,
+    86.8,
+    84.6,
+    88.6,
+    87.7
+   ]
+  }
+ },
+ "recall": {
+  "F": {
+   "World": 78.36000000000001,
+   "Sports": 99.12,
+   "Business": 94.79999999999998,
+   "Sci/Tech": 38.36
+  },
+  "B": {
+   "World": 80.16,
+   "Sports": 98.48000000000002,
+   "Business": 93.32000000000001,
+   "Sci/Tech": 53.31999999999999
+  },
+  "C": {
+   "World": 85.04,
+   "Sports": 98.44,
+   "Business": 87.72,
+   "Sci/Tech": 67.12
+  },
+  "D": {
+   "World": 88.12,
+   "Sports": 96.64000000000001,
+   "Business": 79.16,
+   "Sci/Tech": 82.72
+  }
+ },
+ "unreadable": {
+  "F": 0,
+  "B": 0,
+  "C": 0,
+  "D": 0
+ },
+ "not_exact_label": {
+  "F": 0,
+  "B": 0,
+  "C": 0,
+  "D": 0
+ },
+ "judge_on_test": {
+  "World": {
+   "articles": 250,
+   "another_class": 65,
+   "unreadable": 41
+  },
+  "Sports": {
+   "articles": 250,
+   "another_class": 3,
+   "unreadable": 0
+  },
+  "Business": {
+   "articles": 250,
+   "another_class": 9,
+   "unreadable": 6
+  },
+  "Sci/Tech": {
+   "articles": 250,
+   "another_class": 166,
+   "unreadable": 19
+  }
+ },
+ "filter": {
+  "per_block": {
+   "0": {
+    "n": 908,
+    "kept_by_label": [
+     166,
+     301,
+     346,
+     95
+    ],
+    "wrong": 67,
+    "wrong_labels_before": 800,
+    "correct_dropped": 359,
+    "leftover_true_by_given": [
+     [
+      0,
+      3,
+      15,
+      2
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      1,
+      43,
+      0
+     ]
+    ],
+    "judge_recall": [
+     0.574,
+     0.984,
+     0.962,
+     0.292
+    ],
+    "not_returned_block": {
+     "World": {
+      "articles": 500,
+      "another_class": 132,
+      "unreadable": 81
+     },
+     "Sports": {
+      "articles": 500,
+      "another_class": 8,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 500,
+      "another_class": 13,
+      "unreadable": 6
+     },
+     "Sci/Tech": {
+      "articles": 500,
+      "another_class": 323,
+      "unreadable": 31
+     }
+    },
+    "not_returned_dropped_correct": {
+     "World": {
+      "articles": 296,
+      "another_class": 81,
+      "unreadable": 49
+     },
+     "Sports": {
+      "articles": 301,
+      "another_class": 4,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 294,
+      "another_class": 5,
+      "unreadable": 2
+     },
+     "Sci/Tech": {
+      "articles": 309,
+      "another_class": 197,
+      "unreadable": 21
+     }
+    },
+    "not_returned_C": {
+     "World": {
+      "articles": 166,
+      "another_class": 51,
+      "unreadable": 26
+     },
+     "Sports": {
+      "articles": 301,
+      "another_class": 6,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 346,
+      "another_class": 7,
+      "unreadable": 2
+     },
+     "Sci/Tech": {
+      "articles": 95,
+      "another_class": 63,
+      "unreadable": 5
+     }
+    },
+    "error_rate": {
+     "F": 0.07378854625550661,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0
+    },
+    "not_returned_share_C": 0.1762114537444934,
+    "positions_changed_B_to_C": 160
+   },
+   "1": {
+    "n": 926,
+    "kept_by_label": [
+     183,
+     294,
+     355,
+     94
+    ],
+    "wrong": 67,
+    "wrong_labels_before": 800,
+    "correct_dropped": 341,
+    "leftover_true_by_given": [
+     [
+      0,
+      5,
+      12,
+      2
+     ],
+     [
+      0,
+      0,
+      2,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      45,
+      0
+     ]
+    ],
+    "judge_recall": [
+     0.598,
+     0.982,
+     0.978,
+     0.306
+    ],
+    "not_returned_block": {
+     "World": {
+      "articles": 500,
+      "another_class": 141,
+      "unreadable": 60
+     },
+     "Sports": {
+      "articles": 500,
+      "another_class": 9,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 500,
+      "another_class": 9,
+      "unreadable": 2
+     },
+     "Sci/Tech": {
+      "articles": 500,
+      "another_class": 317,
+      "unreadable": 30
+     }
+    },
+    "not_returned_dropped_correct": {
+     "World": {
+      "articles": 305,
+      "another_class": 88,
+      "unreadable": 34
+     },
+     "Sports": {
+      "articles": 293,
+      "another_class": 4,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 302,
+      "another_class": 5,
+      "unreadable": 1
+     },
+     "Sci/Tech": {
+      "articles": 300,
+      "another_class": 188,
+      "unreadable": 21
+     }
+    },
+    "not_returned_C": {
+     "World": {
+      "articles": 183,
+      "another_class": 44,
+      "unreadable": 19
+     },
+     "Sports": {
+      "articles": 294,
+      "another_class": 6,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 355,
+      "another_class": 6,
+      "unreadable": 1
+     },
+     "Sci/Tech": {
+      "articles": 94,
+      "another_class": 56,
+      "unreadable": 5
+     }
+    },
+    "error_rate": {
+     "F": 0.07235421166306695,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0
+    },
+    "not_returned_share_C": 0.14794816414686826,
+    "positions_changed_B_to_C": 137
+   },
+   "2": {
+    "n": 894,
+    "kept_by_label": [
+     166,
+     300,
+     339,
+     89
+    ],
+    "wrong": 54,
+    "wrong_labels_before": 800,
+    "correct_dropped": 360,
+    "leftover_true_by_given": [
+     [
+      0,
+      1,
+      9,
+      3
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      39,
+      0
+     ]
+    ],
+    "judge_recall": [
+     0.566,
+     0.99,
+     0.964,
+     0.29
+    ],
+    "not_returned_block": {
+     "World": {
+      "articles": 500,
+      "another_class": 123,
+      "unreadable": 94
+     },
+     "Sports": {
+      "articles": 500,
+      "another_class": 3,
+      "unreadable": 2
+     },
+     "Business": {
+      "articles": 500,
+      "another_class": 13,
+      "unreadable": 5
+     },
+     "Sci/Tech": {
+      "articles": 500,
+      "another_class": 326,
+      "unreadable": 29
+     }
+    },
+    "not_returned_dropped_correct": {
+     "World": {
+      "articles": 296,
+      "another_class": 71,
+      "unreadable": 60
+     },
+     "Sports": {
+      "articles": 299,
+      "another_class": 1,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 304,
+      "another_class": 10,
+      "unreadable": 3
+     },
+     "Sci/Tech": {
+      "articles": 301,
+      "another_class": 199,
+      "unreadable": 16
+     }
+    },
+    "not_returned_C": {
+     "World": {
+      "articles": 166,
+      "another_class": 47,
+      "unreadable": 28
+     },
+     "Sports": {
+      "articles": 300,
+      "another_class": 2,
+      "unreadable": 2
+     },
+     "Business": {
+      "articles": 339,
+      "another_class": 9,
+      "unreadable": 2
+     },
+     "Sci/Tech": {
+      "articles": 89,
+      "another_class": 54,
+      "unreadable": 5
+     }
+    },
+    "error_rate": {
+     "F": 0.06040268456375839,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0
+    },
+    "not_returned_share_C": 0.16666666666666666,
+    "positions_changed_B_to_C": 149
+   },
+   "3": {
+    "n": 928,
+    "kept_by_label": [
+     162,
+     312,
+     384,
+     70
+    ],
+    "wrong": 88,
+    "wrong_labels_before": 800,
+    "correct_dropped": 360,
+    "leftover_true_by_given": [
+     [
+      0,
+      2,
+      12,
+      8
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      2,
+      0,
+      61,
+      0
+     ]
+    ],
+    "judge_recall": [
+     0.562,
+     0.984,
+     0.976,
+     0.214
+    ],
+    "not_returned_block": {
+     "World": {
+      "articles": 500,
+      "another_class": 123,
+      "unreadable": 96
+     },
+     "Sports": {
+      "articles": 500,
+      "another_class": 6,
+      "unreadable": 2
+     },
+     "Business": {
+      "articles": 500,
+      "another_class": 9,
+      "unreadable": 3
+     },
+     "Sci/Tech": {
+      "articles": 500,
+      "another_class": 364,
+      "unreadable": 29
+     }
+    },
+    "not_returned_dropped_correct": {
+     "World": {
+      "articles": 281,
+      "another_class": 67,
+      "unreadable": 54
+     },
+     "Sports": {
+      "articles": 313,
+      "another_class": 4,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 318,
+      "another_class": 6,
+      "unreadable": 2
+     },
+     "Sci/Tech": {
+      "articles": 288,
+      "another_class": 207,
+      "unreadable": 20
+     }
+    },
+    "not_returned_C": {
+     "World": {
+      "articles": 162,
+      "another_class": 39,
+      "unreadable": 30
+     },
+     "Sports": {
+      "articles": 312,
+      "another_class": 3,
+      "unreadable": 1
+     },
+     "Business": {
+      "articles": 384,
+      "another_class": 7,
+      "unreadable": 3
+     },
+     "Sci/Tech": {
+      "articles": 70,
+      "another_class": 47,
+      "unreadable": 1
+     }
+    },
+    "error_rate": {
+     "F": 0.09482758620689655,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0
+    },
+    "not_returned_share_C": 0.1411637931034483,
+    "positions_changed_B_to_C": 131
+   },
+   "4": {
+    "n": 898,
+    "kept_by_label": [
+     167,
+     294,
+     348,
+     89
+    ],
+    "wrong": 67,
+    "wrong_labels_before": 800,
+    "correct_dropped": 369,
+    "leftover_true_by_given": [
+     [
+      0,
+      2,
+      7,
+      7
+     ],
+     [
+      0,
+      0,
+      2,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      2,
+      44,
+      0
+     ]
+    ],
+    "judge_recall": [
+     0.562,
+     0.982,
+     0.984,
+     0.264
+    ],
+    "not_returned_block": {
+     "World": {
+      "articles": 500,
+      "another_class": 134,
+      "unreadable": 85
+     },
+     "Sports": {
+      "articles": 500,
+      "another_class": 9,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 500,
+      "another_class": 5,
+      "unreadable": 3
+     },
+     "Sci/Tech": {
+      "articles": 500,
+      "another_class": 340,
+      "unreadable": 28
+     }
+    },
+    "not_returned_dropped_correct": {
+     "World": {
+      "articles": 307,
+      "another_class": 86,
+      "unreadable": 56
+     },
+     "Sports": {
+      "articles": 294,
+      "another_class": 4,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 300,
+      "another_class": 2,
+      "unreadable": 3
+     },
+     "Sci/Tech": {
+      "articles": 299,
+      "another_class": 201,
+      "unreadable": 17
+     }
+    },
+    "not_returned_C": {
+     "World": {
+      "articles": 167,
+      "another_class": 42,
+      "unreadable": 29
+     },
+     "Sports": {
+      "articles": 294,
+      "another_class": 5,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 348,
+      "another_class": 4,
+      "unreadable": 1
+     },
+     "Sci/Tech": {
+      "articles": 89,
+      "another_class": 57,
+      "unreadable": 4
+     }
+    },
+    "error_rate": {
+     "F": 0.07461024498886415,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0
+    },
+    "not_returned_share_C": 0.15812917594654788,
+    "positions_changed_B_to_C": 142
+   },
+   "5": {
+    "n": 905,
+    "kept_by_label": [
+     180,
+     305,
+     322,
+     98
+    ],
+    "wrong": 56,
+    "wrong_labels_before": 800,
+    "correct_dropped": 351,
+    "leftover_true_by_given": [
+     [
+      0,
+      4,
+      4,
+      5
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      2,
+      40,
+      0
+     ]
+    ],
+    "judge_recall": [
+     0.596,
+     0.988,
+     0.964,
+     0.302
+    ],
+    "not_returned_block": {
+     "World": {
+      "articles": 500,
+      "another_class": 125,
+      "unreadable": 77
+     },
+     "Sports": {
+      "articles": 500,
+      "another_class": 4,
+      "unreadable": 2
+     },
+     "Business": {
+      "articles": 500,
+      "another_class": 10,
+      "unreadable": 8
+     },
+     "Sci/Tech": {
+      "articles": 500,
+      "another_class": 319,
+      "unreadable": 30
+     }
+    },
+    "not_returned_dropped_correct": {
+     "World": {
+      "articles": 305,
+      "another_class": 78,
+      "unreadable": 48
+     },
+     "Sports": {
+      "articles": 302,
+      "another_class": 3,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 291,
+      "another_class": 7,
+      "unreadable": 6
+     },
+     "Sci/Tech": {
+      "articles": 302,
+      "another_class": 190,
+      "unreadable": 19
+     }
+    },
+    "not_returned_C": {
+     "World": {
+      "articles": 180,
+      "another_class": 44,
+      "unreadable": 25
+     },
+     "Sports": {
+      "articles": 305,
+      "another_class": 2,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 322,
+      "another_class": 7,
+      "unreadable": 4
+     },
+     "Sci/Tech": {
+      "articles": 98,
+      "another_class": 65,
+      "unreadable": 10
+     }
+    },
+    "error_rate": {
+     "F": 0.061878453038674036,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0
+    },
+    "not_returned_share_C": 0.1734806629834254,
+    "positions_changed_B_to_C": 157
+   },
+   "6": {
+    "n": 878,
+    "kept_by_label": [
+     159,
+     304,
+     326,
+     89
+    ],
+    "wrong": 59,
+    "wrong_labels_before": 800,
+    "correct_dropped": 381,
+    "leftover_true_by_given": [
+     [
+      0,
+      4,
+      13,
+      5
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      35,
+      0
+     ]
+    ],
+    "judge_recall": [
+     0.528,
+     0.986,
+     0.964,
+     0.28
+    ],
+    "not_returned_block": {
+     "World": {
+      "articles": 500,
+      "another_class": 136,
+      "unreadable": 100
+     },
+     "Sports": {
+      "articles": 500,
+      "another_class": 4,
+      "unreadable": 3
+     },
+     "Business": {
+      "articles": 500,
+      "another_class": 10,
+      "unreadable": 8
+     },
+     "Sci/Tech": {
+      "articles": 500,
+      "another_class": 330,
+      "unreadable": 30
+     }
+    },
+    "not_returned_dropped_correct": {
+     "World": {
+      "articles": 289,
+      "another_class": 74,
+      "unreadable": 58
+     },
+     "Sports": {
+      "articles": 305,
+      "another_class": 2,
+      "unreadable": 3
+     },
+     "Business": {
+      "articles": 290,
+      "another_class": 7,
+      "unreadable": 5
+     },
+     "Sci/Tech": {
+      "articles": 316,
+      "another_class": 215,
+      "unreadable": 17
+     }
+    },
+    "not_returned_C": {
+     "World": {
+      "articles": 159,
+      "another_class": 44,
+      "unreadable": 32
+     },
+     "Sports": {
+      "articles": 304,
+      "another_class": 2,
+      "unreadable": 2
+     },
+     "Business": {
+      "articles": 326,
+      "another_class": 8,
+      "unreadable": 4
+     },
+     "Sci/Tech": {
+      "articles": 89,
+      "another_class": 63,
+      "unreadable": 1
+     }
+    },
+    "error_rate": {
+     "F": 0.06719817767653759,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0
+    },
+    "not_returned_share_C": 0.1776765375854214,
+    "positions_changed_B_to_C": 156
+   },
+   "7": {
+    "n": 878,
+    "kept_by_label": [
+     170,
+     299,
+     335,
+     74
+    ],
+    "wrong": 64,
+    "wrong_labels_before": 800,
+    "correct_dropped": 386,
+    "leftover_true_by_given": [
+     [
+      0,
+      0,
+      10,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      51,
+      0
+     ]
+    ],
+    "judge_recall": [
+     0.588,
+     0.978,
+     0.964,
+     0.248
+    ],
+    "not_returned_block": {
+     "World": {
+      "articles": 500,
+      "another_class": 123,
+      "unreadable": 83
+     },
+     "Sports": {
+      "articles": 500,
+      "another_class": 7,
+      "unreadable": 4
+     },
+     "Business": {
+      "articles": 500,
+      "another_class": 9,
+      "unreadable": 9
+     },
+     "Sci/Tech": {
+      "articles": 500,
+      "another_class": 346,
+      "unreadable": 30
+     }
+    },
+    "not_returned_dropped_correct": {
+     "World": {
+      "articles": 304,
+      "another_class": 81,
+      "unreadable": 53
+     },
+     "Sports": {
+      "articles": 304,
+      "another_class": 5,
+      "unreadable": 1
+     },
+     "Business": {
+      "articles": 285,
+      "another_class": 5,
+      "unreadable": 6
+     },
+     "Sci/Tech": {
+      "articles": 307,
+      "another_class": 217,
+      "unreadable": 18
+     }
+    },
+    "not_returned_C": {
+     "World": {
+      "articles": 170,
+      "another_class": 41,
+      "unreadable": 26
+     },
+     "Sports": {
+      "articles": 299,
+      "another_class": 6,
+      "unreadable": 2
+     },
+     "Business": {
+      "articles": 335,
+      "another_class": 8,
+      "unreadable": 7
+     },
+     "Sci/Tech": {
+      "articles": 74,
+      "another_class": 55,
+      "unreadable": 4
+     }
+    },
+    "error_rate": {
+     "F": 0.07289293849658314,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0
+    },
+    "not_returned_share_C": 0.16970387243735763,
+    "positions_changed_B_to_C": 149
+   },
+   "8": {
+    "n": 912,
+    "kept_by_label": [
+     162,
+     306,
+     344,
+     100
+    ],
+    "wrong": 56,
+    "wrong_labels_before": 800,
+    "correct_dropped": 344,
+    "leftover_true_by_given": [
+     [
+      0,
+      2,
+      8,
+      2
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      42,
+      0
+     ]
+    ],
+    "judge_recall": [
+     0.566,
+     0.986,
+     0.98,
+     0.29
+    ],
+    "not_returned_block": {
+     "World": {
+      "articles": 500,
+      "another_class": 136,
+      "unreadable": 81
+     },
+     "Sports": {
+      "articles": 500,
+      "another_class": 2,
+      "unreadable": 5
+     },
+     "Business": {
+      "articles": 500,
+      "another_class": 4,
+      "unreadable": 6
+     },
+     "Sci/Tech": {
+      "articles": 500,
+      "another_class": 319,
+      "unreadable": 36
+     }
+    },
+    "not_returned_dropped_correct": {
+     "World": {
+      "articles": 291,
+      "another_class": 83,
+      "unreadable": 46
+     },
+     "Sports": {
+      "articles": 306,
+      "another_class": 1,
+      "unreadable": 2
+     },
+     "Business": {
+      "articles": 298,
+      "another_class": 2,
+      "unreadable": 3
+     },
+     "Sci/Tech": {
+      "articles": 305,
+      "another_class": 187,
+      "unreadable": 20
+     }
+    },
+    "not_returned_C": {
+     "World": {
+      "articles": 162,
+      "another_class": 45,
+      "unreadable": 31
+     },
+     "Sports": {
+      "articles": 306,
+      "another_class": 2,
+      "unreadable": 4
+     },
+     "Business": {
+      "articles": 344,
+      "another_class": 4,
+      "unreadable": 5
+     },
+     "Sci/Tech": {
+      "articles": 100,
+      "another_class": 66,
+      "unreadable": 7
+     }
+    },
+    "error_rate": {
+     "F": 0.06140350877192982,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0
+    },
+    "not_returned_share_C": 0.17982456140350878,
+    "positions_changed_B_to_C": 164
+   },
+   "9": {
+    "n": 922,
+    "kept_by_label": [
+     184,
+     310,
+     331,
+     97
+    ],
+    "wrong": 71,
+    "wrong_labels_before": 800,
+    "correct_dropped": 349,
+    "leftover_true_by_given": [
+     [
+      0,
+      3,
+      8,
+      6
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      49,
+      0
+     ]
+    ],
+    "judge_recall": [
+     0.598,
+     0.98,
+     0.962,
+     0.288
+    ],
+    "not_returned_block": {
+     "World": {
+      "articles": 500,
+      "another_class": 129,
+      "unreadable": 72
+     },
+     "Sports": {
+      "articles": 500,
+      "another_class": 9,
+      "unreadable": 1
+     },
+     "Business": {
+      "articles": 500,
+      "another_class": 13,
+      "unreadable": 6
+     },
+     "Sci/Tech": {
+      "articles": 500,
+      "another_class": 323,
+      "unreadable": 33
+     }
+    },
+    "not_returned_dropped_correct": {
+     "World": {
+      "articles": 296,
+      "another_class": 73,
+      "unreadable": 40
+     },
+     "Sports": {
+      "articles": 309,
+      "another_class": 3,
+      "unreadable": 1
+     },
+     "Business": {
+      "articles": 283,
+      "another_class": 6,
+      "unreadable": 4
+     },
+     "Sci/Tech": {
+      "articles": 312,
+      "another_class": 202,
+      "unreadable": 20
+     }
+    },
+    "not_returned_C": {
+     "World": {
+      "articles": 184,
+      "another_class": 48,
+      "unreadable": 26
+     },
+     "Sports": {
+      "articles": 310,
+      "another_class": 4,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 331,
+      "another_class": 8,
+      "unreadable": 5
+     },
+     "Sci/Tech": {
+      "articles": 97,
+      "another_class": 63,
+      "unreadable": 5
+     }
+    },
+    "error_rate": {
+     "F": 0.0770065075921909,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0
+    },
+    "not_returned_share_C": 0.17245119305856832,
+    "positions_changed_B_to_C": 159
+   },
+   "10": {
+    "n": 900,
+    "kept_by_label": [
+     181,
+     300,
+     322,
+     97
+    ],
+    "wrong": 54,
+    "wrong_labels_before": 800,
+    "correct_dropped": 354,
+    "leftover_true_by_given": [
+     [
+      0,
+      2,
+      5,
+      3
+     ],
+     [
+      0,
+      0,
+      3,
+      0
+     ],
+     [
+      0,
+      2,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      38,
+      0
+     ]
+    ],
+    "judge_recall": [
+     0.59,
+     0.982,
+     0.966,
+     0.308
+    ],
+    "not_returned_block": {
+     "World": {
+      "articles": 500,
+      "another_class": 130,
+      "unreadable": 75
+     },
+     "Sports": {
+      "articles": 500,
+      "another_class": 9,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 500,
+      "another_class": 10,
+      "unreadable": 7
+     },
+     "Sci/Tech": {
+      "articles": 500,
+      "another_class": 313,
+      "unreadable": 33
+     }
+    },
+    "not_returned_dropped_correct": {
+     "World": {
+      "articles": 297,
+      "another_class": 74,
+      "unreadable": 43
+     },
+     "Sports": {
+      "articles": 301,
+      "another_class": 5,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 286,
+      "another_class": 5,
+      "unreadable": 5
+     },
+     "Sci/Tech": {
+      "articles": 316,
+      "another_class": 201,
+      "unreadable": 21
+     }
+    },
+    "not_returned_C": {
+     "World": {
+      "articles": 181,
+      "another_class": 47,
+      "unreadable": 27
+     },
+     "Sports": {
+      "articles": 300,
+      "another_class": 2,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 322,
+      "another_class": 8,
+      "unreadable": 4
+     },
+     "Sci/Tech": {
+      "articles": 97,
+      "another_class": 63,
+      "unreadable": 6
+     }
+    },
+    "error_rate": {
+     "F": 0.06,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0
+    },
+    "not_returned_share_C": 0.17444444444444446,
+    "positions_changed_B_to_C": 157
+   },
+   "11": {
+    "n": 889,
+    "kept_by_label": [
+     165,
+     301,
+     341,
+     82
+    ],
+    "wrong": 59,
+    "wrong_labels_before": 800,
+    "correct_dropped": 370,
+    "leftover_true_by_given": [
+     [
+      0,
+      2,
+      8,
+      5
+     ],
+     [
+      0,
+      0,
+      2,
+      0
+     ],
+     [
+      1,
+      3,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      37,
+      0
+     ]
+    ],
+    "judge_recall": [
+     0.58,
+     0.982,
+     0.972,
+     0.27
+    ],
+    "not_returned_block": {
+     "World": {
+      "articles": 500,
+      "another_class": 128,
+      "unreadable": 82
+     },
+     "Sports": {
+      "articles": 500,
+      "another_class": 9,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 500,
+      "another_class": 11,
+      "unreadable": 3
+     },
+     "Sci/Tech": {
+      "articles": 500,
+      "another_class": 330,
+      "unreadable": 35
+     }
+    },
+    "not_returned_dropped_correct": {
+     "World": {
+      "articles": 293,
+      "another_class": 80,
+      "unreadable": 49
+     },
+     "Sports": {
+      "articles": 300,
+      "another_class": 5,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 302,
+      "another_class": 6,
+      "unreadable": 2
+     },
+     "Sci/Tech": {
+      "articles": 305,
+      "another_class": 208,
+      "unreadable": 20
+     }
+    },
+    "not_returned_C": {
+     "World": {
+      "articles": 165,
+      "another_class": 40,
+      "unreadable": 31
+     },
+     "Sports": {
+      "articles": 301,
+      "another_class": 4,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 341,
+      "another_class": 8,
+      "unreadable": 1
+     },
+     "Sci/Tech": {
+      "articles": 82,
+      "another_class": 57,
+      "unreadable": 4
+     }
+    },
+    "error_rate": {
+     "F": 0.06636670416197975,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0
+    },
+    "not_returned_share_C": 0.16310461192350956,
+    "positions_changed_B_to_C": 145
+   },
+   "12": {
+    "n": 910,
+    "kept_by_label": [
+     171,
+     319,
+     339,
+     81
+    ],
+    "wrong": 65,
+    "wrong_labels_before": 800,
+    "correct_dropped": 355,
+    "leftover_true_by_given": [
+     [
+      0,
+      4,
+      10,
+      5
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      44,
+      0
+     ]
+    ],
+    "judge_recall": [
+     0.558,
+     0.982,
+     0.97,
+     0.26
+    ],
+    "not_returned_block": {
+     "World": {
+      "articles": 500,
+      "another_class": 130,
+      "unreadable": 91
+     },
+     "Sports": {
+      "articles": 500,
+      "another_class": 7,
+      "unreadable": 2
+     },
+     "Business": {
+      "articles": 500,
+      "another_class": 8,
+      "unreadable": 7
+     },
+     "Sci/Tech": {
+      "articles": 500,
+      "another_class": 347,
+      "unreadable": 23
+     }
+    },
+    "not_returned_dropped_correct": {
+     "World": {
+      "articles": 290,
+      "another_class": 73,
+      "unreadable": 47
+     },
+     "Sports": {
+      "articles": 320,
+      "another_class": 5,
+      "unreadable": 1
+     },
+     "Business": {
+      "articles": 295,
+      "another_class": 6,
+      "unreadable": 4
+     },
+     "Sci/Tech": {
+      "articles": 295,
+      "another_class": 205,
+      "unreadable": 14
+     }
+    },
+    "not_returned_C": {
+     "World": {
+      "articles": 171,
+      "another_class": 49,
+      "unreadable": 22
+     },
+     "Sports": {
+      "articles": 319,
+      "another_class": 2,
+      "unreadable": 1
+     },
+     "Business": {
+      "articles": 339,
+      "another_class": 6,
+      "unreadable": 5
+     },
+     "Sci/Tech": {
+      "articles": 81,
+      "another_class": 59,
+      "unreadable": 2
+     }
+    },
+    "error_rate": {
+     "F": 0.07142857142857142,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0
+    },
+    "not_returned_share_C": 0.16043956043956045,
+    "positions_changed_B_to_C": 146
+   },
+   "13": {
+    "n": 891,
+    "kept_by_label": [
+     178,
+     299,
+     323,
+     91
+    ],
+    "wrong": 49,
+    "wrong_labels_before": 800,
+    "correct_dropped": 358,
+    "leftover_true_by_given": [
+     [
+      0,
+      3,
+      6,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      2,
+      35,
+      0
+     ]
+    ],
+    "judge_recall": [
+     0.6,
+     0.988,
+     0.966,
+     0.278
+    ],
+    "not_returned_block": {
+     "World": {
+      "articles": 500,
+      "another_class": 133,
+      "unreadable": 67
+     },
+     "Sports": {
+      "articles": 500,
+      "another_class": 5,
+      "unreadable": 1
+     },
+     "Business": {
+      "articles": 500,
+      "another_class": 6,
+      "unreadable": 11
+     },
+     "Sci/Tech": {
+      "articles": 500,
+      "another_class": 324,
+      "unreadable": 37
+     }
+    },
+    "not_returned_dropped_correct": {
+     "World": {
+      "articles": 313,
+      "another_class": 92,
+      "unreadable": 44
+     },
+     "Sports": {
+      "articles": 300,
+      "another_class": 5,
+      "unreadable": 1
+     },
+     "Business": {
+      "articles": 291,
+      "another_class": 2,
+      "unreadable": 7
+     },
+     "Sci/Tech": {
+      "articles": 296,
+      "another_class": 188,
+      "unreadable": 19
+     }
+    },
+    "not_returned_C": {
+     "World": {
+      "articles": 178,
+      "another_class": 47,
+      "unreadable": 21
+     },
+     "Sports": {
+      "articles": 299,
+      "another_class": 0,
+      "unreadable": 1
+     },
+     "Business": {
+      "articles": 323,
+      "another_class": 5,
+      "unreadable": 7
+     },
+     "Sci/Tech": {
+      "articles": 91,
+      "another_class": 59,
+      "unreadable": 6
+     }
+    },
+    "error_rate": {
+     "F": 0.05499438832772166,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0
+    },
+    "not_returned_share_C": 0.1638608305274972,
+    "positions_changed_B_to_C": 146
+   },
+   "14": {
+    "n": 902,
+    "kept_by_label": [
+     194,
+     287,
+     349,
+     72
+    ],
+    "wrong": 56,
+    "wrong_labels_before": 800,
+    "correct_dropped": 354,
+    "leftover_true_by_given": [
+     [
+      0,
+      1,
+      11,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      42,
+      0
+     ]
+    ],
+    "judge_recall": [
+     0.622,
+     0.99,
+     0.96,
+     0.286
+    ],
+    "not_returned_block": {
+     "World": {
+      "articles": 500,
+      "another_class": 115,
+      "unreadable": 74
+     },
+     "Sports": {
+      "articles": 500,
+      "another_class": 4,
+      "unreadable": 1
+     },
+     "Business": {
+      "articles": 500,
+      "another_class": 10,
+      "unreadable": 10
+     },
+     "Sci/Tech": {
+      "articles": 500,
+      "another_class": 332,
+      "unreadable": 25
+     }
+    },
+    "not_returned_dropped_correct": {
+     "World": {
+      "articles": 317,
+      "another_class": 71,
+      "unreadable": 52
+     },
+     "Sports": {
+      "articles": 288,
+      "another_class": 2,
+      "unreadable": 1
+     },
+     "Business": {
+      "articles": 311,
+      "another_class": 8,
+      "unreadable": 7
+     },
+     "Sci/Tech": {
+      "articles": 284,
+      "another_class": 200,
+      "unreadable": 13
+     }
+    },
+    "not_returned_C": {
+     "World": {
+      "articles": 194,
+      "another_class": 48,
+      "unreadable": 37
+     },
+     "Sports": {
+      "articles": 287,
+      "another_class": 3,
+      "unreadable": 0
+     },
+     "Business": {
+      "articles": 349,
+      "another_class": 8,
+      "unreadable": 8
+     },
+     "Sci/Tech": {
+      "articles": 72,
+      "another_class": 42,
+      "unreadable": 3
+     }
+    },
+    "error_rate": {
+     "F": 0.06208425720620843,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0
+    },
+    "not_returned_share_C": 0.16518847006651885,
+    "positions_changed_B_to_C": 149
+   }
+  },
+  "predicted_kept": [
+   159.48203842940686,
+   297.0986753783297,
+   338.3940780641488,
+   88.45725424672793
+  ],
+  "mean_kept": [
+   172.53333333333333,
+   302.06666666666666,
+   340.26666666666665,
+   87.86666666666666
+  ],
+  "mean_abs_error_of_prediction": 9.872948609777628,
+  "mean_error_rate_F": 0.0687491186918993,
+  "not_returned": {
+   "not_returned_block": {
+    "World": {
+     "articles": 7500,
+     "another_class": 1938,
+     "unreadable": 1218
+    },
+    "Sports": {
+     "articles": 7500,
+     "another_class": 95,
+     "unreadable": 23
+    },
+    "Business": {
+     "articles": 7500,
+     "another_class": 140,
+     "unreadable": 94
+    },
+    "Sci/Tech": {
+     "articles": 7500,
+     "another_class": 4953,
+     "unreadable": 459
+    }
+   },
+   "not_returned_dropped_correct": {
+    "World": {
+     "articles": 4480,
+     "another_class": 1172,
+     "unreadable": 733
+    },
+    "Sports": {
+     "articles": 4535,
+     "another_class": 53,
+     "unreadable": 10
+    },
+    "Business": {
+     "articles": 4450,
+     "another_class": 82,
+     "unreadable": 60
+    },
+    "Sci/Tech": {
+     "articles": 4535,
+     "another_class": 3005,
+     "unreadable": 276
+    }
+   },
+   "not_returned_C": {
+    "World": {
+     "articles": 2588,
+     "another_class": 676,
+     "unreadable": 410
+    },
+    "Sports": {
+     "articles": 4531,
+     "another_class": 49,
+     "unreadable": 13
+    },
+    "Business": {
+     "articles": 5104,
+     "another_class": 103,
+     "unreadable": 59
+    },
+    "Sci/Tech": {
+     "articles": 1318,
+     "another_class": 869,
+     "unreadable": 68
+    }
+   }
+  }
+ },
+ "gate_G4": {
+  "not_returned_share_C": 0.1660195998985224,
+  "pass": true
+ }
+}

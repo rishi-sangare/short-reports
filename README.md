@@ -1,0 +1,50 @@
+# Short technical reports by Rishi Sangare: code and data
+
+Plans, code, raw records and results of small studies. Each folder stands alone.
+
+## Reports
+
+- [File names in issues and BM25 file search](leaky-localization/README.md), December 2026. The one planned test did not show that the two ways of measuring the worth of a file name differ: 10.6 points, 95% interval -1.0 to 22.3.
+- [Article selection by an LLM agreement filter](noise-balance/README.md), December 2026. In one setup on AG News, training on articles that the judge model agrees with scored 2.9 points lower than training on random articles of the same classes, 95% interval 1.3 to 4.4. This is one judge, one student and one data set.
+
+## How the work was done
+
+Claude, an AI assistant made by Anthropic, did much of the work. This includes code, checks and first drafts. The frozen plans, review logs and rechecks speak of "independent" reviews and rechecks. These were done by separate AI agents, not by people. Rishi Sangare is responsible for the content.
+
+The plan of each study was fixed before its main run. The record of this is a file with hashes or a commit in a private repository, so an outsider cannot prove the date.
+
+## What is in each folder
+
+- `PROTOCOL.md`: the plan, unchanged since the freeze. `REVIEW-LOG.md`: what the AI review before the freeze changed.
+- The code, the tests and the run script.
+- The raw record of every item, without texts of others.
+- The results, and the recheck by a separate AI agent (`recheck/`).
+- The report as a PDF in `paper/`.
+- A `README.md` with the steps to repeat the work, and a list of what is left out and why.
+
+`MANIFEST.tsv` lists every file with its size, its hash and whether it is a plain copy. `_env/gpu` is a small lock script that the run scripts call.
+
+## Quick start
+
+This repeats the analysis from the raw records. It needs Python 3.12, no graphics chip and no download of data.
+
+    python3.12 -m venv .venv
+    .venv/bin/pip install -r requirements-analysis.txt
+
+Then follow "Repeat the analysis" in the README of a report.
+
+## Licences
+
+The code is under the MIT licence, see [LICENSE](LICENSE). The text and figures of the reports are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Neither covers the sources below. No texts, source code or weights from them are in this package. Ids, row numbers, labels, file paths, short names and model answers are.
+
+| Source | Used in | Licence stated by the source, looked up on 30 December 2026 |
+|---|---|---|
+| [Loc-Bench V1](https://huggingface.co/datasets/czlll/Loc-Bench_V1) | leaky-localization | None on the data set page. The LocAgent code repository is under Apache 2.0 |
+| [SWE-bench Verified](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified) | leaky-localization | None on the data set page. The SWE-bench code repository is under MIT |
+| [sleuth](https://github.com/rishi-sangare/sleuth), an older project of the author | leaky-localization | None. It holds issue texts from public repositories |
+| GitHub issues and the searched repositories | leaky-localization | Issues belong to their writers. Each repository has its own licence |
+| [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) | leaky-localization | Apache 2.0 |
+| [AG News, copy by fancyzhx](https://huggingface.co/datasets/fancyzhx/ag_news) | noise-balance | Listed as unknown |
+| [Qwen2.5-0.5B-Instruct, 4-bit](https://huggingface.co/mlx-community/Qwen2.5-0.5B-Instruct-4bit) | noise-balance | Apache 2.0 |
+| [Qwen2.5-3B-Instruct, 4-bit](https://huggingface.co/mlx-community/Qwen2.5-3B-Instruct-4bit) | noise-balance | Qwen Research License, non-commercial use only |
+| [label-noise-lora](https://github.com/rishi-sangare/label-noise-lora), the author's first report | noise-balance | MIT |

@@ -1,0 +1,600 @@
+[2026-12-30 09:20:24] .venv/bin/python src/freeze.py
+frozen
+[2026-12-30 09:20:25] .venv/bin/python src/rank_bm25.py loc
+1/552 Agenta-AI__agenta-1639 0s
+26/552 Lightning-AI__pytorch-lightning-20401 1s
+51/552 PrefectHQ__prefect-16145 3s
+76/552 UXARRAY__uxarray-1144 4s
+101/552 cupy__cupy-3730 6s
+126/552 django__django-17885 7s
+151/552 django__django-18925 10s
+176/552 freedomofpress__securedrop-client-944 11s
+201/552 huggingface__diffusers-10269 15s
+226/552 huggingface__trl-2433 22s
+251/552 jax-ml__jax-25787 24s
+276/552 matplotlib__matplotlib-29133 26s
+301/552 modin-project__modin-7400 28s
+326/552 pandas-dev__pandas-60187 30s
+351/552 prowler-cloud__prowler-5856 32s
+376/552 python__mypy-18102 34s
+401/552 ray-project__ray-49118 38s
+426/552 scikit-learn__scikit-learn-30241 40s
+451/552 sqlfluff__sqlfluff-6312 43s
+476/552 tobymao__sqlglot-4390 45s
+501/552 vllm-project__vllm-10536 47s
+526/552 yt-dlp__yt-dlp-11478 49s
+551/552 zulip__zulip-14091 52s
+finished raw/loc/bm25.jsonl
+[2026-12-30 09:21:19] .venv/bin/python src/rank_bm25.py verified
+1/500 astropy__astropy-12907 0s
+26/500 django__django-10914 2s
+51/500 django__django-11477 5s
+76/500 django__django-12209 8s
+101/500 django__django-13128 10s
+126/500 django__django-13741 13s
+151/500 django__django-14349 16s
+176/500 django__django-15037 18s
+201/500 django__django-15572 21s
+226/500 django__django-16333 23s
+251/500 django__django-17087 26s
+276/500 matplotlib__matplotlib-25122 29s
+301/500 pydata__xarray-3151 30s
+326/500 pylint-dev__pylint-6528 31s
+351/500 scikit-learn__scikit-learn-10844 33s
+376/500 scikit-learn__scikit-learn-25747 35s
+401/500 sphinx-doc__sphinx-8120 36s
+426/500 sympy__sympy-11618 38s
+451/500 sympy__sympy-15599 40s
+476/500 sympy__sympy-20428 44s
+finished raw/verified/bm25.jsonl
+[2026-12-30 09:22:07] .venv/bin/python src/rank_bm25.py gots
+1/311 caddy#8353 0s
+26/311 caddy#8182 0s
+51/311 cli#13846 1s
+76/311 containerd#13346 1s
+101/311 etcd#21733 2s
+126/311 gin#4413 2s
+151/311 grpc-go#9199 3s
+176/311 hono#5602 3s
+201/311 hugo#15538 3s
+226/311 kubernetes#144079 5s
+251/311 kubernetes#142757 7s
+276/311 prometheus#19345 8s
+301/311 vitest#11833 8s
+finished raw/gots/bm25.jsonl
+[2026-12-30 09:22:16] .venv/bin/python src/analyze.py --gates
+loc named_issues pass
+loc other_issues pass
+loc name_matcher_uses_the_name pass
+loc name_is_gone_after_deletion pass
+loc bm25_works pass
+verified named_issues pass
+verified other_issues pass
+verified name_matcher_uses_the_name pass
+verified name_is_gone_after_deletion pass
+verified bm25_works pass
+verified vectors not complete
+[2026-12-30 09:22:19] ../_env/gpu .venv/bin/python src/embed.py verified
+[gpu] waited 320s
+got [[0.7642999887466431, 0.14149999618530273], [0.13570000231266022, 0.6001999974250793]] model card [[0.7646, 0.1414], [0.1355, 0.6000]]
+smallest cosine, one at a time against batched: 0.9999958
+verified query: 2383 texts, 1.4M tokens, 0 cut, tokenised in 0s
+query 1/3 shards, 16273 tokens/s, 0.6 min done, 0.9 min left
+query 2/3 shards, 16331 tokens/s, 1.2 min done, 0.2 min left
+query 3/3 shards, 16001 tokens/s, 1.5 min done, 0.0 min left
+verified chunk: 169088 texts, 39.0M tokens, 18181 cut, tokenised in 8s
+chunk 1/166 shards, 16142 tokens/s, 0.1 min done, 40.2 min left
+chunk 2/166 shards, 21528 tokens/s, 0.5 min done, 29.7 min left
+chunk 3/166 shards, 21556 tokens/s, 0.9 min done, 29.3 min left
+chunk 4/166 shards, 21500 tokens/s, 1.3 min done, 28.9 min left
+chunk 5/166 shards, 21462 tokens/s, 1.7 min done, 28.6 min left
+chunk 6/166 shards, 21431 tokens/s, 2.1 min done, 28.2 min left
+chunk 7/166 shards, 21411 tokens/s, 2.5 min done, 27.8 min left
+chunk 8/166 shards, 21398 tokens/s, 2.9 min done, 27.5 min left
+chunk 9/166 shards, 21390 tokens/s, 3.3 min done, 27.1 min left
+chunk 10/166 shards, 21384 tokens/s, 3.7 min done, 26.7 min left
+chunk 11/166 shards, 21380 tokens/s, 4.1 min done, 26.2 min left
+chunk 12/166 shards, 21374 tokens/s, 4.5 min done, 25.8 min left
+chunk 13/166 shards, 21373 tokens/s, 5.0 min done, 25.4 min left
+chunk 14/166 shards, 21373 tokens/s, 5.4 min done, 25.0 min left
+chunk 15/166 shards, 21371 tokens/s, 5.8 min done, 24.6 min left
+chunk 16/166 shards, 21372 tokens/s, 6.2 min done, 24.2 min left
+chunk 17/166 shards, 21372 tokens/s, 6.6 min done, 23.8 min left
+chunk 18/166 shards, 21374 tokens/s, 7.0 min done, 23.4 min left
+chunk 19/166 shards, 21367 tokens/s, 7.4 min done, 23.0 min left
+chunk 20/166 shards, 21142 tokens/s, 7.9 min done, 22.8 min left
+chunk 21/166 shards, 21039 tokens/s, 8.3 min done, 22.5 min left
+chunk 22/166 shards, 20859 tokens/s, 8.8 min done, 22.3 min left
+chunk 23/166 shards, 20756 tokens/s, 9.3 min done, 22.0 min left
+chunk 24/166 shards, 20736 tokens/s, 9.7 min done, 21.6 min left
+chunk 25/166 shards, 20703 tokens/s, 10.1 min done, 21.3 min left
+chunk 26/166 shards, 20565 tokens/s, 10.6 min done, 21.0 min left
+chunk 27/166 shards, 20483 tokens/s, 11.0 min done, 20.7 min left
+chunk 28/166 shards, 20474 tokens/s, 11.4 min done, 20.3 min left
+chunk 29/166 shards, 20343 tokens/s, 11.9 min done, 20.1 min left
+chunk 30/166 shards, 20246 tokens/s, 12.3 min done, 19.8 min left
+chunk 31/166 shards, 20093 tokens/s, 12.8 min done, 19.5 min left
+chunk 32/166 shards, 20105 tokens/s, 13.2 min done, 19.1 min left
+chunk 33/166 shards, 19997 tokens/s, 13.6 min done, 18.9 min left
+chunk 34/166 shards, 19870 tokens/s, 14.1 min done, 18.6 min left
+chunk 35/166 shards, 19618 tokens/s, 14.7 min done, 18.5 min left
+chunk 36/166 shards, 19650 tokens/s, 15.0 min done, 18.1 min left
+chunk 37/166 shards, 19663 tokens/s, 15.4 min done, 17.7 min left
+chunk 38/166 shards, 19338 tokens/s, 16.0 min done, 17.6 min left
+chunk 39/166 shards, 19370 tokens/s, 16.3 min done, 17.2 min left
+chunk 40/166 shards, 19324 tokens/s, 16.7 min done, 16.9 min left
+chunk 41/166 shards, 19235 tokens/s, 17.1 min done, 16.6 min left
+chunk 42/166 shards, 19247 tokens/s, 17.5 min done, 16.3 min left
+chunk 43/166 shards, 19264 tokens/s, 17.8 min done, 15.9 min left
+chunk 44/166 shards, 19282 tokens/s, 18.1 min done, 15.6 min left
+chunk 45/166 shards, 19270 tokens/s, 18.5 min done, 15.3 min left
+chunk 46/166 shards, 19258 tokens/s, 18.8 min done, 15.0 min left
+chunk 47/166 shards, 19200 tokens/s, 19.2 min done, 14.7 min left
+chunk 48/166 shards, 19219 tokens/s, 19.4 min done, 14.4 min left
+chunk 49/166 shards, 19221 tokens/s, 19.7 min done, 14.1 min left
+chunk 50/166 shards, 19171 tokens/s, 20.1 min done, 13.8 min left
+chunk 51/166 shards, 19180 tokens/s, 20.4 min done, 13.5 min left
+chunk 52/166 shards, 19123 tokens/s, 20.7 min done, 13.3 min left
+chunk 53/166 shards, 19135 tokens/s, 21.0 min done, 13.0 min left
+chunk 54/166 shards, 18999 tokens/s, 21.4 min done, 12.8 min left
+chunk 55/166 shards, 18947 tokens/s, 21.7 min done, 12.6 min left
+chunk 56/166 shards, 18965 tokens/s, 22.0 min done, 12.3 min left
+chunk 57/166 shards, 18925 tokens/s, 22.3 min done, 12.1 min left
+chunk 58/166 shards, 18805 tokens/s, 22.7 min done, 11.9 min left
+chunk 59/166 shards, 18823 tokens/s, 22.9 min done, 11.6 min left
+chunk 60/166 shards, 18823 tokens/s, 23.1 min done, 11.4 min left
+chunk 61/166 shards, 18774 tokens/s, 23.4 min done, 11.2 min left
+chunk 62/166 shards, 18786 tokens/s, 23.6 min done, 10.9 min left
+chunk 63/166 shards, 18804 tokens/s, 23.9 min done, 10.7 min left
+chunk 64/166 shards, 18788 tokens/s, 24.1 min done, 10.5 min left
+chunk 65/166 shards, 18803 tokens/s, 24.3 min done, 10.2 min left
+chunk 66/166 shards, 18783 tokens/s, 24.5 min done, 10.0 min left
+chunk 67/166 shards, 18710 tokens/s, 24.9 min done, 9.9 min left
+chunk 68/166 shards, 18691 tokens/s, 25.1 min done, 9.7 min left
+chunk 69/166 shards, 18691 tokens/s, 25.3 min done, 9.5 min left
+chunk 70/166 shards, 18665 tokens/s, 25.5 min done, 9.3 min left
+chunk 71/166 shards, 18684 tokens/s, 25.7 min done, 9.1 min left
+chunk 72/166 shards, 18643 tokens/s, 26.0 min done, 8.9 min left
+chunk 73/166 shards, 18658 tokens/s, 26.1 min done, 8.7 min left
+chunk 74/166 shards, 18611 tokens/s, 26.4 min done, 8.5 min left
+chunk 75/166 shards, 18621 tokens/s, 26.6 min done, 8.3 min left
+chunk 76/166 shards, 18630 tokens/s, 26.7 min done, 8.1 min left
+chunk 77/166 shards, 18575 tokens/s, 27.0 min done, 8.0 min left
+chunk 78/166 shards, 18586 tokens/s, 27.1 min done, 7.8 min left
+chunk 79/166 shards, 18549 tokens/s, 27.4 min done, 7.7 min left
+chunk 80/166 shards, 18533 tokens/s, 27.6 min done, 7.5 min left
+chunk 81/166 shards, 18511 tokens/s, 27.8 min done, 7.3 min left
+chunk 82/166 shards, 18525 tokens/s, 27.9 min done, 7.2 min left
+chunk 83/166 shards, 18492 tokens/s, 28.1 min done, 7.0 min left
+chunk 84/166 shards, 18474 tokens/s, 28.3 min done, 6.9 min left
+chunk 85/166 shards, 18482 tokens/s, 28.4 min done, 6.7 min left
+chunk 86/166 shards, 18490 tokens/s, 28.6 min done, 6.6 min left
+chunk 87/166 shards, 18501 tokens/s, 28.7 min done, 6.4 min left
+chunk 88/166 shards, 18477 tokens/s, 28.9 min done, 6.3 min left
+chunk 89/166 shards, 18481 tokens/s, 29.0 min done, 6.1 min left
+chunk 90/166 shards, 18488 tokens/s, 29.2 min done, 6.0 min left
+chunk 91/166 shards, 18491 tokens/s, 29.3 min done, 5.8 min left
+chunk 92/166 shards, 18493 tokens/s, 29.4 min done, 5.7 min left
+chunk 93/166 shards, 18474 tokens/s, 29.6 min done, 5.6 min left
+chunk 94/166 shards, 18459 tokens/s, 29.8 min done, 5.4 min left
+chunk 95/166 shards, 18457 tokens/s, 29.9 min done, 5.3 min left
+chunk 96/166 shards, 18421 tokens/s, 30.1 min done, 5.2 min left
+chunk 97/166 shards, 18390 tokens/s, 30.3 min done, 5.1 min left
+chunk 98/166 shards, 18368 tokens/s, 30.4 min done, 4.9 min left
+chunk 99/166 shards, 18374 tokens/s, 30.5 min done, 4.8 min left
+chunk 100/166 shards, 18361 tokens/s, 30.7 min done, 4.7 min left
+chunk 101/166 shards, 18364 tokens/s, 30.8 min done, 4.6 min left
+chunk 102/166 shards, 18372 tokens/s, 30.9 min done, 4.5 min left
+chunk 103/166 shards, 18376 tokens/s, 31.0 min done, 4.3 min left
+chunk 104/166 shards, 18381 tokens/s, 31.1 min done, 4.2 min left
+chunk 105/166 shards, 18386 tokens/s, 31.2 min done, 4.1 min left
+chunk 106/166 shards, 18387 tokens/s, 31.3 min done, 4.0 min left
+chunk 107/166 shards, 18391 tokens/s, 31.4 min done, 3.9 min left
+chunk 108/166 shards, 18393 tokens/s, 31.5 min done, 3.8 min left
+chunk 109/166 shards, 18394 tokens/s, 31.6 min done, 3.7 min left
+chunk 110/166 shards, 18397 tokens/s, 31.7 min done, 3.6 min left
+chunk 111/166 shards, 18401 tokens/s, 31.8 min done, 3.5 min left
+chunk 112/166 shards, 18405 tokens/s, 31.9 min done, 3.4 min left
+chunk 113/166 shards, 18410 tokens/s, 32.0 min done, 3.3 min left
+chunk 114/166 shards, 18413 tokens/s, 32.1 min done, 3.2 min left
+chunk 115/166 shards, 18415 tokens/s, 32.2 min done, 3.1 min left
+chunk 116/166 shards, 18416 tokens/s, 32.3 min done, 3.0 min left
+chunk 117/166 shards, 18418 tokens/s, 32.3 min done, 2.9 min left
+chunk 118/166 shards, 18420 tokens/s, 32.4 min done, 2.8 min left
+chunk 119/166 shards, 18425 tokens/s, 32.5 min done, 2.8 min left
+chunk 120/166 shards, 18428 tokens/s, 32.6 min done, 2.7 min left
+chunk 121/166 shards, 18433 tokens/s, 32.7 min done, 2.6 min left
+chunk 122/166 shards, 18436 tokens/s, 32.7 min done, 2.5 min left
+chunk 123/166 shards, 18440 tokens/s, 32.8 min done, 2.4 min left
+chunk 124/166 shards, 18442 tokens/s, 32.9 min done, 2.3 min left
+chunk 125/166 shards, 18445 tokens/s, 33.0 min done, 2.3 min left
+chunk 126/166 shards, 18448 tokens/s, 33.0 min done, 2.2 min left
+chunk 127/166 shards, 18451 tokens/s, 33.1 min done, 2.1 min left
+chunk 128/166 shards, 18450 tokens/s, 33.2 min done, 2.0 min left
+chunk 129/166 shards, 18453 tokens/s, 33.2 min done, 2.0 min left
+chunk 130/166 shards, 18456 tokens/s, 33.3 min done, 1.9 min left
+chunk 131/166 shards, 18457 tokens/s, 33.4 min done, 1.8 min left
+chunk 132/166 shards, 18459 tokens/s, 33.4 min done, 1.7 min left
+chunk 133/166 shards, 18459 tokens/s, 33.5 min done, 1.7 min left
+chunk 134/166 shards, 18461 tokens/s, 33.6 min done, 1.6 min left
+chunk 135/166 shards, 18463 tokens/s, 33.6 min done, 1.5 min left
+chunk 136/166 shards, 18462 tokens/s, 33.7 min done, 1.5 min left
+chunk 137/166 shards, 18465 tokens/s, 33.8 min done, 1.4 min left
+chunk 138/166 shards, 18466 tokens/s, 33.8 min done, 1.4 min left
+chunk 139/166 shards, 18469 tokens/s, 33.9 min done, 1.3 min left
+chunk 140/166 shards, 18470 tokens/s, 33.9 min done, 1.2 min left
+chunk 141/166 shards, 18471 tokens/s, 34.0 min done, 1.2 min left
+chunk 142/166 shards, 18472 tokens/s, 34.1 min done, 1.1 min left
+chunk 143/166 shards, 18475 tokens/s, 34.1 min done, 1.1 min left
+chunk 144/166 shards, 18478 tokens/s, 34.2 min done, 1.0 min left
+chunk 145/166 shards, 18480 tokens/s, 34.2 min done, 0.9 min left
+chunk 146/166 shards, 18482 tokens/s, 34.3 min done, 0.9 min left
+chunk 147/166 shards, 18483 tokens/s, 34.3 min done, 0.8 min left
+chunk 148/166 shards, 18486 tokens/s, 34.4 min done, 0.8 min left
+chunk 149/166 shards, 18489 tokens/s, 34.4 min done, 0.7 min left
+chunk 150/166 shards, 18490 tokens/s, 34.5 min done, 0.7 min left
+chunk 151/166 shards, 18493 tokens/s, 34.5 min done, 0.6 min left
+chunk 152/166 shards, 18494 tokens/s, 34.6 min done, 0.6 min left
+chunk 153/166 shards, 18496 tokens/s, 34.6 min done, 0.5 min left
+chunk 154/166 shards, 18497 tokens/s, 34.7 min done, 0.5 min left
+chunk 155/166 shards, 18498 tokens/s, 34.7 min done, 0.4 min left
+chunk 156/166 shards, 18501 tokens/s, 34.7 min done, 0.4 min left
+chunk 157/166 shards, 18500 tokens/s, 34.8 min done, 0.3 min left
+chunk 158/166 shards, 18503 tokens/s, 34.8 min done, 0.3 min left
+chunk 159/166 shards, 18503 tokens/s, 34.9 min done, 0.2 min left
+chunk 160/166 shards, 18504 tokens/s, 34.9 min done, 0.2 min left
+chunk 161/166 shards, 18496 tokens/s, 35.0 min done, 0.2 min left
+chunk 162/166 shards, 18498 tokens/s, 35.0 min done, 0.1 min left
+chunk 163/166 shards, 18496 tokens/s, 35.0 min done, 0.1 min left
+chunk 164/166 shards, 18489 tokens/s, 35.1 min done, 0.1 min left
+chunk 165/166 shards, 18470 tokens/s, 35.1 min done, 0.0 min left
+chunk 166/166 shards, 18437 tokens/s, 35.2 min done, 0.0 min left
+ALL DONE
+[gpu] ran 2224s, exit 0
+[2026-12-30 10:04:43] .venv/bin/python src/rank_dense.py verified
+1/500 0s
+26/500 0s
+51/500 0s
+76/500 1s
+101/500 1s
+126/500 1s
+151/500 1s
+176/500 2s
+201/500 2s
+226/500 2s
+251/500 3s
+276/500 3s
+301/500 3s
+326/500 3s
+351/500 3s
+376/500 4s
+401/500 4s
+426/500 4s
+451/500 4s
+476/500 6s
+finished raw/verified/dense.jsonl
+gots vectors not complete
+[2026-12-30 10:04:52] ../_env/gpu .venv/bin/python src/embed.py gots
+[gpu] waited 463s
+got [[0.7642999887466431, 0.14149999618530273], [0.13570000231266022, 0.6001999974250793]] model card [[0.7646, 0.1414], [0.1355, 0.6000]]
+smallest cosine, one at a time against batched: 0.9999958
+gots query: 1592 texts, 1.1M tokens, 0 cut, tokenised in 0s
+query 1/2 shards, 17157 tokens/s, 0.6 min done, 0.5 min left
+query 2/2 shards, 16772 tokens/s, 1.1 min done, 0.0 min left
+gots chunk: 100512 texts, 14.1M tokens, 4054 cut, tokenised in 3s
+chunk 1/99 shards, 21581 tokens/s, 0.1 min done, 10.8 min left
+chunk 2/99 shards, 21370 tokens/s, 0.5 min done, 10.5 min left
+chunk 3/99 shards, 21330 tokens/s, 0.9 min done, 10.1 min left
+chunk 4/99 shards, 21408 tokens/s, 1.3 min done, 9.7 min left
+chunk 5/99 shards, 21392 tokens/s, 1.7 min done, 9.3 min left
+chunk 6/99 shards, 19052 tokens/s, 2.3 min done, 10.0 min left
+chunk 7/99 shards, 17750 tokens/s, 3.0 min done, 10.3 min left
+chunk 8/99 shards, 17690 tokens/s, 3.4 min done, 9.9 min left
+chunk 9/99 shards, 16603 tokens/s, 4.0 min done, 10.1 min left
+chunk 10/99 shards, 16708 tokens/s, 4.4 min done, 9.7 min left
+chunk 11/99 shards, 16285 tokens/s, 4.9 min done, 9.6 min left
+chunk 12/99 shards, 16344 tokens/s, 5.2 min done, 9.2 min left
+chunk 13/99 shards, 15920 tokens/s, 5.6 min done, 9.1 min left
+chunk 14/99 shards, 15774 tokens/s, 6.0 min done, 8.9 min left
+chunk 15/99 shards, 15661 tokens/s, 6.3 min done, 8.7 min left
+chunk 16/99 shards, 15805 tokens/s, 6.6 min done, 8.3 min left
+chunk 17/99 shards, 15671 tokens/s, 6.9 min done, 8.1 min left
+chunk 18/99 shards, 15549 tokens/s, 7.2 min done, 7.9 min left
+chunk 19/99 shards, 15654 tokens/s, 7.4 min done, 7.6 min left
+chunk 20/99 shards, 15610 tokens/s, 7.6 min done, 7.4 min left
+chunk 21/99 shards, 15685 tokens/s, 7.8 min done, 7.2 min left
+chunk 22/99 shards, 15675 tokens/s, 8.0 min done, 7.0 min left
+chunk 23/99 shards, 15662 tokens/s, 8.3 min done, 6.8 min left
+chunk 24/99 shards, 15685 tokens/s, 8.4 min done, 6.6 min left
+chunk 25/99 shards, 15725 tokens/s, 8.6 min done, 6.3 min left
+chunk 26/99 shards, 15750 tokens/s, 8.8 min done, 6.2 min left
+chunk 27/99 shards, 15744 tokens/s, 9.0 min done, 6.0 min left
+chunk 28/99 shards, 15790 tokens/s, 9.1 min done, 5.8 min left
+chunk 29/99 shards, 15758 tokens/s, 9.3 min done, 5.6 min left
+chunk 30/99 shards, 15754 tokens/s, 9.4 min done, 5.5 min left
+chunk 31/99 shards, 15729 tokens/s, 9.6 min done, 5.3 min left
+chunk 32/99 shards, 15656 tokens/s, 9.8 min done, 5.2 min left
+chunk 33/99 shards, 15633 tokens/s, 10.0 min done, 5.1 min left
+chunk 34/99 shards, 15684 tokens/s, 10.1 min done, 4.9 min left
+chunk 35/99 shards, 15734 tokens/s, 10.2 min done, 4.8 min left
+chunk 36/99 shards, 15786 tokens/s, 10.3 min done, 4.6 min left
+chunk 37/99 shards, 15833 tokens/s, 10.4 min done, 4.5 min left
+chunk 38/99 shards, 15882 tokens/s, 10.5 min done, 4.3 min left
+chunk 39/99 shards, 15916 tokens/s, 10.6 min done, 4.2 min left
+chunk 40/99 shards, 15956 tokens/s, 10.7 min done, 4.1 min left
+chunk 41/99 shards, 15996 tokens/s, 10.8 min done, 3.9 min left
+chunk 42/99 shards, 16028 tokens/s, 10.8 min done, 3.8 min left
+chunk 43/99 shards, 16066 tokens/s, 10.9 min done, 3.7 min left
+chunk 44/99 shards, 16102 tokens/s, 11.0 min done, 3.6 min left
+chunk 45/99 shards, 16137 tokens/s, 11.1 min done, 3.5 min left
+chunk 46/99 shards, 16167 tokens/s, 11.2 min done, 3.4 min left
+chunk 47/99 shards, 16200 tokens/s, 11.2 min done, 3.3 min left
+chunk 48/99 shards, 16226 tokens/s, 11.3 min done, 3.2 min left
+chunk 49/99 shards, 16257 tokens/s, 11.4 min done, 3.1 min left
+chunk 50/99 shards, 16286 tokens/s, 11.5 min done, 3.0 min left
+chunk 51/99 shards, 16312 tokens/s, 11.5 min done, 2.9 min left
+chunk 52/99 shards, 16346 tokens/s, 11.6 min done, 2.8 min left
+chunk 53/99 shards, 16373 tokens/s, 11.7 min done, 2.7 min left
+chunk 54/99 shards, 16398 tokens/s, 11.7 min done, 2.6 min left
+chunk 55/99 shards, 16428 tokens/s, 11.8 min done, 2.5 min left
+chunk 56/99 shards, 16449 tokens/s, 11.9 min done, 2.4 min left
+chunk 57/99 shards, 16473 tokens/s, 11.9 min done, 2.3 min left
+chunk 58/99 shards, 16497 tokens/s, 12.0 min done, 2.3 min left
+chunk 59/99 shards, 16516 tokens/s, 12.1 min done, 2.2 min left
+chunk 60/99 shards, 16539 tokens/s, 12.1 min done, 2.1 min left
+chunk 61/99 shards, 16560 tokens/s, 12.2 min done, 2.0 min left
+chunk 62/99 shards, 16583 tokens/s, 12.2 min done, 2.0 min left
+chunk 63/99 shards, 16599 tokens/s, 12.3 min done, 1.9 min left
+chunk 64/99 shards, 16618 tokens/s, 12.3 min done, 1.8 min left
+chunk 65/99 shards, 16632 tokens/s, 12.4 min done, 1.7 min left
+chunk 66/99 shards, 16653 tokens/s, 12.5 min done, 1.7 min left
+chunk 67/99 shards, 16667 tokens/s, 12.5 min done, 1.6 min left
+chunk 68/99 shards, 16691 tokens/s, 12.6 min done, 1.5 min left
+chunk 69/99 shards, 16704 tokens/s, 12.6 min done, 1.5 min left
+chunk 70/99 shards, 16718 tokens/s, 12.7 min done, 1.4 min left
+chunk 71/99 shards, 16736 tokens/s, 12.7 min done, 1.3 min left
+chunk 72/99 shards, 16751 tokens/s, 12.8 min done, 1.3 min left
+chunk 73/99 shards, 16768 tokens/s, 12.8 min done, 1.2 min left
+chunk 74/99 shards, 16785 tokens/s, 12.9 min done, 1.1 min left
+chunk 75/99 shards, 16804 tokens/s, 12.9 min done, 1.1 min left
+chunk 76/99 shards, 16820 tokens/s, 13.0 min done, 1.0 min left
+chunk 77/99 shards, 16836 tokens/s, 13.0 min done, 1.0 min left
+chunk 78/99 shards, 16852 tokens/s, 13.1 min done, 0.9 min left
+chunk 79/99 shards, 16868 tokens/s, 13.1 min done, 0.8 min left
+chunk 80/99 shards, 16884 tokens/s, 13.1 min done, 0.8 min left
+chunk 81/99 shards, 16900 tokens/s, 13.2 min done, 0.7 min left
+chunk 82/99 shards, 16913 tokens/s, 13.2 min done, 0.7 min left
+chunk 83/99 shards, 16923 tokens/s, 13.3 min done, 0.6 min left
+chunk 84/99 shards, 16938 tokens/s, 13.3 min done, 0.6 min left
+chunk 85/99 shards, 16946 tokens/s, 13.3 min done, 0.5 min left
+chunk 86/99 shards, 16961 tokens/s, 13.4 min done, 0.5 min left
+chunk 87/99 shards, 16969 tokens/s, 13.4 min done, 0.4 min left
+chunk 88/99 shards, 16976 tokens/s, 13.5 min done, 0.4 min left
+chunk 89/99 shards, 16989 tokens/s, 13.5 min done, 0.4 min left
+chunk 90/99 shards, 16997 tokens/s, 13.5 min done, 0.3 min left
+chunk 91/99 shards, 17009 tokens/s, 13.6 min done, 0.3 min left
+chunk 92/99 shards, 17013 tokens/s, 13.6 min done, 0.2 min left
+chunk 93/99 shards, 17010 tokens/s, 13.6 min done, 0.2 min left
+chunk 94/99 shards, 16977 tokens/s, 13.7 min done, 0.2 min left
+chunk 95/99 shards, 16988 tokens/s, 13.7 min done, 0.1 min left
+chunk 96/99 shards, 16972 tokens/s, 13.8 min done, 0.1 min left
+chunk 97/99 shards, 16947 tokens/s, 13.8 min done, 0.1 min left
+chunk 98/99 shards, 16922 tokens/s, 13.9 min done, 0.0 min left
+chunk 99/99 shards, 16875 tokens/s, 13.9 min done, 0.0 min left
+ALL DONE
+[gpu] ran 913s, exit 0
+[2026-12-30 10:27:47] .venv/bin/python src/rank_dense.py gots
+1/311 0s
+26/311 0s
+51/311 0s
+76/311 0s
+101/311 0s
+126/311 0s
+151/311 0s
+176/311 0s
+201/311 0s
+226/311 0s
+251/311 1s
+276/311 1s
+301/311 1s
+finished raw/gots/dense.jsonl
+[2026-12-30 10:27:49] .venv/bin/python src/analyze.py
+## loc: 552 issues, 179 named, 373 other
+
+Headline, all intervals CR2:
+
+| system | gap (filter) | effect (delete the name) | rest | rest inside repositories | rest, frames and copied lines deleted from all issues |
+|---|---|---|---|---|---|
+| bm25 | 0.117 [-0.001, 0.236] | 0.011 [-0.011, 0.034] | 0.106 [-0.010, 0.223] | 0.114 [-0.003, 0.231] | 0.053 [-0.062, 0.168] |
+
+- bm25: covers 0: a difference between the two methods was not shown. Among the issues of these repositories the two methods differ, but this data does not show that the difference carries over to other repositories. Effect: the 95% interval allows a drop of up to 3.4 points when the name is deleted.
+
+| gate | value | pass |
+|---|---|---|
+| named_issues | 179 | yes |
+| other_issues | 373 | yes |
+| name_matcher_uses_the_name | 0.9944 | yes |
+| name_is_gone_after_deletion | 0.0 | yes |
+| bm25_works | 0.6413 | yes |
+
+| system | all | named | other | named, name deleted | gap | effect | gap minus effect | lost/gained |
+|---|---|---|---|---|---|---|---|---|
+| bm25 | 0.641 | 0.721 | 0.603 | 0.710 | 0.117 [-0.001, 0.236] | 0.011 [-0.011, 0.034] | 0.106 [-0.010, 0.223] | 3/1 |
+| bm25_path10 | 0.650 | 0.732 | 0.611 | 0.715 | 0.121 [0.012, 0.229] | 0.017 [-0.008, 0.041] | 0.104 [-0.012, 0.220] | 4/1 |
+| bm25_path40 | 0.645 | 0.721 | 0.609 | 0.704 | 0.112 [-0.006, 0.230] | 0.017 [-0.003, 0.036] | 0.095 [-0.021, 0.211] | 3/0 |
+| bm25_binary | 0.578 | 0.665 | 0.536 | 0.654 | 0.129 [0.022, 0.235] | 0.011 [-0.017, 0.039] | 0.117 [0.015, 0.220] | 4/2 |
+| bm25_any_gold_in_top5 | 0.726 | 0.760 | 0.711 | 0.743 | 0.049 [-0.062, 0.160] | 0.017 [-0.009, 0.042] | 0.033 [-0.076, 0.141] | 4/1 |
+| bm25_reciprocal_rank | 0.567 | 0.636 | 0.533 | 0.619 | 0.103 [0.009, 0.197] | 0.018 [-0.001, 0.036] | 0.086 [-0.006, 0.178] | / |
+| bm25_one_gold_file | 0.714 | 0.756 | 0.691 | 0.744 | 0.066 [-0.057, 0.188] | 0.012 [-0.012, 0.036] | 0.054 [-0.066, 0.173] | 3/1 |
+| bm25_name_points_to_one_file | 0.641 | 0.722 | 0.603 | 0.710 | 0.118 [-0.000, 0.237] | 0.011 [-0.012, 0.034] | 0.107 [-0.010, 0.224] | 3/1 |
+| bm25_no_stem_or_gold_symbol_left | 0.531 | 0.630 | 0.506 | 0.609 | 0.125 [-0.072, 0.322] | 0.022 [-0.024, 0.067] | 0.103 [-0.097, 0.303] | 1/0 |
+| bm25_no_module_path_left | 0.632 | 0.707 | 0.597 | 0.695 | 0.109 [-0.012, 0.231] | 0.012 [-0.012, 0.036] | 0.097 [-0.022, 0.217] | 3/1 |
+| bm25_no_gold_line_left | 0.601 | 0.685 | 0.580 | 0.674 | 0.106 [-0.018, 0.230] | 0.011 [-0.028, 0.051] | 0.094 [-0.026, 0.215] | 2/1 |
+| bm25_no_traceback | 0.657 | 0.754 | 0.626 | 0.746 | 0.129 [0.020, 0.237] | 0.009 [-0.023, 0.041] | 0.119 [0.013, 0.226] | 2/1 |
+| bm25_without_init_only | 0.642 | 0.723 | 0.603 | 0.712 | 0.120 [0.001, 0.239] | 0.011 [-0.012, 0.034] | 0.109 [-0.009, 0.226] | 3/1 |
+| bm25_bug_reports_only | 0.710 | 0.741 | 0.684 | 0.713 | 0.057 [-0.086, 0.199] | 0.028 [-0.005, 0.061] | 0.029 [-0.108, 0.166] | 3/0 |
+| bm25_without_repos_in_verified | 0.626 | 0.711 | 0.582 | 0.699 | 0.129 [0.004, 0.254] | 0.012 [-0.012, 0.036] | 0.117 [-0.006, 0.240] | 3/1 |
+
+Interval check for gap minus effect:
+
+| system | CR2 | repo bootstrap | issue bootstrap | equal weight per repo |
+|---|---|---|---|---|
+| bm25 | 0.106 [-0.010, 0.223] | 0.106 [0.001, 0.216] | 0.106 [0.024, 0.188] | 0.113 [-0.009, 0.235] |
+
+Controls:
+
+- name_matcher: {"named_orig_acc5": 0.9497, "named_orig_any5": 0.9944, "named_name_deleted_acc5": 0.0, "named_name_deleted_any5": 0.0, "other_orig_acc5": 0.0, "other_orig_any5": 0.0, "other_name_deleted_acc5": 0.0, "other_name_deleted_any5": 0.0}
+- bm25_vs_other_name_deleted: {"issues": 64, "drop_name": [0.0312, [0.0, 0.0845]], "drop_control": [-0.0156, [-0.0556, 0.0]], "name_minus_control": [0.0469, [0.0, 0.1111]]}
+- bm25_vs_random_words_deleted: {"issues": 179, "drop_name": [0.0112, [-0.0105, 0.0351]], "drop_control": [0.0201, [-0.005, 0.0479]], "name_minus_control": [-0.0089, [-0.039, 0.0214]]}
+- bm25_frame_lines_vs_other_lines: {"named": {"issues": 96, "drop_frame_lines": 0.0938, "drop_other_lines": -0.0}, "other": {"issues": 26, "drop_frame_lines": 0.0385, "drop_other_lines": 0.0231}}
+- bm25_name_and_symbols: {"named": 0.648, "other": 0.5282, "drop_named": 0.0726, "drop_other": 0.0751, "gap_after": 0.1199}
+
+## verified: 500 issues, 129 named, 371 other
+
+Headline, all intervals CR2:
+
+| system | gap (filter) | effect (delete the name) | rest | rest inside repositories | rest, frames and copied lines deleted from all issues |
+|---|---|---|---|---|---|
+| bm25 | 0.162 [-0.004, 0.329] | 0.008 [-0.010, 0.025] | 0.155 [-0.027, 0.337] | 0.134 [-0.013, 0.281] | 0.077 [-0.105, 0.259] |
+| dense | 0.009 [-0.063, 0.080] | 0.015 [-0.004, 0.035] | -0.007 [-0.078, 0.064] | -0.009 [-0.097, 0.080] | -0.033 [-0.166, 0.101] |
+| hybrid | 0.124 [0.039, 0.209] | 0.031 [-0.008, 0.070] | 0.093 [0.021, 0.166] | 0.076 [-0.003, 0.154] | 0.050 [-0.036, 0.135] |
+
+- bm25: covers 0: a difference between the two methods was not shown. Among the issues of these repositories the two methods differ, but this data does not show that the difference carries over to other repositories. Effect: the 95% interval allows a drop of up to 2.5 points when the name is deleted.
+- dense: covers 0: a difference between the two methods was not shown. The interval for these repositories only gives the same reading. Effect: the 95% interval allows a drop of up to 3.5 points when the name is deleted.
+- hybrid: above 0: filtering overstates what the name itself is worth. The interval for these repositories only gives the same reading. Effect: the 95% interval allows a drop of up to 7.0 points when the name is deleted.
+
+| gate | value | pass |
+|---|---|---|
+| named_issues | 129 | yes |
+| other_issues | 371 | yes |
+| name_matcher_uses_the_name | 1.0 | yes |
+| name_is_gone_after_deletion | 0.0 | yes |
+| bm25_works | 0.678 | yes |
+
+| system | all | named | other | named, name deleted | gap | effect | gap minus effect | lost/gained |
+|---|---|---|---|---|---|---|---|---|
+| bm25 | 0.678 | 0.798 | 0.636 | 0.791 | 0.162 [-0.004, 0.329] | 0.008 [-0.010, 0.025] | 0.155 [-0.027, 0.337] | 1/0 |
+| dense | 0.792 | 0.798 | 0.790 | 0.783 | 0.009 [-0.063, 0.080] | 0.015 [-0.004, 0.035] | -0.007 [-0.078, 0.064] | 2/0 |
+| hybrid | 0.776 | 0.868 | 0.744 | 0.837 | 0.124 [0.039, 0.209] | 0.031 [-0.008, 0.070] | 0.093 [0.021, 0.166] | 4/0 |
+| bm25_path10 | 0.676 | 0.806 | 0.631 | 0.791 | 0.175 [0.011, 0.340] | 0.015 [-0.008, 0.039] | 0.160 [-0.012, 0.332] | 2/0 |
+| bm25_path40 | 0.684 | 0.814 | 0.639 | 0.814 | 0.175 [0.009, 0.341] | 0.000 [-0.000, 0.000] | 0.175 [0.009, 0.341] | 1/1 |
+| bm25_binary | 0.616 | 0.744 | 0.571 | 0.713 | 0.173 [-0.058, 0.404] | 0.031 [-0.016, 0.078] | 0.142 [-0.100, 0.384] | 6/2 |
+| bm25_any_gold_in_top5 | 0.754 | 0.876 | 0.712 | 0.868 | 0.164 [0.033, 0.296] | 0.008 [-0.017, 0.033] | 0.157 [0.034, 0.280] | 1/0 |
+| bm25_reciprocal_rank | 0.594 | 0.728 | 0.547 | 0.718 | 0.181 [0.110, 0.252] | 0.010 [-0.008, 0.028] | 0.171 [0.094, 0.247] | / |
+| dense_any_gold_in_top5 | 0.872 | 0.899 | 0.863 | 0.884 | 0.037 [-0.083, 0.156] | 0.015 [-0.004, 0.035] | 0.021 [-0.085, 0.127] | 2/0 |
+| dense_reciprocal_rank | 0.712 | 0.766 | 0.693 | 0.750 | 0.073 [-0.035, 0.180] | 0.016 [-0.013, 0.045] | 0.057 [-0.038, 0.152] | / |
+| hybrid_any_gold_in_top5 | 0.856 | 0.954 | 0.822 | 0.930 | 0.131 [0.022, 0.240] | 0.023 [-0.026, 0.072] | 0.108 [0.000, 0.216] | 3/0 |
+| hybrid_reciprocal_rank | 0.713 | 0.828 | 0.673 | 0.815 | 0.155 [0.086, 0.224] | 0.013 [0.005, 0.021] | 0.142 [0.073, 0.211] | / |
+| bm25_one_gold_file | 0.742 | 0.881 | 0.695 | 0.881 | 0.186 [0.039, 0.333] | 0.000 [0.000, 0.000] | 0.186 [0.039, 0.333] | 0/0 |
+| bm25_name_points_to_one_file | 0.677 | 0.797 | 0.636 | 0.789 | 0.161 [-0.008, 0.330] | 0.008 [-0.010, 0.025] | 0.153 [-0.032, 0.338] | 1/0 |
+| bm25_no_stem_or_gold_symbol_left | 0.529 | 0.809 | 0.485 | 0.762 | 0.325 [0.105, 0.544] | 0.048 [-0.066, 0.161] | 0.277 [0.030, 0.524] | 1/0 |
+| bm25_no_module_path_left | 0.670 | 0.812 | 0.619 | 0.803 | 0.193 [0.013, 0.374] | 0.009 [-0.011, 0.028] | 0.184 [-0.013, 0.382] | 1/0 |
+| bm25_no_gold_line_left | 0.651 | 0.827 | 0.623 | 0.808 | 0.204 [0.003, 0.405] | 0.019 [-0.023, 0.062] | 0.185 [-0.057, 0.426] | 1/0 |
+| bm25_no_traceback | 0.687 | 0.875 | 0.649 | 0.861 | 0.226 [0.048, 0.405] | 0.014 [-0.017, 0.045] | 0.212 [0.007, 0.418] | 1/0 |
+| bm25_without_init_only | 0.676 | 0.794 | 0.636 | 0.786 | 0.158 [-0.013, 0.328] | 0.008 [-0.010, 0.026] | 0.150 [-0.037, 0.337] | 1/0 |
+| dense_one_gold_file | 0.865 | 0.881 | 0.860 | 0.862 | 0.021 [-0.124, 0.166] | 0.018 [-0.006, 0.043] | 0.003 [-0.128, 0.133] | 2/0 |
+| dense_name_points_to_one_file | 0.792 | 0.797 | 0.790 | 0.781 | 0.007 [-0.062, 0.076] | 0.016 [-0.004, 0.036] | -0.009 [-0.077, 0.060] | 2/0 |
+| dense_no_stem_or_gold_symbol_left | 0.693 | 0.762 | 0.682 | 0.762 | 0.080 [-0.129, 0.289] | 0.000 [0.000, 0.000] | 0.080 [-0.129, 0.289] | 0/0 |
+| dense_no_module_path_left | 0.780 | 0.786 | 0.777 | 0.769 | 0.009 [-0.075, 0.093] | 0.017 [-0.005, 0.039] | -0.008 [-0.089, 0.072] | 2/0 |
+| dense_no_gold_line_left | 0.787 | 0.827 | 0.781 | 0.827 | 0.046 [-0.020, 0.112] | 0.000 [0.000, 0.000] | 0.046 [-0.020, 0.112] | 0/0 |
+| dense_no_traceback | 0.799 | 0.819 | 0.794 | 0.819 | 0.025 [-0.090, 0.140] | 0.000 [0.000, 0.000] | 0.025 [-0.090, 0.140] | 0/0 |
+| dense_without_init_only | 0.791 | 0.794 | 0.790 | 0.778 | 0.004 [-0.064, 0.072] | 0.016 [-0.005, 0.036] | -0.012 [-0.079, 0.055] | 2/0 |
+| hybrid_one_gold_file | 0.844 | 0.945 | 0.810 | 0.917 | 0.135 [0.017, 0.254] | 0.028 [-0.031, 0.086] | 0.107 [-0.007, 0.222] | 3/0 |
+| hybrid_name_points_to_one_file | 0.776 | 0.867 | 0.744 | 0.836 | 0.123 [0.037, 0.209] | 0.031 [-0.008, 0.070] | 0.092 [0.019, 0.165] | 4/0 |
+| hybrid_no_stem_or_gold_symbol_left | 0.621 | 0.905 | 0.576 | 0.857 | 0.329 [0.124, 0.534] | 0.048 [-0.127, 0.223] | 0.281 [0.107, 0.456] | 1/0 |
+| hybrid_no_module_path_left | 0.762 | 0.863 | 0.726 | 0.829 | 0.138 [0.040, 0.235] | 0.034 [-0.009, 0.078] | 0.103 [0.021, 0.186] | 4/0 |
+| hybrid_no_gold_line_left | 0.745 | 0.846 | 0.730 | 0.827 | 0.117 [0.012, 0.221] | 0.019 [-0.023, 0.062] | 0.097 [-0.026, 0.221] | 1/0 |
+| hybrid_no_traceback | 0.770 | 0.875 | 0.749 | 0.847 | 0.126 [0.002, 0.251] | 0.028 [-0.045, 0.100] | 0.099 [-0.023, 0.220] | 2/0 |
+| hybrid_without_init_only | 0.775 | 0.865 | 0.744 | 0.833 | 0.121 [0.035, 0.207] | 0.032 [-0.008, 0.071] | 0.089 [0.016, 0.163] | 4/0 |
+
+Interval check for gap minus effect:
+
+| system | CR2 | repo bootstrap | issue bootstrap | equal weight per repo |
+|---|---|---|---|---|
+| bm25 | 0.155 [-0.027, 0.337] | 0.155 [0.092, 0.306] | 0.155 [0.070, 0.237] | 0.179 [0.018, 0.340] |
+| dense | -0.007 [-0.078, 0.064] | -0.007 [-0.076, 0.030] | -0.007 [-0.091, 0.072] | -0.066 [-0.233, 0.102] |
+| hybrid | 0.093 [0.021, 0.166] | 0.093 [0.036, 0.155] | 0.093 [0.014, 0.169] | 0.060 [-0.087, 0.207] |
+
+Controls:
+
+- name_matcher: {"named_orig_acc5": 0.8527, "named_orig_any5": 1.0, "named_name_deleted_acc5": 0.0, "named_name_deleted_any5": 0.0, "other_orig_acc5": 0.0, "other_orig_any5": 0.0, "other_name_deleted_acc5": 0.0, "other_name_deleted_any5": 0.0}
+- bm25_vs_other_name_deleted: {"issues": 49, "drop_name": [0.0, [0.0, 0.0]], "drop_control": [-0.0449, [-0.0818, 0.0286]], "name_minus_control": [0.0449, [-0.0286, 0.0818]]}
+- bm25_vs_random_words_deleted: {"issues": 129, "drop_name": [0.0078, [0.0, 0.0143]], "drop_control": [0.0109, [-0.0078, 0.0384]], "name_minus_control": [-0.0031, [-0.0369, 0.0108]]}
+- bm25_frame_lines_vs_other_lines: {"named": {"issues": 81, "drop_frame_lines": 0.1235, "drop_other_lines": -0.0321}, "other": {"issues": 39, "drop_frame_lines": 0.0, "drop_other_lines": 0.0103}}
+- bm25_name_and_symbols: {"named": 0.6744, "other": 0.531, "drop_named": 0.124, "drop_other": 0.1051, "gap_after": 0.1434}
+- dense_vs_other_name_deleted: {"issues": 49, "drop_name": [0.0408, [0.0, 0.093]], "drop_control": [0.0, [0.0, 0.0]], "name_minus_control": [0.0408, [0.0, 0.093]]}
+- dense_vs_random_words_deleted: {"issues": 129, "drop_name": [0.0155, [0.0, 0.0308]], "drop_control": [0.0109, [-0.0164, 0.0217]], "name_minus_control": [0.0047, [-0.0067, 0.0286]]}
+- dense_frame_lines_vs_other_lines: {"named": {"issues": 81, "drop_frame_lines": 0.0247, "drop_other_lines": 0.0099}, "other": {"issues": 39, "drop_frame_lines": -0.0256, "drop_other_lines": 0.0205}}
+- dense_name_and_symbols: {"named": 0.6899, "other": 0.6604, "drop_named": 0.1085, "drop_other": 0.1294, "gap_after": 0.0295}
+
+## gots: 311 issues, 135 named, 176 other
+
+Headline, all intervals CR2:
+
+| system | gap (filter) | effect (delete the name) | rest | rest inside repositories | rest, frames and copied lines deleted from all issues |
+|---|---|---|---|---|---|
+| bm25 | 0.187 [0.042, 0.333] | 0.037 [-0.005, 0.080] | 0.150 [0.012, 0.288] | 0.133 [-0.029, 0.295] | 0.136 [-0.000, 0.271] |
+| dense | 0.241 [0.167, 0.316] | 0.015 [-0.028, 0.057] | 0.226 [0.141, 0.312] | 0.225 [0.143, 0.306] | 0.226 [0.141, 0.312] |
+| hybrid | 0.181 [0.078, 0.284] | 0.007 [-0.024, 0.038] | 0.174 [0.087, 0.261] | 0.172 [0.051, 0.292] | 0.174 [0.087, 0.261] |
+
+- bm25: above 0: filtering overstates what the name itself is worth. The interval for these repositories only gives the same reading. Effect: the 95% interval allows a drop of up to 8.0 points when the name is deleted.
+- dense: above 0: filtering overstates what the name itself is worth. The interval for these repositories only gives the same reading. Effect: the 95% interval allows a drop of up to 5.7 points when the name is deleted.
+- hybrid: above 0: filtering overstates what the name itself is worth. The interval for these repositories only gives the same reading. Effect: the 95% interval allows a drop of up to 3.8 points when the name is deleted.
+
+| system | all | named | other | named, name deleted | gap | effect | gap minus effect | lost/gained |
+|---|---|---|---|---|---|---|---|---|
+| bm25 | 0.649 | 0.756 | 0.568 | 0.719 | 0.187 [0.042, 0.333] | 0.037 [-0.005, 0.080] | 0.150 [0.012, 0.288] | 7/2 |
+| dense | 0.582 | 0.719 | 0.477 | 0.704 | 0.241 [0.167, 0.316] | 0.015 [-0.028, 0.057] | 0.226 [0.141, 0.312] | 3/1 |
+| hybrid | 0.675 | 0.778 | 0.597 | 0.770 | 0.181 [0.078, 0.284] | 0.007 [-0.024, 0.038] | 0.174 [0.087, 0.261] | 2/1 |
+| bm25_path10 | 0.640 | 0.748 | 0.557 | 0.719 | 0.191 [0.043, 0.340] | 0.030 [-0.025, 0.084] | 0.162 [0.024, 0.300] | 6/2 |
+| bm25_path40 | 0.640 | 0.741 | 0.562 | 0.719 | 0.178 [0.045, 0.312] | 0.022 [-0.020, 0.064] | 0.156 [0.021, 0.291] | 4/1 |
+| bm25_binary | 0.576 | 0.681 | 0.494 | 0.659 | 0.187 [0.082, 0.292] | 0.022 [-0.013, 0.057] | 0.165 [0.050, 0.280] | 4/1 |
+| bm25_any_gold_in_top5 | 0.791 | 0.852 | 0.744 | 0.830 | 0.107 [-0.008, 0.223] | 0.022 [-0.021, 0.065] | 0.085 [-0.028, 0.199] | 4/1 |
+| bm25_reciprocal_rank | 0.677 | 0.773 | 0.604 | 0.750 | 0.170 [0.061, 0.278] | 0.023 [-0.000, 0.046] | 0.147 [0.040, 0.253] | / |
+| dense_any_gold_in_top5 | 0.759 | 0.852 | 0.688 | 0.844 | 0.164 [0.072, 0.257] | 0.007 [-0.023, 0.038] | 0.157 [0.068, 0.246] | 2/1 |
+| dense_reciprocal_rank | 0.588 | 0.670 | 0.525 | 0.672 | 0.146 [0.039, 0.252] | -0.002 [-0.012, 0.008] | 0.148 [0.040, 0.255] | / |
+| hybrid_any_gold_in_top5 | 0.846 | 0.911 | 0.795 | 0.904 | 0.116 [0.050, 0.181] | 0.007 [-0.010, 0.024] | 0.108 [0.051, 0.166] | 1/0 |
+| hybrid_reciprocal_rank | 0.693 | 0.752 | 0.647 | 0.735 | 0.105 [0.007, 0.202] | 0.017 [-0.012, 0.045] | 0.088 [0.011, 0.164] | / |
+| bm25_one_gold_file | 0.774 | 0.838 | 0.716 | 0.818 | 0.123 [-0.033, 0.279] | 0.020 [-0.037, 0.077] | 0.103 [-0.050, 0.256] | 3/1 |
+| bm25_name_points_to_one_file | 0.647 | 0.752 | 0.568 | 0.714 | 0.184 [0.039, 0.328] | 0.038 [-0.006, 0.081] | 0.146 [0.008, 0.284] | 7/2 |
+| bm25_no_stem_or_gold_symbol_left | 0.569 | 0.679 | 0.531 | 0.536 | 0.148 [-0.123, 0.419] | 0.143 [0.052, 0.234] | 0.005 [-0.253, 0.263] | 4/0 |
+| bm25_no_module_path_left | 0.649 | 0.756 | 0.568 | 0.719 | 0.187 [0.042, 0.333] | 0.037 [-0.005, 0.080] | 0.150 [0.012, 0.288] | 7/2 |
+| bm25_no_gold_line_left | 0.619 | 0.729 | 0.548 | 0.682 | 0.181 [0.055, 0.306] | 0.047 [-0.001, 0.095] | 0.134 [0.015, 0.254] | 6/1 |
+| bm25_no_traceback | 0.649 | 0.756 | 0.568 | 0.719 | 0.187 [0.042, 0.333] | 0.037 [-0.005, 0.080] | 0.150 [0.012, 0.288] | 7/2 |
+| bm25_without_init_only | 0.649 | 0.756 | 0.568 | 0.719 | 0.187 [0.042, 0.333] | 0.037 [-0.005, 0.080] | 0.150 [0.012, 0.288] | 7/2 |
+| dense_one_gold_file | 0.745 | 0.849 | 0.651 | 0.838 | 0.197 [0.077, 0.318] | 0.010 [-0.032, 0.052] | 0.187 [0.072, 0.302] | 2/1 |
+| dense_name_points_to_one_file | 0.583 | 0.722 | 0.477 | 0.707 | 0.244 [0.165, 0.324] | 0.015 [-0.028, 0.058] | 0.230 [0.139, 0.320] | 3/1 |
+| dense_no_stem_or_gold_symbol_left | 0.422 | 0.500 | 0.395 | 0.500 | 0.105 [-0.083, 0.293] | 0.000 [0.000, 0.000] | 0.105 [-0.083, 0.293] | 0/0 |
+| dense_no_module_path_left | 0.582 | 0.719 | 0.477 | 0.704 | 0.241 [0.167, 0.316] | 0.015 [-0.028, 0.057] | 0.226 [0.141, 0.312] | 3/1 |
+| dense_no_gold_line_left | 0.560 | 0.729 | 0.452 | 0.720 | 0.277 [0.184, 0.370] | 0.009 [-0.041, 0.060] | 0.268 [0.167, 0.369] | 2/1 |
+| dense_no_traceback | 0.582 | 0.719 | 0.477 | 0.704 | 0.241 [0.167, 0.316] | 0.015 [-0.028, 0.057] | 0.226 [0.141, 0.312] | 3/1 |
+| dense_without_init_only | 0.582 | 0.719 | 0.477 | 0.704 | 0.241 [0.167, 0.316] | 0.015 [-0.028, 0.057] | 0.226 [0.141, 0.312] | 3/1 |
+| hybrid_one_gold_file | 0.822 | 0.889 | 0.761 | 0.879 | 0.127 [0.042, 0.213] | 0.010 [-0.013, 0.033] | 0.117 [0.041, 0.194] | 1/0 |
+| hybrid_name_points_to_one_file | 0.673 | 0.774 | 0.597 | 0.767 | 0.178 [0.076, 0.280] | 0.007 [-0.024, 0.039] | 0.170 [0.085, 0.256] | 2/1 |
+| hybrid_no_stem_or_gold_symbol_left | 0.587 | 0.607 | 0.580 | 0.607 | 0.027 [-0.232, 0.285] | 0.000 [-0.155, 0.155] | 0.027 [-0.202, 0.256] | 1/1 |
+| hybrid_no_module_path_left | 0.675 | 0.778 | 0.597 | 0.770 | 0.181 [0.078, 0.284] | 0.007 [-0.024, 0.038] | 0.174 [0.087, 0.261] | 2/1 |
+| hybrid_no_gold_line_left | 0.659 | 0.785 | 0.578 | 0.766 | 0.207 [0.103, 0.310] | 0.019 [-0.010, 0.047] | 0.188 [0.086, 0.290] | 2/0 |
+| hybrid_no_traceback | 0.675 | 0.778 | 0.597 | 0.770 | 0.181 [0.078, 0.284] | 0.007 [-0.024, 0.038] | 0.174 [0.087, 0.261] | 2/1 |
+| hybrid_without_init_only | 0.675 | 0.778 | 0.597 | 0.770 | 0.181 [0.078, 0.284] | 0.007 [-0.024, 0.038] | 0.174 [0.087, 0.261] | 2/1 |
+
+Interval check for gap minus effect:
+
+| system | CR2 | repo bootstrap | issue bootstrap | equal weight per repo |
+|---|---|---|---|---|
+| bm25 | 0.150 [0.012, 0.288] | 0.150 [0.036, 0.269] | 0.150 [0.045, 0.253] | 0.117 [-0.030, 0.264] |
+| dense | 0.226 [0.141, 0.312] | 0.226 [0.157, 0.300] | 0.226 [0.120, 0.332] | 0.215 [0.126, 0.304] |
+| hybrid | 0.174 [0.087, 0.261] | 0.174 [0.095, 0.247] | 0.174 [0.072, 0.276] | 0.162 [0.043, 0.281] |
+
+Controls:
+
+- name_matcher: {"named_orig_acc5": 0.8593, "named_orig_any5": 1.0, "named_name_deleted_acc5": 0.0, "named_name_deleted_any5": 0.0, "other_orig_acc5": 0.0, "other_orig_any5": 0.0, "other_name_deleted_acc5": 0.0, "other_name_deleted_any5": 0.0}
+- bm25_vs_other_name_deleted: {"issues": 28, "drop_name": [0.0357, [0.0, 0.1304]], "drop_control": [0.0357, [0.0, 0.1304]], "name_minus_control": [0.0, [0.0, 0.0]]}
+- bm25_vs_random_words_deleted: {"issues": 135, "drop_name": [0.037, [0.0, 0.0732]], "drop_control": [0.0163, [0.0041, 0.029]], "name_minus_control": [0.0207, [-0.0085, 0.0491]]}
+- bm25_frame_lines_vs_other_lines: {"named": {"issues": 31, "drop_frame_lines": 0.0323, "drop_other_lines": -0.0129}, "other": {"issues": 10, "drop_frame_lines": 0.0, "drop_other_lines": 0.0}}
+- bm25_name_and_symbols: {"named": 0.6741, "other": 0.5227, "drop_named": 0.0815, "drop_other": 0.0455, "gap_after": 0.1513}
+- dense_vs_other_name_deleted: {"issues": 28, "drop_name": [0.0357, [0.0, 0.1071]], "drop_control": [0.0, [0.0, 0.0]], "name_minus_control": [0.0357, [0.0, 0.1071]]}
+- dense_vs_random_words_deleted: {"issues": 135, "drop_name": [0.0148, [-0.0175, 0.0526]], "drop_control": [0.0089, [-0.0098, 0.027]], "name_minus_control": [0.0059, [-0.0261, 0.0409]]}
+- dense_frame_lines_vs_other_lines: {"named": {"issues": 31, "drop_frame_lines": 0.0, "drop_other_lines": -0.0323}, "other": {"issues": 10, "drop_frame_lines": 0.0, "drop_other_lines": 0.0}}
+- dense_name_and_symbols: {"named": 0.5926, "other": 0.4148, "drop_named": 0.1259, "drop_other": 0.0625, "gap_after": 0.1778}
+
+[2026-12-30 10:27:55] MAIN RUN DONE

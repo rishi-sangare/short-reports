@@ -1,0 +1,566 @@
+{
+"what": "80 articles of set C in block 90, read in mixed order: 60 whose label the judge does not return and 20 whose label it returns (8 World, 8 Sci/Tech, 4 Business). The reader was the AI assistant, Claude, one pass, by the class descriptions of AG News. It saw the first 330 characters and no label or judge answer, and gave a best class and, for mixed articles, a second class.",
+"seed": 9090,
+"items": [
+{
+"row": 77127,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Sci/Tech",
+"second": "World"
+},
+{
+"row": 69154,
+"dataset": "World",
+"judge": "Business",
+"best": "Business",
+"second": "World"
+},
+{
+"row": 98907,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Business",
+"second": "Sci/Tech"
+},
+{
+"row": 15009,
+"dataset": "Sci/Tech",
+"judge": "Sci/Tech",
+"best": "Sci/Tech",
+"second": null
+},
+{
+"row": 43054,
+"dataset": "Sci/Tech",
+"judge": "Sci/Tech",
+"best": "Sci/Tech",
+"second": null
+},
+{
+"row": 79932,
+"dataset": "World",
+"judge": null,
+"best": "World",
+"second": null
+},
+{
+"row": 600,
+"dataset": "World",
+"judge": null,
+"best": "World",
+"second": null
+},
+{
+"row": 104060,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Sci/Tech",
+"second": "Business"
+},
+{
+"row": 5542,
+"dataset": "World",
+"judge": "Sports",
+"best": "Sports",
+"second": null
+},
+{
+"row": 113284,
+"dataset": "World",
+"judge": "Sci/Tech",
+"best": "World",
+"second": null
+},
+{
+"row": 101207,
+"dataset": "World",
+"judge": null,
+"best": "World",
+"second": null
+},
+{
+"row": 34967,
+"dataset": "World",
+"judge": "Business",
+"best": "World",
+"second": "Business"
+},
+{
+"row": 12872,
+"dataset": "World",
+"judge": null,
+"best": "World",
+"second": null
+},
+{
+"row": 67615,
+"dataset": "World",
+"judge": null,
+"best": "World",
+"second": null
+},
+{
+"row": 110954,
+"dataset": "Business",
+"judge": "Sports",
+"best": "Business",
+"second": null
+},
+{
+"row": 111906,
+"dataset": "Sci/Tech",
+"judge": "Sci/Tech",
+"best": "Sci/Tech",
+"second": null
+},
+{
+"row": 51103,
+"dataset": "World",
+"judge": null,
+"best": "World",
+"second": null
+},
+{
+"row": 41075,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Sci/Tech",
+"second": "Business"
+},
+{
+"row": 15150,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Business",
+"second": null
+},
+{
+"row": 74601,
+"dataset": "World",
+"judge": null,
+"best": "World",
+"second": null
+},
+{
+"row": 50176,
+"dataset": "Sci/Tech",
+"judge": null,
+"best": "Sci/Tech",
+"second": null
+},
+{
+"row": 68496,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Sci/Tech",
+"second": "Business"
+},
+{
+"row": 1920,
+"dataset": "Sci/Tech",
+"judge": "Sci/Tech",
+"best": "Sci/Tech",
+"second": null
+},
+{
+"row": 71673,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Sci/Tech",
+"second": null
+},
+{
+"row": 106230,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Business",
+"second": "Sci/Tech"
+},
+{
+"row": 34699,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Sci/Tech",
+"second": null
+},
+{
+"row": 41162,
+"dataset": "World",
+"judge": "World",
+"best": "World",
+"second": null
+},
+{
+"row": 45811,
+"dataset": "World",
+"judge": null,
+"best": "World",
+"second": null
+},
+{
+"row": 26324,
+"dataset": "World",
+"judge": "World",
+"best": "World",
+"second": null
+},
+{
+"row": 90662,
+"dataset": "World",
+"judge": null,
+"best": "World",
+"second": null
+},
+{
+"row": 28951,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Sci/Tech",
+"second": "Business"
+},
+{
+"row": 44647,
+"dataset": "World",
+"judge": "World",
+"best": "World",
+"second": null
+},
+{
+"row": 79648,
+"dataset": "World",
+"judge": "World",
+"best": "World",
+"second": null
+},
+{
+"row": 12776,
+"dataset": "Sci/Tech",
+"judge": "Sci/Tech",
+"best": "Sci/Tech",
+"second": null
+},
+{
+"row": 61166,
+"dataset": "World",
+"judge": "Business",
+"best": "World",
+"second": "Business"
+},
+{
+"row": 9215,
+"dataset": "Sci/Tech",
+"judge": null,
+"best": "World",
+"second": "Sci/Tech"
+},
+{
+"row": 116403,
+"dataset": "Business",
+"judge": "Business",
+"best": "Business",
+"second": null
+},
+{
+"row": 12450,
+"dataset": "World",
+"judge": "Business",
+"best": "World",
+"second": null
+},
+{
+"row": 50458,
+"dataset": "Sci/Tech",
+"judge": "Sci/Tech",
+"best": "Sci/Tech",
+"second": null
+},
+{
+"row": 89735,
+"dataset": "World",
+"judge": "World",
+"best": "World",
+"second": null
+},
+{
+"row": 33935,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Sci/Tech",
+"second": "World"
+},
+{
+"row": 61562,
+"dataset": "World",
+"judge": "Business",
+"best": "World",
+"second": "Business"
+},
+{
+"row": 1432,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Sci/Tech",
+"second": null
+},
+{
+"row": 16777,
+"dataset": "World",
+"judge": null,
+"best": "World",
+"second": null
+},
+{
+"row": 78961,
+"dataset": "World",
+"judge": "World",
+"best": "World",
+"second": null
+},
+{
+"row": 5815,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Business",
+"second": "Sci/Tech"
+},
+{
+"row": 105623,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Sci/Tech",
+"second": null
+},
+{
+"row": 47184,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Sci/Tech",
+"second": null
+},
+{
+"row": 87097,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Sci/Tech",
+"second": null
+},
+{
+"row": 11025,
+"dataset": "Business",
+"judge": "Sci/Tech",
+"best": "Sci/Tech",
+"second": "World"
+},
+{
+"row": 24522,
+"dataset": "World",
+"judge": "Sci/Tech",
+"best": "World",
+"second": null
+},
+{
+"row": 77599,
+"dataset": "Sci/Tech",
+"judge": "Sci/Tech",
+"best": "Sci/Tech",
+"second": null
+},
+{
+"row": 22639,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Sci/Tech",
+"second": null
+},
+{
+"row": 92201,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Business",
+"second": null
+},
+{
+"row": 86213,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Sci/Tech",
+"second": "Business"
+},
+{
+"row": 6459,
+"dataset": "World",
+"judge": null,
+"best": "World",
+"second": null
+},
+{
+"row": 72207,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Sci/Tech",
+"second": "Business"
+},
+{
+"row": 18925,
+"dataset": "World",
+"judge": null,
+"best": "World",
+"second": null
+},
+{
+"row": 2680,
+"dataset": "Business",
+"judge": "Business",
+"best": "Business",
+"second": null
+},
+{
+"row": 35484,
+"dataset": "Business",
+"judge": "Business",
+"best": "Business",
+"second": null
+},
+{
+"row": 111536,
+"dataset": "World",
+"judge": "World",
+"best": "World",
+"second": null
+},
+{
+"row": 27405,
+"dataset": "World",
+"judge": "Business",
+"best": "World",
+"second": "Sci/Tech"
+},
+{
+"row": 1476,
+"dataset": "World",
+"judge": "World",
+"best": "World",
+"second": null
+},
+{
+"row": 104001,
+"dataset": "World",
+"judge": "Sports",
+"best": "Sports",
+"second": null
+},
+{
+"row": 95106,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Sci/Tech",
+"second": null
+},
+{
+"row": 114583,
+"dataset": "World",
+"judge": null,
+"best": "World",
+"second": null
+},
+{
+"row": 11006,
+"dataset": "Sci/Tech",
+"judge": "Sci/Tech",
+"best": "Sci/Tech",
+"second": null
+},
+{
+"row": 29239,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Sci/Tech",
+"second": null
+},
+{
+"row": 29463,
+"dataset": "World",
+"judge": "Sci/Tech",
+"best": "World",
+"second": null
+},
+{
+"row": 97195,
+"dataset": "World",
+"judge": null,
+"best": "World",
+"second": null
+},
+{
+"row": 41211,
+"dataset": "Business",
+"judge": "Business",
+"best": "Business",
+"second": null
+},
+{
+"row": 109656,
+"dataset": "World",
+"judge": null,
+"best": "World",
+"second": null
+},
+{
+"row": 4797,
+"dataset": "World",
+"judge": "Business",
+"best": "World",
+"second": "Business"
+},
+{
+"row": 67763,
+"dataset": "World",
+"judge": "Sports",
+"best": "World",
+"second": null
+},
+{
+"row": 114714,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Sci/Tech",
+"second": null
+},
+{
+"row": 66468,
+"dataset": "World",
+"judge": null,
+"best": "World",
+"second": "Sci/Tech"
+},
+{
+"row": 95640,
+"dataset": "World",
+"judge": null,
+"best": "World",
+"second": null
+},
+{
+"row": 50966,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Business",
+"second": "Sci/Tech"
+},
+{
+"row": 67968,
+"dataset": "World",
+"judge": null,
+"best": "World",
+"second": "Sci/Tech"
+},
+{
+"row": 62865,
+"dataset": "Sci/Tech",
+"judge": "Business",
+"best": "Business",
+"second": "Sci/Tech"
+}
+]
+}

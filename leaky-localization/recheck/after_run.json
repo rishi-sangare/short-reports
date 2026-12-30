@@ -1,0 +1,54 @@
+{
+ "made": "30 December 2026, after the run and after the review of the paper; not planned",
+ "miss": {
+  "rest": 0.10628,
+  "se": 0.05788,
+  "df": 45.92,
+  "width": 0.23301,
+  "simulated_widths": [
+   0.177,
+   0.179,
+   0.182,
+   0.183,
+   0.185,
+   0.19,
+   0.192,
+   0.197
+  ],
+  "miss_by_true_rest": {
+   "0.1457": 0.307,
+   "0.1378": 0.3553,
+   "0.1347": 0.375,
+   "0.1191": 0.4782
+  },
+  "lowest": 0.307,
+  "highest": 0.4782
+ },
+ "verified_bm25_minus_dense_rest": {
+  "est": 0.16139,
+  "lo": -0.06096,
+  "hi": 0.38374,
+  "df": 3.77
+ },
+ "verified_bm25_minus_dense_gap": {
+  "est": 0.15364,
+  "lo": -0.06007,
+  "hi": 0.36735,
+  "df": 3.77
+ },
+ "loc_gold_files": {
+  "more_than_one_named": 11,
+  "more_than_one_other": 79,
+  "more_than_five": 0
+ },
+ "verified_gold_files": {
+  "more_than_one_named": 20,
+  "more_than_one_other": 50,
+  "more_than_five": 2
+ },
+ "gots_gold_files": {
+  "more_than_one_named": 36,
+  "more_than_one_other": 67,
+  "more_than_five": 0
+ }
+}

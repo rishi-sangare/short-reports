@@ -1,0 +1,123 @@
+astropy/astropy: 22 issues, 2874 file versions, 20285 chunks so far, 6s
+django/django: 231 issues, 6522 file versions, 49100 chunks so far, 22s
+matplotlib/matplotlib: 34 issues, 4730 file versions, 71800 chunks so far, 12s
+mwaskom/seaborn: 2 issues, 125 file versions, 72741 chunks so far, 0s
+pallets/flask: 1 issues, 33 file versions, 73122 chunks so far, 0s
+psf/requests: 8 issues, 279 file versions, 74545 chunks so far, 1s
+pydata/xarray: 22 issues, 1087 file versions, 83270 chunks so far, 4s
+pylint-dev/pylint: 10 issues, 1929 file versions, 90621 chunks so far, 2s
+pytest-dev/pytest: 19 issues, 719 file versions, 97335 chunks so far, 2s
+scikit-learn/scikit-learn: 32 issues, 3816 file versions, 112043 chunks so far, 8s
+sphinx-doc/sphinx: 44 issues, 2007 file versions, 123043 chunks so far, 7s
+sympy/sympy: 75 issues, 9322 file versions, 169088 chunks so far, 48s
+{
+ "excluded": [],
+ "gold_not_searched": [
+  [
+   "astropy__astropy-13398",
+   "astropy/coordinates/builtin_frames/itrs_observed_transforms.py",
+   "new file"
+  ],
+  [
+   "pylint-dev__pylint-4661",
+   "setup.cfg",
+   "exists"
+  ]
+ ],
+ "unparsed_python_files": 5,
+ "file_versions": 34541,
+ "repos": 12,
+ "repos_with_both": 11,
+ "gold_line_left_after_name_deleted": {
+  "named": 77,
+  "other": 42
+ },
+ "gold_frame_header": {
+  "named": 63,
+  "other": 0
+ },
+ "traceback": {
+  "named": 57,
+  "other": 21
+ },
+ "changed_by_frame_deletion_beyond_name": {
+  "named": 84,
+  "other": 42
+ },
+ "lines_control_possible": {
+  "named": 81,
+  "other": 39
+ },
+ "module_path_left": {
+  "named": 12,
+  "other": 43
+ },
+ "median_words": {
+  "named": 221.0,
+  "other": 134.0
+ },
+ "named_by_init_only": 3,
+ "items": 500,
+ "named": 129,
+ "other": 371,
+ "by_repo_named_other": {
+  "astropy/astropy": [
+   7,
+   15
+  ],
+  "django/django": [
+   53,
+   178
+  ],
+  "matplotlib/matplotlib": [
+   13,
+   21
+  ],
+  "mwaskom/seaborn": [
+   1,
+   1
+  ],
+  "pallets/flask": [
+   0,
+   1
+  ],
+  "psf/requests": [
+   3,
+   5
+  ],
+  "pydata/xarray": [
+   7,
+   15
+  ],
+  "pylint-dev/pylint": [
+   3,
+   7
+  ],
+  "pytest-dev/pytest": [
+   8,
+   11
+  ],
+  "scikit-learn/scikit-learn": [
+   15,
+   17
+  ],
+  "sphinx-doc/sphinx": [
+   3,
+   41
+  ],
+  "sympy/sympy": [
+   16,
+   59
+  ]
+ },
+ "one_gold_file": 430,
+ "more_than_5_gold": 2,
+ "named_with_other_name_control": 49,
+ "named_unique_pointer": 128,
+ "named_stem_still_in_text": 52,
+ "named_gold_symbol_still_in_text": 97,
+ "other_stem_in_text": 126,
+ "other_gold_symbol_in_text": 193,
+ "unique_chunks": 169088,
+ "chunk_chars": 167993069
+}

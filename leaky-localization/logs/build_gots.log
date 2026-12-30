@@ -1,0 +1,123 @@
+caddy 225 files
+cli 700 files
+cobra 19 files
+containerd 928 files
+etcd 591 files
+gin 57 files
+grpc-go 597 files
+hono 263 files
+hugo 531 files
+kubernetes 7621 files
+prometheus 652 files
+vitest 598 files
+{
+ "files": {
+  "caddy": 225,
+  "cli": 700,
+  "cobra": 19,
+  "containerd": 928,
+  "etcd": 591,
+  "gin": 57,
+  "grpc-go": 597,
+  "hono": 263,
+  "hugo": 531,
+  "kubernetes": 7621,
+  "prometheus": 652,
+  "vitest": 598
+ },
+ "files_without_function_chunk": 2447,
+ "repos": 12,
+ "repos_with_both": 11,
+ "gold_line_left_after_name_deleted": {
+  "named": 28,
+  "other": 10
+ },
+ "gold_frame_header": {
+  "named": 5,
+  "other": 0
+ },
+ "traceback": {
+  "named": 0,
+  "other": 0
+ },
+ "changed_by_frame_deletion_beyond_name": {
+  "named": 32,
+  "other": 10
+ },
+ "lines_control_possible": {
+  "named": 31,
+  "other": 10
+ },
+ "module_path_left": {
+  "named": 0,
+  "other": 0
+ },
+ "median_words": {
+  "named": 345.0,
+  "other": 246.5
+ },
+ "named_by_init_only": 0,
+ "items": 311,
+ "named": 135,
+ "other": 176,
+ "by_repo_named_other": {
+  "caddy": [
+   15,
+   15
+  ],
+  "cli": [
+   9,
+   21
+  ],
+  "cobra": [
+   1,
+   0
+  ],
+  "containerd": [
+   8,
+   22
+  ],
+  "etcd": [
+   15,
+   15
+  ],
+  "gin": [
+   4,
+   6
+  ],
+  "grpc-go": [
+   12,
+   18
+  ],
+  "hono": [
+   19,
+   11
+  ],
+  "hugo": [
+   8,
+   22
+  ],
+  "kubernetes": [
+   19,
+   11
+  ],
+  "prometheus": [
+   17,
+   13
+  ],
+  "vitest": [
+   8,
+   22
+  ]
+ },
+ "one_gold_file": 208,
+ "more_than_5_gold": 0,
+ "named_with_other_name_control": 28,
+ "named_unique_pointer": 133,
+ "named_stem_still_in_text": 58,
+ "named_gold_symbol_still_in_text": 94,
+ "other_stem_in_text": 67,
+ "other_gold_symbol_in_text": 48,
+ "unique_chunks": 100512,
+ "chunk_chars": 56211917
+}

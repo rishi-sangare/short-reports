@@ -1,0 +1,30 @@
+ok   exactly the 50 planned runs 50
+ok   names 
+ok   seed 100+block 
+ok   n_train = set size 
+ok   training settings identical 
+ok   data and adapter paths name the right run 
+ok   env/code/plan identical 
+ok   env same as gates 
+ok   current file = recorded hash common.py 
+ok   current file = recorded hash build_blocks.py 
+ok   current file = recorded hash build_sets.py 
+ok   current file = recorded hash run.py 
+ok   PROTOCOL.md = recorded hash 
+ok   judge metas same env, batched 62
+ok   adapter hashes 
+ok   50 distinct adapters 
+ok   loss log 10 points to 500, finite 
+ok   preds rows = test rows in order 
+ok   preds files all different 
+ok   judge test rows 
+ok   design hashes = summary 
+ok   runs do not overlap 
+ok   blocks in order 
+ok   order inside blocks = seed 3000+block 
+ok   judge done before first run ('2026-12-30 08:10:39+05:30', '2026-12-30 08:39:09+05:30', '2026-12-30T08:40:09+0530', '2026-12-30T11:09:24+0530')
+gaps over 60 s: [('b05_F', 'b06_D', 37.1), ('b06_F', 'b07_F', 15.4)]
+train_s 94.6 109.5 last loss 8.954504504799842e-05 0.06284967422485352
+failures dir []
+G1 1.0 G2 1.0
+run FAILURES 0

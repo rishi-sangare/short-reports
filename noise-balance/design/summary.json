@@ -1,0 +1,53 @@
+{
+ "dataset": "fancyzhx/ag_news",
+ "revision": "eb185aade064a813bc0b7f42de02595523103ca4",
+ "design_seed": 20261230,
+ "dropped": {
+  "in_first_report": 2191,
+  "near_copy_of_test": 696,
+  "repeated_text": 451
+ },
+ "pool": {
+  "World": 29351,
+  "Sports": 29346,
+  "Business": 29065,
+  "Sci/Tech": 28900
+ },
+ "blocks": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  90,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "sha256": {
+  "block_00.json": "c726641e87a69b7467ce876d8c57d83ed627b367a70c1370aa8f1d8408082f58",
+  "block_01.json": "592b62aa7e8e835495d34e6db154967d30b04b779ab80c54298a6f3e2ba71647",
+  "block_02.json": "b8f28eaffd0fbb4e0e591853d9ee278f6d57f352d394e2724ff660cd15541850",
+  "block_03.json": "9a006119a76a6f5790c46f10e329af3f0e6761a99a9b75592daba0fede1a7ef7",
+  "block_04.json": "f638c7818b4028472a7f34515a63c296fe39f3a0e4321c1c840bea793eb2f4d6",
+  "block_05.json": "f8abdae8b160b37b5fff812d72755b71b89ebf9b2a141591c21c167ed8bccaf7",
+  "block_06.json": "53c2bf167f75e106055a461dfe9dffe71d96b70210a24a2410745e9b3a23803c",
+  "block_07.json": "bcdf7589f087cee6a4ba58dfbee8831740fac088da57cf516672003e1d972296",
+  "block_08.json": "728b4092fccf2cf9bbf76cdc704c203c289befcb25e50921f10580aee65fec0a",
+  "block_09.json": "579025b4627b81ff80fe961f7633818ebbf7f769178d367777d35ffdfffb2ac4",
+  "block_10.json": "dcba68e47fd92e5d46039446717b1c1ce8fca427ecb30d8e1856afa033ee966b",
+  "block_11.json": "99702d468c484ed560414782fa08ac9653b9cc72be42967e6974cf99134c3613",
+  "block_12.json": "48d3db12c9ab4bc324447e161299bad332190a148c0d6ebceaab974443b80111",
+  "block_13.json": "4c546d5c96ec21d962dc66d3bb5db53de830541dc04a0d347864f2fe52224b96",
+  "block_14.json": "b37e6192e1a70018e95b9105aeb7dfbf11bfe04044f3f20271b4b2c2a6dc71b0",
+  "block_90.json": "a998242b01bd1d0df705059a93ec80581d21705e6fb22b1e7d57be4987a109ae",
+  "test.json": "4183359b8133d2d935eb066ccc1b5248e693a1fac4f658a43f0b79cbbe54bf2c"
+ }
+}

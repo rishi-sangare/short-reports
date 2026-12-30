@@ -1,0 +1,88 @@
+{
+ "name": "b04_D",
+ "seed": 104,
+ "n_train": 898,
+ "set_sha": "29cd6de032be39766a4c95d0fb0d10513488ab4060d2fae1e969766f3a35f250",
+ "start": "2026-12-30T09:17:54+0530",
+ "end": "2026-12-30T09:19:46+0530",
+ "train_s": 100.1,
+ "test_s": 12.1,
+ "loss": [
+  {
+   "iteration": 50,
+   "train_loss": 0.6447982788085938,
+   "tokens_per_second": 172.09709030575362,
+   "peak_memory": 6.809116144
+  },
+  {
+   "iteration": 100,
+   "train_loss": 0.09839022636413575,
+   "tokens_per_second": 181.59241241485495,
+   "peak_memory": 6.809116144
+  },
+  {
+   "iteration": 150,
+   "train_loss": 0.07214156150817871,
+   "tokens_per_second": 182.84385944664788,
+   "peak_memory": 6.809116144
+  },
+  {
+   "iteration": 200,
+   "train_loss": 0.06066018581390381,
+   "tokens_per_second": 179.70098105175447,
+   "peak_memory": 6.809116144
+  },
+  {
+   "iteration": 250,
+   "train_loss": 0.02478013753890991,
+   "tokens_per_second": 175.17516270156244,
+   "peak_memory": 6.809116144
+  },
+  {
+   "iteration": 300,
+   "train_loss": 0.030038230419158936,
+   "tokens_per_second": 182.69793499412097,
+   "peak_memory": 6.809116144
+  },
+  {
+   "iteration": 350,
+   "train_loss": 0.024051506519317627,
+   "tokens_per_second": 186.68538560190095,
+   "peak_memory": 6.809116144
+  },
+  {
+   "iteration": 400,
+   "train_loss": 0.011734683513641358,
+   "tokens_per_second": 174.3170243694147,
+   "peak_memory": 6.809116144
+  },
+  {
+   "iteration": 450,
+   "train_loss": 0.022662866115570068,
+   "tokens_per_second": 187.8529850368759,
+   "peak_memory": 6.809116144
+  },
+  {
+   "iteration": 500,
+   "train_loss": 0.010347851514816285,
+   "tokens_per_second": 186.76743876715506,
+   "peak_memory": 6.809116144
+  }
+ ],
+ "adapter_sha": "4873f46d1cab24df9f454f467b26ab573a30ab1f7f41ae3e649affc359f73f60",
+ "env": {
+  "mlx": "0.33.0",
+  "mlx_lm": "0.32.2",
+  "transformers": "5.27.1",
+  "python": "3.12.14",
+  "os": "macOS-27.0.1-arm64-arm-64bit",
+  "chip": "Apple M5 Pro",
+  "code_sha": {
+   "common.py": "a81a3b2413e4097a606e383e4f322b89b234f3bb7263d6d8a28ddf9fb544759b",
+   "build_blocks.py": "15e9874707453c4fcdbafe3c437ff89e9d1c87fc38849afdc6ed83b166463fa4",
+   "build_sets.py": "e2c262cb3f694e807606a3a49d275058431a8609073c07796878221a28c45df4",
+   "run.py": "e3d7d283d29c9edf24a3abe5f89b240dea7d395dc9f00fcdf414514f395fe776"
+  },
+  "protocol_sha": "95dbb425e487b2259059a4ed29a326762565c5992dfffca333552311e0b4589b"
+ }
+}

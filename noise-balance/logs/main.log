@@ -1,0 +1,1599 @@
+run_main.sh started Wed Dec 30 08:09:42 IST 2026
+[gpu] waited 0s
+08:10:07 gate judge batched: 100.0% equal to the saved labels, 23.0 s
+08:10:15 gate student batched: 100.0% equal to the saved labels, 7.6 s
+08:10:15 GATES PASS
+[gpu] ran 33s, exit 0
+[gpu] waited 0s
+08:10:39 judge block_00 part 0: 22 s, 44 ms per article
+08:10:59 judge block_00 part 1: 20 s, 42 ms per article
+08:11:18 judge block_00 part 2: 19 s, 41 ms per article
+08:11:37 judge block_00 part 3: 19 s, 40 ms per article
+08:11:37 done
+[gpu] ran 82s, exit 0
+[gpu] waited 61s
+08:12:59 judge block_01 part 0: 19 s, 40 ms per article
+08:13:18 judge block_01 part 1: 19 s, 39 ms per article
+08:13:38 judge block_01 part 2: 19 s, 39 ms per article
+08:13:57 judge block_01 part 3: 19 s, 39 ms per article
+08:13:57 done
+[gpu] ran 80s, exit 0
+[gpu] waited 22s
+08:14:39 judge block_02 part 0: 17 s, 36 ms per article
+08:14:57 judge block_02 part 1: 18 s, 36 ms per article
+08:15:16 judge block_02 part 2: 18 s, 36 ms per article
+08:15:34 judge block_02 part 3: 18 s, 37 ms per article
+08:15:34 done
+[gpu] ran 75s, exit 0
+[gpu] waited 8s
+08:16:02 judge block_03 part 0: 18 s, 37 ms per article
+08:16:23 judge block_03 part 1: 21 s, 39 ms per article
+08:16:41 judge block_03 part 2: 18 s, 39 ms per article
+08:17:01 judge block_03 part 3: 20 s, 39 ms per article
+08:17:01 done
+[gpu] ran 79s, exit 0
+[gpu] waited 65s
+08:18:30 judge block_04 part 0: 21 s, 44 ms per article
+08:18:53 judge block_04 part 1: 23 s, 45 ms per article
+08:19:19 judge block_04 part 2: 26 s, 47 ms per article
+08:19:41 judge block_04 part 3: 22 s, 46 ms per article
+08:19:41 done
+[gpu] ran 95s, exit 0
+[gpu] waited 73s
+08:21:19 judge block_05 part 0: 22 s, 46 ms per article
+08:21:43 judge block_05 part 1: 25 s, 48 ms per article
+08:22:10 judge block_05 part 2: 27 s, 50 ms per article
+08:22:37 judge block_05 part 3: 27 s, 51 ms per article
+08:22:37 done
+[gpu] ran 104s, exit 0
+[gpu] waited 0s
+08:23:08 judge block_06 part 0: 26 s, 54 ms per article
+08:23:31 judge block_06 part 1: 23 s, 50 ms per article
+08:23:53 judge block_06 part 2: 22 s, 48 ms per article
+08:24:15 judge block_06 part 3: 22 s, 47 ms per article
+08:24:15 done
+[gpu] ran 98s, exit 0
+[gpu] waited 0s
+08:24:40 judge block_07 part 0: 22 s, 44 ms per article
+08:25:07 judge block_07 part 1: 27 s, 49 ms per article
+08:25:29 judge block_07 part 2: 22 s, 48 ms per article
+08:25:47 judge block_07 part 3: 18 s, 45 ms per article
+08:25:47 done
+[gpu] ran 92s, exit 0
+[gpu] waited 16s
+08:26:27 judge block_08 part 0: 21 s, 44 ms per article
+08:26:48 judge block_08 part 1: 21 s, 43 ms per article
+08:27:09 judge block_08 part 2: 21 s, 43 ms per article
+08:27:30 judge block_08 part 3: 21 s, 42 ms per article
+08:27:30 done
+[gpu] ran 86s, exit 0
+[gpu] waited 20s
+08:28:12 judge block_09 part 0: 20 s, 41 ms per article
+08:28:33 judge block_09 part 1: 20 s, 41 ms per article
+08:28:53 judge block_09 part 2: 20 s, 41 ms per article
+08:29:13 judge block_09 part 3: 20 s, 41 ms per article
+08:29:13 done
+[gpu] ran 84s, exit 0
+[gpu] waited 38s
+08:30:13 judge block_10 part 0: 20 s, 40 ms per article
+08:30:32 judge block_10 part 1: 19 s, 39 ms per article
+08:30:51 judge block_10 part 2: 19 s, 39 ms per article
+08:31:10 judge block_10 part 3: 19 s, 39 ms per article
+08:31:10 done
+[gpu] ran 78s, exit 0
+[gpu] waited 24s
+08:31:53 judge block_11 part 0: 18 s, 36 ms per article
+08:32:11 judge block_11 part 1: 18 s, 36 ms per article
+08:32:29 judge block_11 part 2: 18 s, 36 ms per article
+08:32:47 judge block_11 part 3: 18 s, 36 ms per article
+08:32:47 done
+[gpu] ran 74s, exit 0
+[gpu] waited 13s
+08:33:25 judge block_12 part 0: 21 s, 44 ms per article
+08:33:44 judge block_12 part 1: 19 s, 41 ms per article
+08:34:03 judge block_12 part 2: 19 s, 40 ms per article
+08:34:22 judge block_12 part 3: 19 s, 40 ms per article
+08:34:22 done
+[gpu] ran 81s, exit 0
+[gpu] waited 45s
+08:35:27 judge block_13 part 0: 19 s, 38 ms per article
+08:35:46 judge block_13 part 1: 19 s, 38 ms per article
+08:36:05 judge block_13 part 2: 19 s, 38 ms per article
+08:36:23 judge block_13 part 3: 19 s, 37 ms per article
+08:36:23 done
+[gpu] ran 76s, exit 0
+[gpu] waited 22s
+08:37:04 judge block_14 part 0: 17 s, 36 ms per article
+08:37:22 judge block_14 part 1: 18 s, 36 ms per article
+08:37:40 judge block_14 part 2: 18 s, 36 ms per article
+08:37:58 judge block_14 part 3: 18 s, 36 ms per article
+08:37:58 done
+[gpu] ran 73s, exit 0
+[gpu] waited 34s
+08:38:51 judge test part 0: 17 s, 36 ms per article
+08:39:09 judge test part 1: 18 s, 35 ms per article
+08:39:09 done
+[gpu] ran 37s, exit 0
+block 0: kept 908, classes 166/301/346/95, wrong labels 67, in C the judge does not return the label for 17.6% (another class 127, unreadable 33)
+block 1: kept 926, classes 183/294/355/94, wrong labels 67, in C the judge does not return the label for 14.8% (another class 112, unreadable 25)
+block 2: kept 894, classes 166/300/339/89, wrong labels 54, in C the judge does not return the label for 16.7% (another class 112, unreadable 37)
+block 3: kept 928, classes 162/312/384/70, wrong labels 88, in C the judge does not return the label for 14.1% (another class 96, unreadable 35)
+block 4: kept 898, classes 167/294/348/89, wrong labels 67, in C the judge does not return the label for 15.8% (another class 108, unreadable 34)
+block 5: kept 905, classes 180/305/322/98, wrong labels 56, in C the judge does not return the label for 17.3% (another class 118, unreadable 39)
+block 6: kept 878, classes 159/304/326/89, wrong labels 59, in C the judge does not return the label for 17.8% (another class 117, unreadable 39)
+block 7: kept 878, classes 170/299/335/74, wrong labels 64, in C the judge does not return the label for 17.0% (another class 110, unreadable 39)
+block 8: kept 912, classes 162/306/344/100, wrong labels 56, in C the judge does not return the label for 18.0% (another class 117, unreadable 47)
+block 9: kept 922, classes 184/310/331/97, wrong labels 71, in C the judge does not return the label for 17.2% (another class 123, unreadable 36)
+block 10: kept 900, classes 181/300/322/97, wrong labels 54, in C the judge does not return the label for 17.4% (another class 120, unreadable 37)
+block 11: kept 889, classes 165/301/341/82, wrong labels 59, in C the judge does not return the label for 16.3% (another class 109, unreadable 36)
+block 12: kept 910, classes 171/319/339/81, wrong labels 65, in C the judge does not return the label for 16.0% (another class 116, unreadable 30)
+block 13: kept 891, classes 178/299/323/91, wrong labels 49, in C the judge does not return the label for 16.4% (another class 111, unreadable 35)
+block 14: kept 902, classes 194/287/349/72, wrong labels 56, in C the judge does not return the label for 16.5% (another class 101, unreadable 48)
+gate G4: the judge does not return the label for 16.6% of the articles in C, PASS
+[gpu] waited 58s
+08:40:09 0 runs already done, 4 to do
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b00_C[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.924 ▼[0m    [1m  168[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.129 ▼[0m    [1m  143[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.091 ▼[0m    [1m  161[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;32m0.057 ▼[0m    [1m  176[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.050 ▼[0m    [1m  164[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.046 ▼[0m    [1m  168[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;32m0.031 ▼[0m    [1m  171[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.006 ▼[0m    [1m  170[0m    [38;5;244m 13.5k[0m
+  [38;5;244m 450[0m    [1;33m0.011 ▲[0m    [1m  171[0m    [38;5;244m 15.2k[0m
+  [38;5;244m 500[0m    [1;32m0.009 ▼[0m    [1m  174[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+08:42:03 b00_C: train 102 s, test 12 s
+08:42:03   1/4 runs, about 6 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b00_F[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.643 ▼[0m    [1m  176[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.064 ▼[0m    [1m  166[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.037 ▼[0m    [1m  172[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;32m0.032 ▼[0m    [1m  181[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.025 ▼[0m    [1m  169[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.008 ▼[0m    [1m  171[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;33m0.014 ▲[0m    [1m  173[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.002 ▼[0m    [1m  176[0m    [38;5;244m 13.5k[0m
+  [38;5;244m 450[0m    [1;32m0.001 ▼[0m    [1m  171[0m    [38;5;244m 15.2k[0m
+  [38;5;244m 500[0m    [1;32m0.000 ▼[0m    [1m  174[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+08:43:53 b00_F: train 98 s, test 12 s
+08:43:53   2/4 runs, about 4 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b00_D[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.764 ▼[0m    [1m  183[0m    [38;5;244m  1.8k[0m
+  [38;5;244m 100[0m    [1;32m0.118 ▼[0m    [1m  191[0m    [38;5;244m  3.6k[0m
+  [38;5;244m 150[0m    [1;32m0.076 ▼[0m    [1m  189[0m    [38;5;244m  5.4k[0m
+  [38;5;244m 200[0m    [1;33m0.079 ▲[0m    [1m  189[0m    [38;5;244m  7.2k[0m
+  [38;5;244m 250[0m    [1;32m0.054 ▼[0m    [1m  185[0m    [38;5;244m  9.0k[0m
+  [38;5;244m 300[0m    [1;32m0.031 ▼[0m    [1m  188[0m    [38;5;244m 10.8k[0m
+  [38;5;244m 350[0m    [1;33m0.043 ▲[0m    [1m  187[0m    [38;5;244m 12.6k[0m
+  [38;5;244m 400[0m    [1;32m0.013 ▼[0m    [1m  191[0m    [38;5;244m 14.4k[0m
+  [38;5;244m 450[0m    [1;32m0.005 ▼[0m    [1m  185[0m    [38;5;244m 16.2k[0m
+  [38;5;244m 500[0m    [1;33m0.011 ▲[0m    [1m  193[0m    [38;5;244m 18.0k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+08:45:41 b00_D: train 96 s, test 12 s
+08:45:41   3/4 runs, about 2 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b00_B[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.707 ▼[0m    [1m  173[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.041 ▼[0m    [1m  168[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.020 ▼[0m    [1m  169[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;32m0.012 ▼[0m    [1m  179[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;33m0.039 ▲[0m    [1m  164[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.007 ▼[0m    [1m  171[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;32m0.005 ▼[0m    [1m  169[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.000 ▼[0m    [1m  172[0m    [38;5;244m 13.5k[0m
+  [38;5;244m 450[0m    [1;33m0.004 ▲[0m    [1m  170[0m    [38;5;244m 15.2k[0m
+  [38;5;244m 500[0m    [1;32m0.001 ▼[0m    [1m  175[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+08:47:33 b00_B: train 99 s, test 13 s
+08:47:33   4/4 runs, about 0 min left
+08:47:33 done
+[gpu] ran 446s, exit 0
+[gpu] waited 10s
+08:47:45 0 runs already done, 4 to do
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b01_F[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.872 ▼[0m    [1m  150[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.125 ▼[0m    [1m  157[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.025 ▼[0m    [1m  151[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;33m0.035 ▲[0m    [1m  155[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.028 ▼[0m    [1m  159[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.006 ▼[0m    [1m  150[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;32m0.005 ▼[0m    [1m  159[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.001 ▼[0m    [1m  150[0m    [38;5;244m 13.4k[0m
+  [38;5;244m 450[0m    [1;32m0.001 ▼[0m    [1m  161[0m    [38;5;244m 15.1k[0m
+  [38;5;244m 500[0m    [1;32m0.001 ▼[0m    [1m  157[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+08:49:48 b01_F: train 109 s, test 13 s
+08:49:48   1/4 runs, about 6 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b01_B[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.682 ▼[0m    [1m  146[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.076 ▼[0m    [1m  166[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;33m0.380 ▲[0m    [1m  170[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;32m0.059 ▼[0m    [1m  167[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.040 ▼[0m    [1m  172[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.008 ▼[0m    [1m  162[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;33m0.011 ▲[0m    [1m  170[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.004 ▼[0m    [1m  161[0m    [38;5;244m 13.4k[0m
+  [38;5;244m 450[0m    [1;33m0.009 ▲[0m    [1m  167[0m    [38;5;244m 15.1k[0m
+  [38;5;244m 500[0m    [1;33m0.030 ▲[0m    [1m  155[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+08:51:45 b01_B: train 104 s, test 14 s
+08:51:45   2/4 runs, about 4 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b01_D[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.641 ▼[0m    [1m  158[0m    [38;5;244m  1.8k[0m
+  [38;5;244m 100[0m    [1;32m0.130 ▼[0m    [1m  176[0m    [38;5;244m  3.6k[0m
+  [38;5;244m 150[0m    [1;32m0.063 ▼[0m    [1m  183[0m    [38;5;244m  5.4k[0m
+  [38;5;244m 200[0m    [1;33m0.083 ▲[0m    [1m  184[0m    [38;5;244m  7.2k[0m
+  [38;5;244m 250[0m    [1;32m0.043 ▼[0m    [1m  181[0m    [38;5;244m  9.0k[0m
+  [38;5;244m 300[0m    [1;32m0.030 ▼[0m    [1m  179[0m    [38;5;244m 10.8k[0m
+  [38;5;244m 350[0m    [1;33m0.044 ▲[0m    [1m  179[0m    [38;5;244m 12.6k[0m
+  [38;5;244m 400[0m    [1;32m0.019 ▼[0m    [1m  178[0m    [38;5;244m 14.4k[0m
+  [38;5;244m 450[0m    [1;32m0.016 ▼[0m    [1m  189[0m    [38;5;244m 16.2k[0m
+  [38;5;244m 500[0m    [1;32m0.009 ▼[0m    [1m  181[0m    [38;5;244m 18.0k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+08:53:39 b01_D: train 102 s, test 12 s
+08:53:39   3/4 runs, about 2 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b01_C[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.597 ▼[0m    [1m  164[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.150 ▼[0m    [1m  171[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.065 ▼[0m    [1m  174[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;32m0.064 ▼[0m    [1m  166[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.058 ▼[0m    [1m  172[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.034 ▼[0m    [1m  161[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;32m0.029 ▼[0m    [1m  171[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.009 ▼[0m    [1m  163[0m    [38;5;244m 13.4k[0m
+  [38;5;244m 450[0m    [1;33m0.015 ▲[0m    [1m  172[0m    [38;5;244m 15.1k[0m
+  [38;5;244m 500[0m    [1;32m0.002 ▼[0m    [1m  167[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+08:55:31 b01_C: train 101 s, test 12 s
+08:55:31   4/4 runs, about 0 min left
+08:55:31 done
+[gpu] ran 469s, exit 0
+[gpu] waited 16s
+08:55:49 0 runs already done, 4 to do
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b02_F[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.890 ▼[0m    [1m  147[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.190 ▼[0m    [1m  152[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.028 ▼[0m    [1m  150[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;33m0.034 ▲[0m    [1m  161[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.018 ▼[0m    [1m  171[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.004 ▼[0m    [1m  168[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;32m0.001 ▼[0m    [1m  172[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.000 ▼[0m    [1m  166[0m    [38;5;244m 13.4k[0m
+  [38;5;244m 450[0m    [1;33m0.001 ▲[0m    [1m  167[0m    [38;5;244m 15.1k[0m
+  [38;5;244m 500[0m    [1;32m0.000 ▼[0m    [1m  170[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+08:57:46 b02_F: train 105 s, test 12 s
+08:57:46   1/4 runs, about 6 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b02_D[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.807 ▼[0m    [1m  178[0m    [38;5;244m  1.8k[0m
+  [38;5;244m 100[0m    [1;32m0.144 ▼[0m    [1m  185[0m    [38;5;244m  3.6k[0m
+  [38;5;244m 150[0m    [1;32m0.068 ▼[0m    [1m  190[0m    [38;5;244m  5.4k[0m
+  [38;5;244m 200[0m    [1;32m0.065 ▼[0m    [1m  187[0m    [38;5;244m  7.2k[0m
+  [38;5;244m 250[0m    [1;32m0.048 ▼[0m    [1m  162[0m    [38;5;244m  9.0k[0m
+  [38;5;244m 300[0m    [1;32m0.031 ▼[0m    [1m  173[0m    [38;5;244m 10.8k[0m
+  [38;5;244m 350[0m    [1;32m0.022 ▼[0m    [1m  185[0m    [38;5;244m 12.6k[0m
+  [38;5;244m 400[0m    [1;32m0.007 ▼[0m    [1m  176[0m    [38;5;244m 14.4k[0m
+  [38;5;244m 450[0m    [1;33m0.009 ▲[0m    [1m  189[0m    [38;5;244m 16.2k[0m
+  [38;5;244m 500[0m    [1;32m0.001 ▼[0m    [1m  190[0m    [38;5;244m 18.0k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+08:59:37 b02_D: train 100 s, test 12 s
+08:59:37   2/4 runs, about 4 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b02_C[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.939 ▼[0m    [1m  169[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.139 ▼[0m    [1m  163[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.058 ▼[0m    [1m  158[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;32m0.056 ▼[0m    [1m  170[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.038 ▼[0m    [1m  163[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.015 ▼[0m    [1m  167[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;33m0.020 ▲[0m    [1m  167[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.010 ▼[0m    [1m  159[0m    [38;5;244m 13.4k[0m
+  [38;5;244m 450[0m    [1;32m0.005 ▼[0m    [1m  170[0m    [38;5;244m 15.1k[0m
+  [38;5;244m 500[0m    [1;32m0.002 ▼[0m    [1m  169[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+09:01:31 b02_C: train 102 s, test 12 s
+09:01:31   3/4 runs, about 2 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b02_B[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m1.572 ▼[0m    [1m  166[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.106 ▼[0m    [1m  168[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.008 ▼[0m    [1m  164[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;33m0.027 ▲[0m    [1m  168[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.005 ▼[0m    [1m  172[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;33m0.008 ▲[0m    [1m  164[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;32m0.002 ▼[0m    [1m  170[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;33m0.002 ▲[0m    [1m  165[0m    [38;5;244m 13.4k[0m
+  [38;5;244m 450[0m    [1;32m0.000 ▼[0m    [1m  168[0m    [38;5;244m 15.1k[0m
+  [38;5;244m 500[0m    [1;32m0.000 ▼[0m    [1m  167[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+09:03:24 b02_B: train 101 s, test 12 s
+09:03:24   4/4 runs, about 0 min left
+09:03:24 done
+[gpu] ran 457s, exit 0
+[gpu] waited 33s
+09:03:59 0 runs already done, 4 to do
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b03_B[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.558 ▼[0m    [1m  177[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.044 ▼[0m    [1m  177[0m    [38;5;244m  3.3k[0m
+  [38;5;244m 150[0m    [1;32m0.021 ▼[0m    [1m  173[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;32m0.013 ▼[0m    [1m  177[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.009 ▼[0m    [1m  177[0m    [38;5;244m  8.3k[0m
+  [38;5;244m 300[0m    [1;33m0.012 ▲[0m    [1m  177[0m    [38;5;244m 10.0k[0m
+  [38;5;244m 350[0m    [1;32m0.006 ▼[0m    [1m  175[0m    [38;5;244m 11.6k[0m
+  [38;5;244m 400[0m    [1;32m0.004 ▼[0m    [1m  177[0m    [38;5;244m 13.3k[0m
+  [38;5;244m 450[0m    [1;32m0.002 ▼[0m    [1m  173[0m    [38;5;244m 14.9k[0m
+  [38;5;244m 500[0m    [1;32m0.000 ▼[0m    [1m  185[0m    [38;5;244m 16.6k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+09:05:46 b03_B: train 95 s, test 12 s
+09:05:46   1/4 runs, about 5 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b03_F[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m1.297 ▼[0m    [1m  171[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.143 ▼[0m    [1m  169[0m    [38;5;244m  3.3k[0m
+  [38;5;244m 150[0m    [1;32m0.133 ▼[0m    [1m  169[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;32m0.107 ▼[0m    [1m  168[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.052 ▼[0m    [1m  176[0m    [38;5;244m  8.3k[0m
+  [38;5;244m 300[0m    [1;32m0.022 ▼[0m    [1m  176[0m    [38;5;244m 10.0k[0m
+  [38;5;244m 350[0m    [1;32m0.020 ▼[0m    [1m  168[0m    [38;5;244m 11.6k[0m
+  [38;5;244m 400[0m    [1;32m0.005 ▼[0m    [1m  170[0m    [38;5;244m 13.3k[0m
+  [38;5;244m 450[0m    [1;32m0.003 ▼[0m    [1m  173[0m    [38;5;244m 14.9k[0m
+  [38;5;244m 500[0m    [1;32m0.001 ▼[0m    [1m  178[0m    [38;5;244m 16.6k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+09:07:35 b03_F: train 97 s, test 13 s
+09:07:35   2/4 runs, about 4 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b03_C[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.839 ▼[0m    [1m  174[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.089 ▼[0m    [1m  172[0m    [38;5;244m  3.3k[0m
+  [38;5;244m 150[0m    [1;32m0.060 ▼[0m    [1m  171[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;32m0.043 ▼[0m    [1m  172[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;33m0.060 ▲[0m    [1m  169[0m    [38;5;244m  8.3k[0m
+  [38;5;244m 300[0m    [1;32m0.015 ▼[0m    [1m  173[0m    [38;5;244m 10.0k[0m
+  [38;5;244m 350[0m    [1;33m0.020 ▲[0m    [1m  163[0m    [38;5;244m 11.6k[0m
+  [38;5;244m 400[0m    [1;32m0.008 ▼[0m    [1m  173[0m    [38;5;244m 13.3k[0m
+  [38;5;244m 450[0m    [1;33m0.011 ▲[0m    [1m  163[0m    [38;5;244m 14.9k[0m
+  [38;5;244m 500[0m    [1;32m0.003 ▼[0m    [1m  179[0m    [38;5;244m 16.6k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+09:09:25 b03_C: train 98 s, test 12 s
+09:09:25   3/4 runs, about 2 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b03_D[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m1.047 ▼[0m    [1m  166[0m    [38;5;244m  1.8k[0m
+  [38;5;244m 100[0m    [1;32m0.118 ▼[0m    [1m  181[0m    [38;5;244m  3.6k[0m
+  [38;5;244m 150[0m    [1;32m0.082 ▼[0m    [1m  166[0m    [38;5;244m  5.4k[0m
+  [38;5;244m 200[0m    [1;32m0.080 ▼[0m    [1m  180[0m    [38;5;244m  7.2k[0m
+  [38;5;244m 250[0m    [1;32m0.054 ▼[0m    [1m  183[0m    [38;5;244m  9.0k[0m
+  [38;5;244m 300[0m    [1;32m0.027 ▼[0m    [1m  175[0m    [38;5;244m 10.8k[0m
+  [38;5;244m 350[0m    [1;33m0.033 ▲[0m    [1m  173[0m    [38;5;244m 12.6k[0m
+  [38;5;244m 400[0m    [1;32m0.005 ▼[0m    [1m  173[0m    [38;5;244m 14.4k[0m
+  [38;5;244m 450[0m    [1;32m0.002 ▼[0m    [1m  182[0m    [38;5;244m 16.2k[0m
+  [38;5;244m 500[0m    [1;33m0.005 ▲[0m    [1m  175[0m    [38;5;244m 18.0k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+09:11:21 b03_D: train 103 s, test 12 s
+09:11:21   4/4 runs, about 0 min left
+09:11:21 done
+[gpu] ran 443s, exit 0
+[gpu] waited 42s
+09:12:05 0 runs already done, 4 to do
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b04_C[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m1.471 ▼[0m    [1m  153[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.112 ▼[0m    [1m  161[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.059 ▼[0m    [1m  158[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;32m0.042 ▼[0m    [1m  156[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.028 ▼[0m    [1m  155[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.020 ▼[0m    [1m  145[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;32m0.016 ▼[0m    [1m  168[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.005 ▼[0m    [1m  152[0m    [38;5;244m 13.4k[0m
+  [38;5;244m 450[0m    [1;32m0.003 ▼[0m    [1m  159[0m    [38;5;244m 15.1k[0m
+  [38;5;244m 500[0m    [1;32m0.000 ▼[0m    [1m  161[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+09:14:06 b04_C: train 108 s, test 13 s
+09:14:06   1/4 runs, about 6 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b04_F[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.564 ▼[0m    [1m  164[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.071 ▼[0m    [1m  162[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.039 ▼[0m    [1m  165[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;32m0.020 ▼[0m    [1m  166[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;33m0.023 ▲[0m    [1m  165[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.007 ▼[0m    [1m  155[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;32m0.002 ▼[0m    [1m  175[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.001 ▼[0m    [1m  160[0m    [38;5;244m 13.4k[0m
+  [38;5;244m 450[0m    [1;32m0.000 ▼[0m    [1m  166[0m    [38;5;244m 15.1k[0m
+  [38;5;244m 500[0m    [1;32m0.000 ▼[0m    [1m  169[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+09:16:00 b04_F: train 103 s, test 12 s
+09:16:00   2/4 runs, about 4 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b04_B[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.927 ▼[0m    [1m  162[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.067 ▼[0m    [1m  168[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.028 ▼[0m    [1m  169[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;32m0.018 ▼[0m    [1m  165[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.010 ▼[0m    [1m  165[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.001 ▼[0m    [1m  155[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;32m0.001 ▼[0m    [1m  179[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.001 ▼[0m    [1m  163[0m    [38;5;244m 13.4k[0m
+  [38;5;244m 450[0m    [1;32m0.000 ▼[0m    [1m  166[0m    [38;5;244m 15.1k[0m
+  [38;5;244m 500[0m    [1;32m0.000 ▼[0m    [1m  171[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+09:17:54 b04_B: train 102 s, test 12 s
+09:17:54   3/4 runs, about 2 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b04_D[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.645 ▼[0m    [1m  172[0m    [38;5;244m  1.8k[0m
+  [38;5;244m 100[0m    [1;32m0.098 ▼[0m    [1m  182[0m    [38;5;244m  3.6k[0m
+  [38;5;244m 150[0m    [1;32m0.072 ▼[0m    [1m  183[0m    [38;5;244m  5.4k[0m
+  [38;5;244m 200[0m    [1;32m0.061 ▼[0m    [1m  180[0m    [38;5;244m  7.2k[0m
+  [38;5;244m 250[0m    [1;32m0.025 ▼[0m    [1m  175[0m    [38;5;244m  9.0k[0m
+  [38;5;244m 300[0m    [1;33m0.030 ▲[0m    [1m  183[0m    [38;5;244m 10.8k[0m
+  [38;5;244m 350[0m    [1;32m0.024 ▼[0m    [1m  187[0m    [38;5;244m 12.6k[0m
+  [38;5;244m 400[0m    [1;32m0.012 ▼[0m    [1m  174[0m    [38;5;244m 14.4k[0m
+  [38;5;244m 450[0m    [1;33m0.023 ▲[0m    [1m  188[0m    [38;5;244m 16.2k[0m
+  [38;5;244m 500[0m    [1;32m0.010 ▼[0m    [1m  187[0m    [38;5;244m 18.0k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+09:19:46 b04_D: train 100 s, test 12 s
+09:19:46   4/4 runs, about 0 min left
+09:19:46 done
+[gpu] ran 463s, exit 0
+[gpu] waited 9s
+09:19:56 0 runs already done, 4 to do
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b05_D[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.648 ▼[0m    [1m  179[0m    [38;5;244m  1.8k[0m
+  [38;5;244m 100[0m    [1;32m0.123 ▼[0m    [1m  189[0m    [38;5;244m  3.6k[0m
+  [38;5;244m 150[0m    [1;32m0.058 ▼[0m    [1m  185[0m    [38;5;244m  5.4k[0m
+  [38;5;244m 200[0m    [1;32m0.058 ▼[0m    [1m  175[0m    [38;5;244m  7.2k[0m
+  [38;5;244m 250[0m    [1;32m0.040 ▼[0m    [1m  178[0m    [38;5;244m  9.0k[0m
+  [38;5;244m 300[0m    [1;32m0.026 ▼[0m    [1m  176[0m    [38;5;244m 10.8k[0m
+  [38;5;244m 350[0m    [1;33m0.028 ▲[0m    [1m  173[0m    [38;5;244m 12.6k[0m
+  [38;5;244m 400[0m    [1;32m0.009 ▼[0m    [1m  180[0m    [38;5;244m 14.4k[0m
+  [38;5;244m 450[0m    [1;33m0.012 ▲[0m    [1m  171[0m    [38;5;244m 16.2k[0m
+  [38;5;244m 500[0m    [1;32m0.003 ▼[0m    [1m  170[0m    [38;5;244m 18.0k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+09:21:52 b05_D: train 102 s, test 14 s
+09:21:52   1/4 runs, about 6 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b05_C[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m1.343 ▼[0m    [1m  160[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.157 ▼[0m    [1m  145[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.101 ▼[0m    [1m  156[0m    [38;5;244m  5.1k[0m
+  [38;5;244m 200[0m    [1;32m0.077 ▼[0m    [1m  160[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.064 ▼[0m    [1m  165[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.053 ▼[0m    [1m  154[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;32m0.036 ▼[0m    [1m  170[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.023 ▼[0m    [1m  174[0m    [38;5;244m 13.5k[0m
+  [38;5;244m 450[0m    [1;33m0.026 ▲[0m    [1m  166[0m    [38;5;244m 15.2k[0m
+  [38;5;244m 500[0m    [1;32m0.006 ▼[0m    [1m  173[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+09:23:49 b05_C: train 105 s, test 12 s
+09:23:49   2/4 runs, about 4 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b05_B[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.644 ▼[0m    [1m  166[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.054 ▼[0m    [1m  164[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.029 ▼[0m    [1m  176[0m    [38;5;244m  5.1k[0m
+  [38;5;244m 200[0m    [1;32m0.026 ▼[0m    [1m  173[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.017 ▼[0m    [1m  175[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.009 ▼[0m    [1m  176[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;32m0.004 ▼[0m    [1m  171[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.002 ▼[0m    [1m  176[0m    [38;5;244m 13.5k[0m
+  [38;5;244m 450[0m    [1;33m0.002 ▲[0m    [1m  167[0m    [38;5;244m 15.2k[0m
+  [38;5;244m 500[0m    [1;33m0.011 ▲[0m    [1m  163[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+09:25:41 b05_B: train 99 s, test 12 s
+09:25:41   3/4 runs, about 2 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b05_F[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.779 ▼[0m    [1m  164[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.450 ▼[0m    [1m  155[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.043 ▼[0m    [1m  165[0m    [38;5;244m  5.1k[0m
+  [38;5;244m 200[0m    [1;33m0.045 ▲[0m    [1m  157[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.021 ▼[0m    [1m  163[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.017 ▼[0m    [1m  162[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;32m0.009 ▼[0m    [1m  158[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.004 ▼[0m    [1m  161[0m    [38;5;244m 13.5k[0m
+  [38;5;244m 450[0m    [1;33m0.004 ▲[0m    [1m  162[0m    [38;5;244m 15.2k[0m
+  [38;5;244m 500[0m    [1;32m0.000 ▼[0m    [1m  158[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+09:27:39 b05_F: train 106 s, test 12 s
+09:27:39   4/4 runs, about 0 min left
+09:27:39 done
+[gpu] ran 465s, exit 0
+[gpu] waited 2224s
+10:04:45 0 runs already done, 4 to do
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b06_D[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.945 ▼[0m    [1m  154[0m    [38;5;244m  1.8k[0m
+  [38;5;244m 100[0m    [1;32m0.104 ▼[0m    [1m  180[0m    [38;5;244m  3.6k[0m
+  [38;5;244m 150[0m    [1;32m0.060 ▼[0m    [1m  181[0m    [38;5;244m  5.4k[0m
+  [38;5;244m 200[0m    [1;33m0.072 ▲[0m    [1m  173[0m    [38;5;244m  7.2k[0m
+  [38;5;244m 250[0m    [1;32m0.039 ▼[0m    [1m  172[0m    [38;5;244m  9.0k[0m
+  [38;5;244m 300[0m    [1;32m0.021 ▼[0m    [1m  172[0m    [38;5;244m 10.8k[0m
+  [38;5;244m 350[0m    [1;33m0.039 ▲[0m    [1m  179[0m    [38;5;244m 12.6k[0m
+  [38;5;244m 400[0m    [1;32m0.014 ▼[0m    [1m  177[0m    [38;5;244m 14.4k[0m
+  [38;5;244m 450[0m    [1;32m0.007 ▼[0m    [1m  172[0m    [38;5;244m 16.2k[0m
+  [38;5;244m 500[0m    [1;33m0.011 ▲[0m    [1m  177[0m    [38;5;244m 18.0k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:06:42 b06_D: train 104 s, test 12 s
+10:06:42   1/4 runs, about 6 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b06_B[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.779 ▼[0m    [1m  161[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.047 ▼[0m    [1m  167[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.016 ▼[0m    [1m  164[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;33m0.025 ▲[0m    [1m  164[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.015 ▼[0m    [1m  165[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.002 ▼[0m    [1m  160[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;33m0.004 ▲[0m    [1m  170[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.000 ▼[0m    [1m  168[0m    [38;5;244m 13.5k[0m
+  [38;5;244m 450[0m    [1;32m0.000 ▼[0m    [1m  160[0m    [38;5;244m 15.1k[0m
+  [38;5;244m 500[0m    [1;32m0.000 ▼[0m    [1m  163[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:08:37 b06_B: train 103 s, test 12 s
+10:08:37   2/4 runs, about 4 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b06_C[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.868 ▼[0m    [1m  161[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.089 ▼[0m    [1m  163[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.052 ▼[0m    [1m  162[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;33m0.067 ▲[0m    [1m  165[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.027 ▼[0m    [1m  164[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.017 ▼[0m    [1m  161[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;32m0.011 ▼[0m    [1m  168[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.006 ▼[0m    [1m  167[0m    [38;5;244m 13.5k[0m
+  [38;5;244m 450[0m    [1;33m0.031 ▲[0m    [1m  160[0m    [38;5;244m 15.1k[0m
+  [38;5;244m 500[0m    [1;32m0.004 ▼[0m    [1m  163[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:10:32 b06_C: train 103 s, test 12 s
+10:10:32   3/4 runs, about 2 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b06_F[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.610 ▼[0m    [1m  160[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.065 ▼[0m    [1m  170[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.020 ▼[0m    [1m  166[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;33m0.043 ▲[0m    [1m  166[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.017 ▼[0m    [1m  167[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.012 ▼[0m    [1m  161[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;33m0.013 ▲[0m    [1m  172[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.009 ▼[0m    [1m  168[0m    [38;5;244m 13.5k[0m
+  [38;5;244m 450[0m    [1;32m0.001 ▼[0m    [1m  164[0m    [38;5;244m 15.1k[0m
+  [38;5;244m 500[0m    [1;33m0.002 ▲[0m    [1m  166[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:12:26 b06_F: train 102 s, test 12 s
+10:12:26   4/4 runs, about 0 min left
+10:12:26 done
+[gpu] ran 463s, exit 0
+[gpu] waited 921s
+10:27:49 0 runs already done, 4 to do
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b07_F[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.522 ▼[0m    [1m  169[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.084 ▼[0m    [1m  175[0m    [38;5;244m  3.3k[0m
+  [38;5;244m 150[0m    [1;32m0.057 ▼[0m    [1m  171[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;32m0.056 ▼[0m    [1m  176[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.030 ▼[0m    [1m  166[0m    [38;5;244m  8.3k[0m
+  [38;5;244m 300[0m    [1;32m0.017 ▼[0m    [1m  176[0m    [38;5;244m 10.0k[0m
+  [38;5;244m 350[0m    [1;32m0.008 ▼[0m    [1m  175[0m    [38;5;244m 11.7k[0m
+  [38;5;244m 400[0m    [1;32m0.004 ▼[0m    [1m  175[0m    [38;5;244m 13.3k[0m
+  [38;5;244m 450[0m    [1;32m0.004 ▼[0m    [1m  171[0m    [38;5;244m 15.0k[0m
+  [38;5;244m 500[0m    [1;32m0.001 ▼[0m    [1m  169[0m    [38;5;244m 16.7k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:29:38 b07_F: train 97 s, test 12 s
+10:29:38   1/4 runs, about 5 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b07_D[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.744 ▼[0m    [1m  179[0m    [38;5;244m  1.8k[0m
+  [38;5;244m 100[0m    [1;32m0.120 ▼[0m    [1m  189[0m    [38;5;244m  3.6k[0m
+  [38;5;244m 150[0m    [1;32m0.062 ▼[0m    [1m  189[0m    [38;5;244m  5.4k[0m
+  [38;5;244m 200[0m    [1;33m0.073 ▲[0m    [1m  183[0m    [38;5;244m  7.2k[0m
+  [38;5;244m 250[0m    [1;32m0.048 ▼[0m    [1m  187[0m    [38;5;244m  9.0k[0m
+  [38;5;244m 300[0m    [1;32m0.022 ▼[0m    [1m  183[0m    [38;5;244m 10.8k[0m
+  [38;5;244m 350[0m    [1;32m0.021 ▼[0m    [1m  188[0m    [38;5;244m 12.6k[0m
+  [38;5;244m 400[0m    [1;32m0.005 ▼[0m    [1m  181[0m    [38;5;244m 14.4k[0m
+  [38;5;244m 450[0m    [1;33m0.009 ▲[0m    [1m  188[0m    [38;5;244m 16.2k[0m
+  [38;5;244m 500[0m    [1;32m0.005 ▼[0m    [1m  184[0m    [38;5;244m 18.0k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:31:28 b07_D: train 98 s, test 12 s
+10:31:28   2/4 runs, about 4 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b07_B[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.636 ▼[0m    [1m  171[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.063 ▼[0m    [1m  173[0m    [38;5;244m  3.3k[0m
+  [38;5;244m 150[0m    [1;32m0.037 ▼[0m    [1m  170[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;32m0.014 ▼[0m    [1m  175[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.014 ▼[0m    [1m  175[0m    [38;5;244m  8.3k[0m
+  [38;5;244m 300[0m    [1;32m0.011 ▼[0m    [1m  177[0m    [38;5;244m 10.0k[0m
+  [38;5;244m 350[0m    [1;32m0.002 ▼[0m    [1m  177[0m    [38;5;244m 11.7k[0m
+  [38;5;244m 400[0m    [1;33m0.008 ▲[0m    [1m  176[0m    [38;5;244m 13.3k[0m
+  [38;5;244m 450[0m    [1;32m0.001 ▼[0m    [1m  174[0m    [38;5;244m 15.0k[0m
+  [38;5;244m 500[0m    [1;32m0.000 ▼[0m    [1m  170[0m    [38;5;244m 16.7k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:33:17 b07_B: train 96 s, test 12 s
+10:33:17   3/4 runs, about 2 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b07_C[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m1.387 ▼[0m    [1m  170[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m1.235 ▼[0m    [1m  174[0m    [38;5;244m  3.3k[0m
+  [38;5;244m 150[0m    [1;32m0.088 ▼[0m    [1m  173[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;33m0.132 ▲[0m    [1m  175[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.068 ▼[0m    [1m  175[0m    [38;5;244m  8.3k[0m
+  [38;5;244m 300[0m    [1;33m0.068 ▲[0m    [1m  175[0m    [38;5;244m 10.0k[0m
+  [38;5;244m 350[0m    [1;32m0.051 ▼[0m    [1m  172[0m    [38;5;244m 11.7k[0m
+  [38;5;244m 400[0m    [1;33m0.059 ▲[0m    [1m  176[0m    [38;5;244m 13.3k[0m
+  [38;5;244m 450[0m    [1;32m0.038 ▼[0m    [1m  172[0m    [38;5;244m 15.0k[0m
+  [38;5;244m 500[0m    [1;32m0.020 ▼[0m    [1m  172[0m    [38;5;244m 16.7k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:35:06 b07_C: train 97 s, test 12 s
+10:35:06   4/4 runs, about 0 min left
+10:35:06 done
+[gpu] ran 439s, exit 0
+[gpu] waited 0s
+10:35:07 0 runs already done, 4 to do
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b08_D[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.985 ▼[0m    [1m  180[0m    [38;5;244m  1.8k[0m
+  [38;5;244m 100[0m    [1;32m0.128 ▼[0m    [1m  179[0m    [38;5;244m  3.6k[0m
+  [38;5;244m 150[0m    [1;32m0.068 ▼[0m    [1m  185[0m    [38;5;244m  5.4k[0m
+  [38;5;244m 200[0m    [1;32m0.062 ▼[0m    [1m  178[0m    [38;5;244m  7.2k[0m
+  [38;5;244m 250[0m    [1;33m0.072 ▲[0m    [1m  187[0m    [38;5;244m  9.0k[0m
+  [38;5;244m 300[0m    [1;32m0.026 ▼[0m    [1m  182[0m    [38;5;244m 10.8k[0m
+  [38;5;244m 350[0m    [1;33m0.036 ▲[0m    [1m  185[0m    [38;5;244m 12.6k[0m
+  [38;5;244m 400[0m    [1;32m0.036 ▼[0m    [1m  179[0m    [38;5;244m 14.4k[0m
+  [38;5;244m 450[0m    [1;32m0.023 ▼[0m    [1m  180[0m    [38;5;244m 16.2k[0m
+  [38;5;244m 500[0m    [1;32m0.005 ▼[0m    [1m  191[0m    [38;5;244m 18.0k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:36:58 b08_D: train 99 s, test 12 s
+10:36:58   1/4 runs, about 6 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b08_F[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m1.294 ▼[0m    [1m  177[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.068 ▼[0m    [1m  165[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.068 ▼[0m    [1m  169[0m    [38;5;244m  5.1k[0m
+  [38;5;244m 200[0m    [1;32m0.022 ▼[0m    [1m  169[0m    [38;5;244m  6.8k[0m
+  [38;5;244m 250[0m    [1;32m0.020 ▼[0m    [1m  176[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.007 ▼[0m    [1m  168[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;33m0.009 ▲[0m    [1m  172[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.001 ▼[0m    [1m  171[0m    [38;5;244m 13.5k[0m
+  [38;5;244m 450[0m    [1;32m0.001 ▼[0m    [1m  170[0m    [38;5;244m 15.2k[0m
+  [38;5;244m 500[0m    [1;32m0.000 ▼[0m    [1m  173[0m    [38;5;244m 16.9k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:38:49 b08_F: train 99 s, test 12 s
+10:38:49   2/4 runs, about 4 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b08_B[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.739 ▼[0m    [1m  174[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.036 ▼[0m    [1m  165[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.023 ▼[0m    [1m  166[0m    [38;5;244m  5.1k[0m
+  [38;5;244m 200[0m    [1;32m0.013 ▼[0m    [1m  168[0m    [38;5;244m  6.8k[0m
+  [38;5;244m 250[0m    [1;33m0.030 ▲[0m    [1m  175[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.007 ▼[0m    [1m  168[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;33m0.009 ▲[0m    [1m  169[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.003 ▼[0m    [1m  171[0m    [38;5;244m 13.5k[0m
+  [38;5;244m 450[0m    [1;32m0.001 ▼[0m    [1m  167[0m    [38;5;244m 15.2k[0m
+  [38;5;244m 500[0m    [1;32m0.000 ▼[0m    [1m  174[0m    [38;5;244m 16.9k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:40:41 b08_B: train 100 s, test 12 s
+10:40:41   3/4 runs, about 2 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b08_C[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.797 ▼[0m    [1m  170[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.086 ▼[0m    [1m  166[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.072 ▼[0m    [1m  171[0m    [38;5;244m  5.1k[0m
+  [38;5;244m 200[0m    [1;32m0.047 ▼[0m    [1m  172[0m    [38;5;244m  6.8k[0m
+  [38;5;244m 250[0m    [1;32m0.035 ▼[0m    [1m  171[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.035 ▼[0m    [1m  172[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;33m0.055 ▲[0m    [1m  167[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.026 ▼[0m    [1m  170[0m    [38;5;244m 13.5k[0m
+  [38;5;244m 450[0m    [1;33m0.036 ▲[0m    [1m  168[0m    [38;5;244m 15.2k[0m
+  [38;5;244m 500[0m    [1;33m0.063 ▲[0m    [1m  171[0m    [38;5;244m 16.9k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:42:33 b08_C: train 100 s, test 12 s
+10:42:33   4/4 runs, about 0 min left
+10:42:33 done
+[gpu] ran 448s, exit 0
+[gpu] waited 0s
+10:42:35 0 runs already done, 4 to do
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b09_F[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.910 ▼[0m    [1m  165[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.051 ▼[0m    [1m  178[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.047 ▼[0m    [1m  167[0m    [38;5;244m  5.1k[0m
+  [38;5;244m 200[0m    [1;32m0.027 ▼[0m    [1m  168[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;33m0.035 ▲[0m    [1m  179[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.010 ▼[0m    [1m  169[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;32m0.004 ▼[0m    [1m  170[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.001 ▼[0m    [1m  173[0m    [38;5;244m 13.5k[0m
+  [38;5;244m 450[0m    [1;32m0.000 ▼[0m    [1m  171[0m    [38;5;244m 15.2k[0m
+  [38;5;244m 500[0m    [1;32m0.000 ▼[0m    [1m  170[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:44:26 b09_F: train 99 s, test 12 s
+10:44:26   1/4 runs, about 6 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b09_B[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.877 ▼[0m    [1m  165[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.079 ▼[0m    [1m  174[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.035 ▼[0m    [1m  169[0m    [38;5;244m  5.1k[0m
+  [38;5;244m 200[0m    [1;32m0.020 ▼[0m    [1m  165[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;33m0.026 ▲[0m    [1m  179[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.004 ▼[0m    [1m  167[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;33m0.006 ▲[0m    [1m  171[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.001 ▼[0m    [1m  171[0m    [38;5;244m 13.5k[0m
+  [38;5;244m 450[0m    [1;33m0.002 ▲[0m    [1m  169[0m    [38;5;244m 15.2k[0m
+  [38;5;244m 500[0m    [1;33m0.004 ▲[0m    [1m  167[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:46:18 b09_B: train 100 s, test 12 s
+10:46:18   2/4 runs, about 4 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b09_C[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.718 ▼[0m    [1m  163[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.137 ▼[0m    [1m  168[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.082 ▼[0m    [1m  171[0m    [38;5;244m  5.1k[0m
+  [38;5;244m 200[0m    [1;32m0.055 ▼[0m    [1m  163[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.041 ▼[0m    [1m  175[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.027 ▼[0m    [1m  165[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;32m0.026 ▼[0m    [1m  165[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.004 ▼[0m    [1m  168[0m    [38;5;244m 13.5k[0m
+  [38;5;244m 450[0m    [1;33m0.006 ▲[0m    [1m  167[0m    [38;5;244m 15.2k[0m
+  [38;5;244m 500[0m    [1;32m0.004 ▼[0m    [1m  167[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:48:11 b09_C: train 101 s, test 12 s
+10:48:11   3/4 runs, about 2 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b09_D[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.874 ▼[0m    [1m  175[0m    [38;5;244m  1.8k[0m
+  [38;5;244m 100[0m    [1;32m0.146 ▼[0m    [1m  176[0m    [38;5;244m  3.6k[0m
+  [38;5;244m 150[0m    [1;32m0.072 ▼[0m    [1m  181[0m    [38;5;244m  5.4k[0m
+  [38;5;244m 200[0m    [1;32m0.058 ▼[0m    [1m  178[0m    [38;5;244m  7.2k[0m
+  [38;5;244m 250[0m    [1;33m0.063 ▲[0m    [1m  178[0m    [38;5;244m  9.0k[0m
+  [38;5;244m 300[0m    [1;32m0.023 ▼[0m    [1m  178[0m    [38;5;244m 10.8k[0m
+  [38;5;244m 350[0m    [1;33m0.025 ▲[0m    [1m  180[0m    [38;5;244m 12.6k[0m
+  [38;5;244m 400[0m    [1;32m0.006 ▼[0m    [1m  179[0m    [38;5;244m 14.4k[0m
+  [38;5;244m 450[0m    [1;33m0.013 ▲[0m    [1m  178[0m    [38;5;244m 16.2k[0m
+  [38;5;244m 500[0m    [1;32m0.011 ▼[0m    [1m  175[0m    [38;5;244m 18.0k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:50:05 b09_D: train 102 s, test 12 s
+10:50:05   4/4 runs, about 0 min left
+10:50:05 done
+[gpu] ran 451s, exit 0
+[gpu] waited 0s
+10:50:06 0 runs already done, 2 to do
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b10_B[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.825 ▼[0m    [1m  170[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.330 ▼[0m    [1m  169[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.047 ▼[0m    [1m  164[0m    [38;5;244m  5.1k[0m
+  [38;5;244m 200[0m    [1;32m0.024 ▼[0m    [1m  179[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.006 ▼[0m    [1m  167[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.001 ▼[0m    [1m  173[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;33m0.005 ▲[0m    [1m  169[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.000 ▼[0m    [1m  169[0m    [38;5;244m 13.5k[0m
+  [38;5;244m 450[0m    [1;32m0.000 ▼[0m    [1m  169[0m    [38;5;244m 15.2k[0m
+  [38;5;244m 500[0m    [1;32m0.000 ▼[0m    [1m  165[0m    [38;5;244m 16.9k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:51:58 b10_B: train 100 s, test 12 s
+10:51:58   1/2 runs, about 2 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b10_C[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.788 ▼[0m    [1m  164[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.105 ▼[0m    [1m  169[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.067 ▼[0m    [1m  165[0m    [38;5;244m  5.1k[0m
+  [38;5;244m 200[0m    [1;33m0.081 ▲[0m    [1m  171[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.038 ▼[0m    [1m  163[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.023 ▼[0m    [1m  168[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;33m0.027 ▲[0m    [1m  166[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.005 ▼[0m    [1m  168[0m    [38;5;244m 13.5k[0m
+  [38;5;244m 450[0m    [1;32m0.002 ▼[0m    [1m  165[0m    [38;5;244m 15.2k[0m
+  [38;5;244m 500[0m    [1;32m0.000 ▼[0m    [1m  153[0m    [38;5;244m 16.9k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:53:53 b10_C: train 103 s, test 12 s
+10:53:53   2/2 runs, about 0 min left
+10:53:53 done
+[gpu] ran 229s, exit 0
+[gpu] waited 0s
+10:53:55 0 runs already done, 2 to do
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b11_C[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m1.143 ▼[0m    [1m  160[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.140 ▼[0m    [1m  165[0m    [38;5;244m  3.3k[0m
+  [38;5;244m 150[0m    [1;32m0.085 ▼[0m    [1m  168[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;32m0.061 ▼[0m    [1m  166[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.037 ▼[0m    [1m  168[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.027 ▼[0m    [1m  161[0m    [38;5;244m 10.0k[0m
+  [38;5;244m 350[0m    [1;32m0.021 ▼[0m    [1m  167[0m    [38;5;244m 11.7k[0m
+  [38;5;244m 400[0m    [1;32m0.007 ▼[0m    [1m  173[0m    [38;5;244m 13.4k[0m
+  [38;5;244m 450[0m    [1;33m0.016 ▲[0m    [1m  162[0m    [38;5;244m 15.1k[0m
+  [38;5;244m 500[0m    [1;32m0.002 ▼[0m    [1m  168[0m    [38;5;244m 16.7k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:55:49 b11_C: train 102 s, test 12 s
+10:55:49   1/2 runs, about 2 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b11_B[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.646 ▼[0m    [1m  163[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.066 ▼[0m    [1m  172[0m    [38;5;244m  3.3k[0m
+  [38;5;244m 150[0m    [1;32m0.022 ▼[0m    [1m  169[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;32m0.012 ▼[0m    [1m  172[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;33m0.013 ▲[0m    [1m  171[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.003 ▼[0m    [1m  165[0m    [38;5;244m 10.0k[0m
+  [38;5;244m 350[0m    [1;33m0.004 ▲[0m    [1m  170[0m    [38;5;244m 11.7k[0m
+  [38;5;244m 400[0m    [1;32m0.001 ▼[0m    [1m  171[0m    [38;5;244m 13.4k[0m
+  [38;5;244m 450[0m    [1;32m0.000 ▼[0m    [1m  168[0m    [38;5;244m 15.1k[0m
+  [38;5;244m 500[0m    [1;32m0.000 ▼[0m    [1m  172[0m    [38;5;244m 16.7k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:57:40 b11_B: train 99 s, test 12 s
+10:57:40   2/2 runs, about 0 min left
+10:57:40 done
+[gpu] ran 227s, exit 0
+[gpu] waited 0s
+10:57:41 0 runs already done, 2 to do
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b12_B[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.895 ▼[0m    [1m  171[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.066 ▼[0m    [1m  160[0m    [38;5;244m  3.3k[0m
+  [38;5;244m 150[0m    [1;32m0.030 ▼[0m    [1m  154[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;32m0.028 ▼[0m    [1m  170[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.022 ▼[0m    [1m  165[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.004 ▼[0m    [1m  165[0m    [38;5;244m 10.0k[0m
+  [38;5;244m 350[0m    [1;33m0.007 ▲[0m    [1m  167[0m    [38;5;244m 11.7k[0m
+  [38;5;244m 400[0m    [1;32m0.001 ▼[0m    [1m  168[0m    [38;5;244m 13.4k[0m
+  [38;5;244m 450[0m    [1;33m0.002 ▲[0m    [1m  163[0m    [38;5;244m 15.0k[0m
+  [38;5;244m 500[0m    [1;32m0.000 ▼[0m    [1m  168[0m    [38;5;244m 16.7k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+10:59:36 b12_B: train 102 s, test 12 s
+10:59:36   1/2 runs, about 2 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b12_C[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.959 ▼[0m    [1m  172[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.104 ▼[0m    [1m  168[0m    [38;5;244m  3.3k[0m
+  [38;5;244m 150[0m    [1;32m0.060 ▼[0m    [1m  163[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;32m0.046 ▼[0m    [1m  172[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.023 ▼[0m    [1m  171[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.008 ▼[0m    [1m  168[0m    [38;5;244m 10.0k[0m
+  [38;5;244m 350[0m    [1;32m0.004 ▼[0m    [1m  171[0m    [38;5;244m 11.7k[0m
+  [38;5;244m 400[0m    [1;32m0.003 ▼[0m    [1m  164[0m    [38;5;244m 13.4k[0m
+  [38;5;244m 450[0m    [1;33m0.003 ▲[0m    [1m  167[0m    [38;5;244m 15.0k[0m
+  [38;5;244m 500[0m    [1;32m0.001 ▼[0m    [1m  165[0m    [38;5;244m 16.7k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+11:01:28 b12_C: train 100 s, test 12 s
+11:01:28   2/2 runs, about 0 min left
+11:01:28 done
+[gpu] ran 228s, exit 0
+[gpu] waited 0s
+11:01:29 0 runs already done, 2 to do
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b13_B[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.704 ▼[0m    [1m  159[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.070 ▼[0m    [1m  159[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.016 ▼[0m    [1m  163[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;33m0.028 ▲[0m    [1m  163[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.019 ▼[0m    [1m  162[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.012 ▼[0m    [1m  164[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;32m0.002 ▼[0m    [1m  162[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;33m0.016 ▲[0m    [1m  161[0m    [38;5;244m 13.4k[0m
+  [38;5;244m 450[0m    [1;32m0.001 ▼[0m    [1m  153[0m    [38;5;244m 15.1k[0m
+  [38;5;244m 500[0m    [1;32m0.000 ▼[0m    [1m  161[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+11:03:27 b13_B: train 105 s, test 12 s
+11:03:27   1/2 runs, about 2 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b13_C[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.907 ▼[0m    [1m  159[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.135 ▼[0m    [1m  154[0m    [38;5;244m  3.4k[0m
+  [38;5;244m 150[0m    [1;32m0.076 ▼[0m    [1m  165[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;32m0.056 ▼[0m    [1m  162[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.037 ▼[0m    [1m  154[0m    [38;5;244m  8.4k[0m
+  [38;5;244m 300[0m    [1;32m0.014 ▼[0m    [1m  165[0m    [38;5;244m 10.1k[0m
+  [38;5;244m 350[0m    [1;33m0.028 ▲[0m    [1m  162[0m    [38;5;244m 11.8k[0m
+  [38;5;244m 400[0m    [1;32m0.005 ▼[0m    [1m  165[0m    [38;5;244m 13.4k[0m
+  [38;5;244m 450[0m    [1;32m0.002 ▼[0m    [1m  157[0m    [38;5;244m 15.1k[0m
+  [38;5;244m 500[0m    [1;32m0.000 ▼[0m    [1m  166[0m    [38;5;244m 16.8k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+11:05:24 b13_C: train 105 s, test 12 s
+11:05:24   2/2 runs, about 0 min left
+11:05:24 done
+[gpu] ran 236s, exit 0
+[gpu] waited 0s
+11:05:25 0 runs already done, 2 to do
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b14_C[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m1.037 ▼[0m    [1m  155[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.105 ▼[0m    [1m  160[0m    [38;5;244m  3.3k[0m
+  [38;5;244m 150[0m    [1;32m0.052 ▼[0m    [1m  159[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;33m0.057 ▲[0m    [1m  141[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;32m0.042 ▼[0m    [1m  148[0m    [38;5;244m  8.3k[0m
+  [38;5;244m 300[0m    [1;32m0.024 ▼[0m    [1m  150[0m    [38;5;244m 10.0k[0m
+  [38;5;244m 350[0m    [1;33m0.030 ▲[0m    [1m  153[0m    [38;5;244m 11.7k[0m
+  [38;5;244m 400[0m    [1;32m0.026 ▼[0m    [1m  158[0m    [38;5;244m 13.3k[0m
+  [38;5;244m 450[0m    [1;33m0.026 ▲[0m    [1m  154[0m    [38;5;244m 15.0k[0m
+  [38;5;244m 500[0m    [1;32m0.005 ▼[0m    [1m  165[0m    [38;5;244m 16.6k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+11:07:26 b14_C: train 109 s, test 12 s
+11:07:26   1/2 runs, about 2 min left
+Warning: Validation set not found or empty. Training will proceed without validation.
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m                                                                                                     [34m│[0m
+[34m│[0m  [1m~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-0.5B-Instruct-4bit/snapshots/a5339a4131f[0m  [34m│[0m
+[34m│[0m  [1m135d0fdc6a5c8b5bbed2753bbe0f3[0m                                                                                       [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mtext/b14_B[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 1.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 500[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m512[0m                                                                                               [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.594% (2.933M/494.033M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m  50[0m    [1;32m0.745 ▼[0m    [1m  154[0m    [38;5;244m  1.7k[0m
+  [38;5;244m 100[0m    [1;32m0.073 ▼[0m    [1m  159[0m    [38;5;244m  3.3k[0m
+  [38;5;244m 150[0m    [1;32m0.019 ▼[0m    [1m  162[0m    [38;5;244m  5.0k[0m
+  [38;5;244m 200[0m    [1;32m0.012 ▼[0m    [1m  156[0m    [38;5;244m  6.7k[0m
+  [38;5;244m 250[0m    [1;33m0.019 ▲[0m    [1m  159[0m    [38;5;244m  8.3k[0m
+  [38;5;244m 300[0m    [1;32m0.008 ▼[0m    [1m  159[0m    [38;5;244m 10.0k[0m
+  [38;5;244m 350[0m    [1;32m0.002 ▼[0m    [1m  162[0m    [38;5;244m 11.7k[0m
+  [38;5;244m 400[0m    [1;32m0.001 ▼[0m    [1m  156[0m    [38;5;244m 13.3k[0m
+  [38;5;244m 450[0m    [1;33m0.001 ▲[0m    [1m  157[0m    [38;5;244m 15.0k[0m
+  [38;5;244m 500[0m    [1;32m0.000 ▼[0m    [1m  163[0m    [38;5;244m 16.6k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  500[0m[38;5;244m/500[0m
+11:09:24 b14_B: train 105 s, test 12 s
+11:09:24   2/2 runs, about 0 min left
+11:09:24 done
+[gpu] ran 240s, exit 0
+Blocks used for C minus B: 15. For the split: 10. Left out: none. Crashes: 0.
+
+## Primary: C minus B (accuracy points, all blocks)
+
+| | Mean | 95% t interval | SD | p (t) | p (sign flip) | Blocks above 0 |
+|---|---|---|---|---|---|---|
+| C-B | +2.9 | +1.3 to +4.4 | 2.8 | 0.001 | 0.002 | 13/15 |
+
+Judge selection inside classes cost accuracy in this setup.
+
+Bootstrap 95%: articles only +1.8 to +3.9, blocks and articles +1.1 to +4.6.
+
+## Key secondary: C minus B by what the judge does with the test article
+
+| | Mean | 95% t interval | SD | p (t) | p (sign flip) | Blocks above 0 |
+|---|---|---|---|---|---|---|
+| judge does not return the label, 309 articles, B 47.4%, C 62.9% | +15.5 | +10.7 to +20.4 | 8.8 | 0.000 | 0.000 | 15/15 |
+| judge returns the label, 691 articles, B 97.3%, C 94.4% | -2.8 | -3.7 to -1.9 | 1.6 | 0.000 | 0.000 | 1/15 |
+| recall World | +4.3 | +2.8 to +5.8 | 2.7 | 0.000 | 0.000 | 15/15 |
+| recall Sports | -0.3 | -0.9 to +0.4 | 1.1 | 0.371 | 0.424 | 4/15 |
+| recall Business (named pair) | -5.0 | -7.1 to -2.9 | 3.9 | 0.000 | 0.000 | 0/15 |
+| recall Sci/Tech (named pair) | +12.4 | +3.9 to +20.9 | 15.3 | 0.007 | 0.009 | 12/15 |
+
+## Exploratory steps (blocks 0 to 9)
+
+| | Mean | 95% t interval | SD | p (t) | p (sign flip) | Blocks above 0 |
+|---|---|---|---|---|---|---|
+| B-F leftover wrong labels | +3.7 | +1.9 to +5.5 | 2.5 | 0.001 | 0.006 | 9/10 |
+| C-B judge selection inside classes, blocks 0 to 9 only | +3.3 | +1.0 to +5.5 | 3.1 | 0.010 | 0.014 | 9/10 |
+| D-C skewed class counts | +2.1 | -0.7 to +4.8 | 3.8 | 0.120 | 0.104 | 8/10 |
+| D-F total | +9.0 | +6.1 to +11.9 | 4.1 | 0.000 | 0.002 | 10/10 |
+| (B-F) - (C-B) | +0.4 | -3.3 to +4.1 | 5.2 | 0.812 | 0.816 | 5/10 |
+| (D-C) - (C-B) | -1.2 | -5.5 to +3.1 | 6.0 | 0.549 | 0.574 | 3/10 |
+| (B-F) - (D-C) | +1.6 | -1.0 to +4.2 | 3.6 | 0.203 | 0.213 | 7/10 |
+
+## Accuracy and recall (%, blocks 0 to 9)
+
+| Set | Accuracy | SD | World | Sports | Business | Sci/Tech |
+|---|---|---|---|---|---|---|
+| F | 77.7 | 2.7 | 78.4 | 99.1 | 94.8 | 38.4 |
+| B | 81.3 | 2.3 | 80.2 | 98.5 | 93.3 | 53.3 |
+| C | 84.6 | 2.8 | 85.0 | 98.4 | 87.7 | 67.1 |
+| D | 86.7 | 2.0 | 88.1 | 96.6 | 79.2 | 82.7 |
+
+## Accuracy per block (%)
+
+| Block | F | B | C | D | C-B |
+|---|---|---|---|---|---|
+| 0 | 78.3 | 84.3 | 85.6 | 86.8 | +1.3 |
+| 1 | 79.9 | 85.0 | 86.4 | 82.5 | +1.4 |
+| 2 | 76.7 | 82.0 | 84.3 | 87.9 | +2.3 |
+| 3 | 73.1 | 77.1 | 85.3 | 88.6 | +8.2 |
+| 4 | 77.2 | 81.0 | 84.8 | 84.9 | +3.8 |
+| 5 | 77.4 | 80.6 | 83.0 | 88.2 | +2.4 |
+| 6 | 79.3 | 80.6 | 86.6 | 86.8 | +6.0 |
+| 7 | 81.3 | 79.4 | 85.0 | 84.6 | +5.6 |
+| 8 | 79.7 | 82.7 | 87.4 | 88.6 | +4.7 |
+| 9 | 73.7 | 80.5 | 77.4 | 87.7 | -3.1 |
+| 10 |  | 83.7 | 86.8 |  | +3.1 |
+| 11 |  | 83.7 | 86.5 |  | +2.8 |
+| 12 |  | 81.8 | 82.7 |  | +0.9 |
+| 13 |  | 81.5 | 85.7 |  | +4.2 |
+| 14 |  | 83.7 | 82.9 |  | -0.8 |
+
+## What the filter kept
+
+| Block | Kept | World | Sports | Business | Sci/Tech | Wrong labels left | Correct dropped | Articles of C whose label the judge does not return |
+|---|---|---|---|---|---|---|---|---|
+| 0 | 908 | 166 | 301 | 346 | 95 | 67 (7.4%) | 359 | 17.6% |
+| 1 | 926 | 183 | 294 | 355 | 94 | 67 (7.2%) | 341 | 14.8% |
+| 2 | 894 | 166 | 300 | 339 | 89 | 54 (6.0%) | 360 | 16.7% |
+| 3 | 928 | 162 | 312 | 384 | 70 | 88 (9.5%) | 360 | 14.1% |
+| 4 | 898 | 167 | 294 | 348 | 89 | 67 (7.5%) | 369 | 15.8% |
+| 5 | 905 | 180 | 305 | 322 | 98 | 56 (6.2%) | 351 | 17.3% |
+| 6 | 878 | 159 | 304 | 326 | 89 | 59 (6.7%) | 381 | 17.8% |
+| 7 | 878 | 170 | 299 | 335 | 74 | 64 (7.3%) | 386 | 17.0% |
+| 8 | 912 | 162 | 306 | 344 | 100 | 56 (6.1%) | 344 | 18.0% |
+| 9 | 922 | 184 | 310 | 331 | 97 | 71 (7.7%) | 349 | 17.2% |
+| 10 | 900 | 181 | 300 | 322 | 97 | 54 (6.0%) | 354 | 17.4% |
+| 11 | 889 | 165 | 301 | 341 | 82 | 59 (6.6%) | 370 | 16.3% |
+| 12 | 910 | 171 | 319 | 339 | 81 | 65 (7.1%) | 355 | 16.0% |
+| 13 | 891 | 178 | 299 | 323 | 91 | 49 (5.5%) | 358 | 16.4% |
+| 14 | 902 | 194 | 287 | 349 | 72 | 56 (6.2%) | 354 | 16.5% |
+| predicted | 883 | 159 | 297 | 338 | 88 | | | |
+
+## When the judge does not return the label: another class or an unreadable answer
+
+| Articles | Class | Number | Another class | Unreadable |
+|---|---|---|---|---|
+| all training articles | World | 7500 | 1938 | 1218 |
+| all training articles | Sports | 7500 | 95 | 23 |
+| all training articles | Business | 7500 | 140 | 94 |
+| all training articles | Sci/Tech | 7500 | 4953 | 459 |
+| correctly labelled, dropped by the filter | World | 4480 | 1172 | 733 |
+| correctly labelled, dropped by the filter | Sports | 4535 | 53 | 10 |
+| correctly labelled, dropped by the filter | Business | 4450 | 82 | 60 |
+| correctly labelled, dropped by the filter | Sci/Tech | 4535 | 3005 | 276 |
+| in C | World | 2588 | 676 | 410 |
+| in C | Sports | 4531 | 49 | 13 |
+| in C | Business | 5104 | 103 | 59 |
+| in C | Sci/Tech | 1318 | 869 | 68 |
+| test articles | World | 250 | 65 | 41 |
+| test articles | Sports | 250 | 3 | 0 |
+| test articles | Business | 250 | 9 | 6 |
+| test articles | Sci/Tech | 250 | 166 | 19 |
+
+run_main.sh finished Wed Dec 30 11:09:25 IST 2026

@@ -1,0 +1,20 @@
+# never publish the parts that hold texts, code or weights of others
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+data/
+index/
+models/
+repos/
+scratch/
+smoke/
+adapters/
+text/
+**/old/old_test.jsonl
+**/raw/loc/bm25.jsonl
+**/raw/verified/bm25.jsonl
+*.npy
+*.safetensors
+*.parquet
+gpu.lock

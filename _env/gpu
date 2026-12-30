@@ -1,0 +1,8 @@
+#!/usr/bin/env python3
+"""gpu CMD...   Runs CMD while holding the one GPU lock, so two model jobs never overlap."""
+import fcntl, os, subprocess, sys, time
+f = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "gpu.lock"), "w")
+t = time.time(); fcntl.flock(f, fcntl.LOCK_EX)
+print(f"[gpu] waited {time.time()-t:.0f}s", file=sys.stderr, flush=True)
+t = time.time(); r = subprocess.run(sys.argv[1:]).returncode
+print(f"[gpu] ran {time.time()-t:.0f}s, exit {r}", file=sys.stderr); sys.exit(r)

@@ -1,0 +1,144 @@
+dataset 120000 7600
+ok   test 1000 distinct 
+ok   test 250 per class 
+ok   test labels = dataset 
+ok   no old test article in new test 
+ok   block 0 design {('Sports', 'Sci/Tech'): 64, ('World', 'Business'): 81, ('Sci/Tech', 'World'): 62, ('World', 'Sports'): 58, ('Business', 'Sci/Tech'): 70, ('Sci/Tech', 'Sports'): 60, ('Sci/Tech', 'Business'): 69, ('Business', 'Sports'): 62, ('World', 'Sci/Tech'): 65, ('Sports', 'Business'): 73, ('Sports', 'World'): 62, ('Business', 'World'): 74}
+ok   block 1 design 
+ok   block 2 design 
+ok   block 3 design 
+ok   block 4 design 
+ok   block 5 design 
+ok   block 6 design 
+ok   block 7 design 
+ok   block 8 design 
+ok   block 9 design 
+ok   block 10 design 
+ok   block 11 design 
+ok   block 12 design 
+ok   block 13 design 
+ok   block 14 design 
+ok   no article in two blocks (with 90) 
+ok   no block text equals a test text 
+ok   block texts all distinct 30000
+ok   old hashes loaded (2700, 'f7d46b4cbf32357183c302ba7653cd8e2b99b3f9163cbaa4abe55c81c08807d1')
+ok   old test hashed into old list (format check) 500
+ok   no block article in old list 
+ok   no near copy >=30% of a test article (4158, [(0.2982456140350877, 54818, 90), (0.2962962962962963, 27814, 999), (0.29545454545454547, 47031, 847)])
+ok   sets block 0 (908, 'wrong', 67, {'Business': 346, 'World': 166, 'Sports': 301, 'Sci/Tech': 95}, 'B&C overlap', 748, 'C not returned', 160, 'D', {'Business': 227, 'Sci/Tech': 227, 'Sports': 227, 'World': 227}, Counter())
+ok   sets block 1 (926, 'wrong', 67, {'Business': 355, 'Sci/Tech': 94, 'World': 183, 'Sports': 294}, 'B&C overlap', 789, 'C not returned', 137, 'D', {'World': 231, 'Sci/Tech': 231, 'Business': 232, 'Sports': 232}, Counter())
+ok   sets block 2 (894, 'wrong', 54, {'Business': 339, 'Sports': 300, 'World': 166, 'Sci/Tech': 89}, 'B&C overlap', 745, 'C not returned', 149, 'D', {'Sci/Tech': 223, 'Business': 223, 'World': 224, 'Sports': 224}, Counter())
+ok   sets block 3 (928, 'wrong', 88, {'Sports': 312, 'Sci/Tech': 70, 'Business': 384, 'World': 162}, 'B&C overlap', 797, 'C not returned', 131, 'D', {'Business': 232, 'World': 232, 'Sci/Tech': 232, 'Sports': 232}, Counter())
+ok   sets block 4 (898, 'wrong', 67, {'Sports': 294, 'Business': 348, 'World': 167, 'Sci/Tech': 89}, 'B&C overlap', 756, 'C not returned', 142, 'D', {'Sci/Tech': 224, 'Business': 224, 'Sports': 225, 'World': 225}, Counter())
+ok   sets block 5 (905, 'wrong', 56, {'Sci/Tech': 98, 'Sports': 305, 'Business': 322, 'World': 180}, 'B&C overlap', 748, 'C not returned', 157, 'D', {'World': 226, 'Business': 227, 'Sci/Tech': 226, 'Sports': 226}, Counter())
+ok   sets block 6 (878, 'wrong', 59, {'Business': 326, 'World': 159, 'Sports': 304, 'Sci/Tech': 89}, 'B&C overlap', 722, 'C not returned', 156, 'D', {'Sci/Tech': 219, 'Sports': 219, 'Business': 220, 'World': 220}, Counter())
+ok   sets block 7 (878, 'wrong', 64, {'Sports': 299, 'World': 170, 'Business': 335, 'Sci/Tech': 74}, 'B&C overlap', 729, 'C not returned', 149, 'D', {'Sports': 220, 'Business': 219, 'World': 219, 'Sci/Tech': 220}, Counter())
+ok   sets block 8 (912, 'wrong', 56, {'Sports': 306, 'Business': 344, 'World': 162, 'Sci/Tech': 100}, 'B&C overlap', 748, 'C not returned', 164, 'D', {'Sci/Tech': 228, 'Business': 228, 'Sports': 228, 'World': 228}, Counter())
+ok   sets block 9 (922, 'wrong', 71, {'Sports': 310, 'Business': 331, 'Sci/Tech': 97, 'World': 184}, 'B&C overlap', 763, 'C not returned', 159, 'D', {'World': 230, 'Business': 231, 'Sports': 231, 'Sci/Tech': 230}, Counter())
+ok   sets block 10 (900, 'wrong', 54, {'World': 181, 'Business': 322, 'Sci/Tech': 97, 'Sports': 300}, 'B&C overlap', 743, 'C not returned', 157, 'D', {'Sci/Tech': 225, 'Sports': 225, 'Business': 225, 'World': 225}, Counter())
+ok   sets block 11 (889, 'wrong', 59, {'Sci/Tech': 82, 'Business': 341, 'Sports': 301, 'World': 165}, 'B&C overlap', 744, 'C not returned', 145, 'D', {'World': 222, 'Sci/Tech': 222, 'Sports': 222, 'Business': 223}, Counter())
+ok   sets block 12 (910, 'wrong', 65, {'Business': 339, 'Sports': 319, 'World': 171, 'Sci/Tech': 81}, 'B&C overlap', 764, 'C not returned', 146, 'D', {'Sci/Tech': 228, 'Business': 227, 'Sports': 228, 'World': 227}, Counter())
+ok   sets block 13 (891, 'wrong', 49, {'Sports': 299, 'Business': 323, 'World': 178, 'Sci/Tech': 91}, 'B&C overlap', 745, 'C not returned', 146, 'D', {'Business': 222, 'World': 223, 'Sci/Tech': 223, 'Sports': 223}, Counter())
+ok   sets block 14 (902, 'wrong', 56, {'Sports': 287, 'Business': 349, 'World': 194, 'Sci/Tech': 72}, 'B&C overlap', 753, 'C not returned', 149, 'D', {'Sports': 225, 'World': 226, 'Sci/Tech': 225, 'Business': 226}, Counter())
+mean size 902.7333333333333 wrong 62.13333333333333
+ok   text b00_F 
+ok   set_sha b00_F ['block set file']
+ok   text b00_B 
+ok   set_sha b00_B ['block set file']
+ok   text b00_C 
+ok   set_sha b00_C ['block set file']
+ok   text b00_D 
+ok   set_sha b00_D ['block set file']
+ok   text b01_F 
+ok   set_sha b01_F ['block set file']
+ok   text b01_B 
+ok   set_sha b01_B ['block set file']
+ok   text b01_C 
+ok   set_sha b01_C ['block set file']
+ok   text b01_D 
+ok   set_sha b01_D ['block set file']
+ok   text b02_F 
+ok   set_sha b02_F ['block set file']
+ok   text b02_B 
+ok   set_sha b02_B ['block set file']
+ok   text b02_C 
+ok   set_sha b02_C ['block set file']
+ok   text b02_D 
+ok   set_sha b02_D ['block set file']
+ok   text b03_F 
+ok   set_sha b03_F ['block set file']
+ok   text b03_B 
+ok   set_sha b03_B ['block set file']
+ok   text b03_C 
+ok   set_sha b03_C ['block set file']
+ok   text b03_D 
+ok   set_sha b03_D ['block set file']
+ok   text b04_F 
+ok   set_sha b04_F ['block set file']
+ok   text b04_B 
+ok   set_sha b04_B ['block set file']
+ok   text b04_C 
+ok   set_sha b04_C ['block set file']
+ok   text b04_D 
+ok   set_sha b04_D ['block set file']
+ok   text b05_F 
+ok   set_sha b05_F ['block set file']
+ok   text b05_B 
+ok   set_sha b05_B ['block set file']
+ok   text b05_C 
+ok   set_sha b05_C ['block set file']
+ok   text b05_D 
+ok   set_sha b05_D ['block set file']
+ok   text b06_F 
+ok   set_sha b06_F ['block set file']
+ok   text b06_B 
+ok   set_sha b06_B ['block set file']
+ok   text b06_C 
+ok   set_sha b06_C ['block set file']
+ok   text b06_D 
+ok   set_sha b06_D ['block set file']
+ok   text b07_F 
+ok   set_sha b07_F ['block set file']
+ok   text b07_B 
+ok   set_sha b07_B ['block set file']
+ok   text b07_C 
+ok   set_sha b07_C ['block set file']
+ok   text b07_D 
+ok   set_sha b07_D ['block set file']
+ok   text b08_F 
+ok   set_sha b08_F ['block set file']
+ok   text b08_B 
+ok   set_sha b08_B ['block set file']
+ok   text b08_C 
+ok   set_sha b08_C ['block set file']
+ok   text b08_D 
+ok   set_sha b08_D ['block set file']
+ok   text b09_F 
+ok   set_sha b09_F ['block set file']
+ok   text b09_B 
+ok   set_sha b09_B ['block set file']
+ok   text b09_C 
+ok   set_sha b09_C ['block set file']
+ok   text b09_D 
+ok   set_sha b09_D ['block set file']
+ok   text b10_B 
+ok   set_sha b10_B ['block set file']
+ok   text b10_C 
+ok   set_sha b10_C ['block set file']
+ok   text b11_B 
+ok   set_sha b11_B ['block set file']
+ok   text b11_C 
+ok   set_sha b11_C ['block set file']
+ok   text b12_B 
+ok   set_sha b12_B ['block set file']
+ok   text b12_C 
+ok   set_sha b12_C ['block set file']
+ok   text b13_B 
+ok   set_sha b13_B ['block set file']
+ok   text b13_C 
+ok   set_sha b13_C ['block set file']
+ok   text b14_B 
+ok   set_sha b14_B ['block set file']
+ok   text b14_C 
+ok   set_sha b14_C ['block set file']
+FAILURES 0

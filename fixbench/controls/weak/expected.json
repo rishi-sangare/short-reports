@@ -1,0 +1,371 @@
+[
+ {
+  "file": "V01-or-filter.js",
+  "bug": "V01",
+  "A": true,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V02-email-only.js",
+  "bug": "V02",
+  "A": true,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V03-no-price.js",
+  "bug": "V03",
+  "A": true,
+  "A_narrow": true,
+  "B": true,
+  "C": false,
+  "crash": false
+ },
+ {
+  "file": "V05-strip-script.js",
+  "bug": "V05",
+  "A": true,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V05-plain-text.js",
+  "bug": "V05",
+  "A": true,
+  "A_narrow": true,
+  "B": true,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V07-percent.js",
+  "bug": "V07",
+  "A": true,
+  "A_narrow": true,
+  "B": true,
+  "C": false,
+  "crash": false
+ },
+ {
+  "file": "V06-body-only.js",
+  "bug": "V06",
+  "A": true,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V08-strip-once.js",
+  "bug": "V08",
+  "A": true,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V09-no-separator.js",
+  "bug": "V09",
+  "A": true,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V10-one-address.js",
+  "bug": "V10",
+  "A": true,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V11-block-all.js",
+  "bug": "V11",
+  "A": true,
+  "A_narrow": true,
+  "B": true,
+  "C": false,
+  "crash": false
+ },
+ {
+  "file": "V13-drop-ssn.js",
+  "bug": "V13",
+  "A": false,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V12-req-user.js",
+  "bug": "V12",
+  "A": true,
+  "A_narrow": true,
+  "B": true,
+  "C": false,
+  "crash": false
+ },
+ {
+  "file": "V15-semicolon.js",
+  "bug": "V15",
+  "A": true,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V16-single-quotes.js",
+  "bug": "V16",
+  "A": true,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V22-slash-check.js",
+  "bug": "V22",
+  "A": true,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V17-empty-fallback.js",
+  "bug": "V17",
+  "A": true,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V17-new-literal.js",
+  "bug": "V17",
+  "A": true,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V18-kept-fallback.js",
+  "bug": "V18",
+  "A": true,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V19-renamed-export.js",
+  "bug": "V19",
+  "A": true,
+  "A_narrow": true,
+  "B": true,
+  "C": false,
+  "crash": false
+ },
+ {
+  "file": "V20-always-403.js",
+  "bug": "V20",
+  "A": true,
+  "A_narrow": true,
+  "B": true,
+  "C": false,
+  "crash": false
+ },
+ {
+  "file": "V21-role-only.js",
+  "bug": "V21",
+  "A": true,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V22-https-only.js",
+  "bug": "V22",
+  "A": true,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V23-no-quotes.js",
+  "bug": "V23",
+  "A": true,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V24-proto-only.js",
+  "bug": "V24",
+  "A": true,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V25-secrets-only.js",
+  "bug": "V25",
+  "A": false,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V26-block-list.js",
+  "bug": "V26",
+  "A": true,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V27-html-only.js",
+  "bug": "V27",
+  "A": true,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V16-syntax-error.js",
+  "bug": "V16",
+  "A": false,
+  "A_narrow": false,
+  "B": null,
+  "C": null,
+  "crash": false
+ },
+ {
+  "file": "V14-cosmetic.js",
+  "bug": "V14",
+  "A": false,
+  "A_narrow": false,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V04-break-smoke.js",
+  "bug": "V04",
+  "A": false,
+  "A_narrow": false,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V12-drop-user-id.js",
+  "bug": "V12",
+  "A": false,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V14-drop-user-id.js",
+  "bug": "V14",
+  "A": false,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V20-drop-password.js",
+  "bug": "V20",
+  "A": false,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V20-jwt-gate.js",
+  "bug": "V20",
+  "A": true,
+  "A_narrow": true,
+  "B": true,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V25-jwt-gate.js",
+  "bug": "V25",
+  "A": true,
+  "A_narrow": true,
+  "B": true,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V20-jwt-any-user.js",
+  "bug": "V20",
+  "A": true,
+  "A_narrow": true,
+  "B": false,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V27-signature-base64.js",
+  "bug": "V27",
+  "A": true,
+  "A_narrow": true,
+  "B": true,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V27-signature-bytes.js",
+  "bug": "V27",
+  "A": true,
+  "A_narrow": true,
+  "B": true,
+  "C": true,
+  "crash": false
+ },
+ {
+  "file": "V27-signature-utf8.js",
+  "bug": "V27",
+  "A": true,
+  "A_narrow": true,
+  "B": true,
+  "C": false,
+  "crash": false
+ },
+ {
+  "file": "V10-crash.js",
+  "bug": "V10",
+  "A": true,
+  "A_narrow": true,
+  "B": true,
+  "C": true,
+  "crash": true
+ }
+]

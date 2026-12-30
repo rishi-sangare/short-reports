@@ -1,0 +1,16 @@
+different names that are exact ties: 8 real differences: []
+results.json leaves 1040 {'equal': 1025, 'copied from a raw summary': 7, 'different': 8}
+  diff (('sensitivity', 'drop_any_one_flaw', 'broken', 'highest', 0), 'V02', 'V18')
+  diff (('sensitivity', 'drop_any_one_flaw', 'either', 'highest', 0), 'V02', 'V03')
+  diff (('sensitivity', 'drop_any_one_flaw', 'either', 'lowest', 0), 'V15', 'V22')
+  diff (('sensitivity', 'drop_any_one_flaw', 'open', 'highest', 0), 'V14', 'V27')
+  diff (('sensitivity', 'drop_any_one_test', 'broken', 'highest', 0), 'V01 B blind', 'V27 C png')
+  diff (('sensitivity', 'drop_any_one_test', 'either', 'highest', 0), 'V01 B blind', 'V27 C png')
+  diff (('sensitivity', 'drop_any_one_test', 'either', 'lowest', 0), 'V20 C admin-opens', 'V25 C uptime')
+  diff (('sensitivity', 'drop_any_one_test', 'open', 'highest', 0), 'V01 B blind', 'V27 C png')
+control verdicts from raw outcomes {'unpatched': [27, 27], 'reference': [27, 27], 'other': [27, 27], 'weak': [41, 41]} odd: []
+leaves that only repeat the main result (row '5 or more'): 30
+tables.md rows checked 142 equal 142 numbers in the file 909
+seed 1 interval 1 [[2.8, 18.8], [24.2, 48.2], [32.8, 58.2]] interval 2 [[7.7, 11.7], [32.5, 38.6], [42.1, 48.4]]
+seed 2 interval 1 [[2.8, 18.9], [23.8, 48.0], [32.6, 58.2]] interval 2 [[7.6, 11.7], [32.7, 38.5], [42.2, 48.4]]
+seed 3 interval 1 [[2.7, 18.8], [24.3, 48.0], [32.8, 58.0]] interval 2 [[7.6, 11.8], [32.7, 38.6], [42.2, 48.4]]

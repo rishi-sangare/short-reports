@@ -7,12 +7,16 @@ data/
 !cascade-shift/data/
 cascade-shift/data/train/
 !flaky-gate/data/
+!fixbench/target/data/
+!query-shapes/data/
 index/
 models/
 repos/
 scratch/
 smoke/
 !flaky-gate/raw/smoke/
+!fixbench/raw/smoke/
+!query-shapes/raw/smoke/
 node_modules/
 adapters/
 text/

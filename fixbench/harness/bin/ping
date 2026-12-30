@@ -1,0 +1,8 @@
+#!/bin/sh
+# Stand-in for ping, so tests do not need the network. The last argument is the host.
+for last in "$@"; do :; done
+case "$last" in
+  ""|-*|*[!A-Za-z0-9.:_-]*) echo "ping: cannot resolve $last: Unknown host" >&2; exit 68;;
+esac
+echo "PING $last (127.0.0.1): 56 data bytes"
+echo "1 packets transmitted, 1 packets received, 0.0% packet loss"

@@ -1,0 +1,5 @@
+read home refused EPERM
+write outside refused EPERM
+write inside ALLOWED
+outside net refused EPERM
+ 

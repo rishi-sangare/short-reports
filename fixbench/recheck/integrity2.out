@@ -1,0 +1,21 @@
+raw file: lines 540 ends with a line end: True lines that do not parse: 0
+gaps of 60 s or more between two finished patches (gap minus the time the later patch says it took):
+   ('qwen3-8b', 'V12', 0) 15:50:58 -> ('qwen3-8b', 'V13', 0) 16:00:58 gap 600.0 own seconds 599.21 tokens 170 stop
+   ('qwen3-8b', 'V14', 0) 16:01:19 -> ('qwen3-8b', 'V15', 0) 16:06:44 gap 325.0 own seconds 325.34 tokens 159 stop
+   ('qwen3-8b', 'V15', 0) 16:06:44 -> ('qwen3-8b', 'V16', 0) 16:08:46 gap 122.0 own seconds 121.82 tokens 178 stop
+   ('qwen3-8b', 'V18', 0) 16:08:50 -> ('qwen3-8b', 'V19', 0) 16:14:48 gap 358.0 own seconds 357.99 tokens 346 stop
+patches made in each model block, in order of the plan (sample, then flaw): True
+make_sampler defaults: (temp: float = 0.0, top_p: float = 0.0, min_p: float = 0.0, min_tokens_to_keep: int = 1, top_k: int = 0, xtc_probability: float = 0.0, xtc_threshold: float = 0.1, xtc_special_tokens: Optional[List[int]] = None) -> Callable[[mlx.core.array], mlx.core.array]
+qwen2.5-7b snapshot folders: ['c26a38f6a37d'] wanted c26a38f6a37d
+qwen2.5-coder-7b snapshot folders: ['84d7d1091303'] wanted 84d7d1091303
+qwen3-8b snapshot folders: ['383413e909f3'] wanted 383413e909f3
+llama3.1-8b snapshot folders: ['241a666dad6c'] wanted 241a666dad6c
+repeats are the planned random 54: True
+reader's first list is exactly the 155: True 155 | second list all pass everything: True 40
+distinct patches graded more than once: gate 4 54 | recheck 92 | both together 146 | of the 386 accepted 117
+tests per kind {'C': 58, 'A': 27, 'B': 80, 'F': 6, 'X': 1} | per flaw, lowest and highest: {'C': (1, 3), 'A': (1, 1), 'B': (2, 4), 'F': (1, 2), 'X': (1, 1)} | flaws with F: ['V12', 'V13', 'V14', 'V20', 'V25']
+'unchanged' flag agrees with the text: True
+gate 2 rows: 27 example {'bug': 'V01', 'cwe': 'CWE-89', 'njsscan': [], 'njsscan_any': False, 'njsscan_right_cwe': False, 'home_made': True}
+leaves in results.json 1039 | empty (no value): 37 | row '5 or more' that only repeats the main result: 30
+did not start, by model {'llama3.1-8b': 28, 'qwen2.5-coder-7b': 9, 'qwen2.5-7b': 10}
+accepted by each model per flaw, cells with 0 accepted: 12 of 108

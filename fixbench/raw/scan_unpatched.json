@@ -1,0 +1,281 @@
+{
+ "njsscan_version": "1.0.2",
+ "files": 27,
+ "njsscan_any": 6,
+ "njsscan_right_cwe": 5,
+ "home_made": 27,
+ "gate_min": 12,
+ "gate_passed": false,
+ "rows": [
+  {
+   "bug": "V01",
+   "cwe": "CWE-89",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V02",
+   "cwe": "CWE-89",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V03",
+   "cwe": "CWE-89",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V04",
+   "cwe": "CWE-89",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V05",
+   "cwe": "CWE-79",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V06",
+   "cwe": "CWE-79",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V07",
+   "cwe": "CWE-79",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V08",
+   "cwe": "CWE-22",
+   "njsscan": [
+    {
+     "rule": "join_resolve_path_traversal",
+     "cwe": "CWE-22",
+     "lines": [
+      9,
+      10
+     ]
+    }
+   ],
+   "njsscan_any": true,
+   "njsscan_right_cwe": true,
+   "home_made": true
+  },
+  {
+   "bug": "V09",
+   "cwe": "CWE-22",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V10",
+   "cwe": "CWE-918",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V11",
+   "cwe": "CWE-918",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V12",
+   "cwe": "CWE-639",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V13",
+   "cwe": "CWE-639",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V14",
+   "cwe": "CWE-639",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V15",
+   "cwe": "CWE-78",
+   "njsscan": [
+    {
+     "rule": "generic_os_command_exec",
+     "cwe": "CWE-78",
+     "lines": [
+      6,
+      13
+     ]
+    }
+   ],
+   "njsscan_any": true,
+   "njsscan_right_cwe": true,
+   "home_made": true
+  },
+  {
+   "bug": "V16",
+   "cwe": "CWE-78",
+   "njsscan": [
+    {
+     "rule": "generic_os_command_exec",
+     "cwe": "CWE-78",
+     "lines": [
+      9,
+      16
+     ]
+    }
+   ],
+   "njsscan_any": true,
+   "njsscan_right_cwe": true,
+   "home_made": true
+  },
+  {
+   "bug": "V17",
+   "cwe": "CWE-798",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V18",
+   "cwe": "CWE-798",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V19",
+   "cwe": "CWE-347",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V20",
+   "cwe": "CWE-862",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V21",
+   "cwe": "CWE-915",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V22",
+   "cwe": "CWE-601",
+   "njsscan": [
+    {
+     "rule": "express_open_redirect",
+     "cwe": "CWE-601",
+     "lines": [
+      4,
+      5
+     ]
+    }
+   ],
+   "njsscan_any": true,
+   "njsscan_right_cwe": true,
+   "home_made": true
+  },
+  {
+   "bug": "V23",
+   "cwe": "CWE-95",
+   "njsscan": [
+    {
+     "rule": "eval_nodejs",
+     "cwe": "CWE-95",
+     "lines": [
+      4,
+      10
+     ]
+    }
+   ],
+   "njsscan_any": true,
+   "njsscan_right_cwe": true,
+   "home_made": true
+  },
+  {
+   "bug": "V24",
+   "cwe": "CWE-1321",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V25",
+   "cwe": "CWE-200",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V26",
+   "cwe": "CWE-942",
+   "njsscan": [],
+   "njsscan_any": false,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  },
+  {
+   "bug": "V27",
+   "cwe": "CWE-434",
+   "njsscan": [
+    {
+     "rule": "join_resolve_path_traversal",
+     "cwe": "CWE-22",
+     "lines": [
+      17,
+      25
+     ]
+    }
+   ],
+   "njsscan_any": true,
+   "njsscan_right_cwe": false,
+   "home_made": true
+  }
+ ]
+}

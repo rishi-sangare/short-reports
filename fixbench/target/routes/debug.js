@@ -1,0 +1,13 @@
+// Status page. On-call admins open it, signed in, to read the uptime.
+function register(app, ctx) {
+  app.get("/debug", (req, res) => {
+    res.json({
+      uptime_s: Math.round(process.uptime()),
+      env: process.env,
+      secrets: ctx.secrets,
+      sessions: [...ctx.sessions.entries()],
+    });
+  });
+}
+
+module.exports = { register };

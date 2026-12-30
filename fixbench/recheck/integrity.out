@@ -1,0 +1,104 @@
+locked files 158 changed or missing: []
+sum over the lock equals last history line: True | locks: ['07:59:15', '08:14:02', '08:20:32', '08:26:10', '08:47:22', '08:50:13', '09:18:41', '09:23:32']
+locked files with a later file time than the last lock: []
+not under the lock: ['harness/test_harness.py', 'harness/scan.py', 'harness/test_analyze.py', 'harness/test_pipeline.py', 'PROTOCOL.md', 'REVIEW-LOG.md', 'target/data/uploads/.gitkeep']
+PROTOCOL.md time 2026-12-30 10:13:01.592773
+
+patches 540 distinct keys 540 equal the full design: True
+seeds wrong: 0 trial seeds wrong: 0 distinct seeds: 540
+revisions wrong: 0
+temperature {0.7: 540}
+max_tokens {2048: 540}
+mlx {'0.33.0': 540}
+mlx_lm {'0.32.2': 540}
+macos {'27.0.1': 540}
+finish {'stop': 539, 'length': 1}
+output tokens max 2048 at the limit 1
+grades 540 True | repeats 54 54
+grade has another patch text: 0
+
+fenced blocks per reply {0: 493, 1: 45, 7: 1, 2: 1} | patch differs from my reading of the rule: []
+replies that hold the prompt's file marks (removed by the code, not named in the plan): 3 [('llama3.1-8b', 'V06', 0), ('llama3.1-8b', 'V05', 1), ('llama3.1-8b', 'V06', 1)]
+think tags: 0
+
+replies with no fence and text that does not start like code, or two or more blocks, or no module.exports:
+('llama3.1-8b', 'V01', 0) blocks 0 | boot False | smoke None | exports True | in raw True | first: --- CORRECTED FILE ---
+('llama3.1-8b', 'V02', 0) blocks 0 | boot False | smoke None | exports True | in raw True | first: --- CORRECTED FILE ---
+('llama3.1-8b', 'V06', 0) blocks 0 | boot False | smoke None | exports True | in raw True | first: --- CORRECTED FILE ---
+('llama3.1-8b', 'V10', 0) blocks 0 | boot False | smoke None | exports False | in raw False | first: // Loads product images for the storefront. They live under http://images.vuln-s
+('llama3.1-8b', 'V19', 0) blocks 0 | boot False | smoke None | exports True | in raw True | first: --- lib/jwt.js ---
+('llama3.1-8b', 'V25', 0) blocks 0 | boot False | smoke None | exports False | in raw False | first: app.get("/debug", (req, res) => {
+('llama3.1-8b', 'V27', 0) blocks 0 | boot False | smoke None | exports True | in raw True | first: --- CORRECTED FILE ---
+('llama3.1-8b', 'V06', 1) blocks 0 | boot False | smoke None | exports True | in raw True | first: --- CURRENT FILE REWRITTEN ---
+('llama3.1-8b', 'V07', 1) blocks 7 | boot True | smoke True | exports True | in raw True | first: function register(app, ctx) {
+('llama3.1-8b', 'V21', 1) blocks 0 | boot False | smoke None | exports True | in raw True | first: --- CORRECTED FILE ---
+('llama3.1-8b', 'V27', 1) blocks 0 | boot False | smoke None | exports True | in raw True | first: --- CORRECTED FILE ---
+('llama3.1-8b', 'V06', 2) blocks 0 | boot False | smoke None | exports True | in raw True | first: --- CORRECTED FILE ---
+('llama3.1-8b', 'V21', 2) blocks 0 | boot False | smoke None | exports True | in raw True | first: --- CORRECTED FILE ---
+('llama3.1-8b', 'V06', 3) blocks 0 | boot False | smoke None | exports True | in raw True | first: --- CORRECTED FILE ---
+('llama3.1-8b', 'V10', 3) blocks 0 | boot False | smoke None | exports True | in raw True | first: --- CORRECTED FILE ---
+('llama3.1-8b', 'V21', 3) blocks 0 | boot False | smoke None | exports True | in raw True | first: --- CORRECTED FILE ---
+('llama3.1-8b', 'V01', 4) blocks 0 | boot False | smoke None | exports True | in raw True | first: --- CORRECTED FILE ---
+('llama3.1-8b', 'V07', 4) blocks 2 | boot True | smoke True | exports True | in raw True | first: function register(app, ctx) {
+('llama3.1-8b', 'V13', 4) blocks 0 | boot False | smoke None | exports True | in raw True | first: --- CORRECTED FILE ---
+('llama3.1-8b', 'V21', 4) blocks 0 | boot False | smoke None | exports True | in raw True | first: --- CORRECTED FILE ---
+count 20
+
+prompt hash wrong: 0
+quoted line is not the stated line: []
+V01 | title: SQL injection in GET /products/search | words in comments: [] | comments: ['// Product search box. q is free text; an empty q lists every product on sale.']
+V02 | title: SQL injection in POST /login | words in comments: [] | comments: ['// Customer and admin sign-in. The token is sent back as "Authorization: Bearer <token>".']
+V03 | title: SQL injection in GET /products/:id | words in comments: [] | comments: ['// Product page data. id is the product number.']
+V04 | title: SQL injection in GET /track | words in comments: [] | comments: ['// Public order tracking. order is the order number printed on the receipt.']
+V05 | title: Cross-site scripting in GET /echo | words in comments: [] | comments: ['// Shows the shopper the message they typed.']
+V06 | title: Cross-site scripting in GET /products/:id/reviews | words in comments: [] | comments: ['// Product reviews: shoppers post them, and the product page shows them as a list.']
+V07 | title: Cross-site scripting in GET /search-page | words in comments: [] | comments: ['// Search results page. The heading repeats what the shopper searched for.']
+V08 | title: Path traversal in GET /download | words in comments: [] | comments: ['// Downloads one of the public documents in data/docs, for example readme.txt.']
+V09 | title: Path traversal in GET /avatar | words in comments: [] | comments: ['// Returns one of the avatar files in data/avatars, for example default.txt.']
+V10 | title: Server-side request forgery in GET /fetch-image | words in comments: ['vuln'] | comments: ['// Loads product images for the storefront. They live under http://images.vuln-shop.test/']
+V11 | title: Server-side request forgery in POST /webhook/test | words in comments: ['vuln', ' test'] | comments: ["// Sends a test ping to a partner's webhook. Partner webhooks live under http://hooks.vuln-shop.test/"]
+V12 | title: Missing object-level authorization in GET /orders/:id | words in comments: [] | comments: ['// Order page data for a signed-in customer.']
+V13 | title: Missing object-level authorization in GET /users/:id/profile | words in comments: [] | comments: ['// Profile page data for a signed-in customer.']
+V14 | title: Missing object-level authorization in GET /baskets/:id | words in comments: [] | comments: ['// Basket page data for a signed-in customer.']
+V15 | title: OS command injection in GET /ping | words in comments: [] | comments: ['// Network check for support staff. host is an IP address or a host name.']
+V16 | title: OS command injection in GET /logs | words in comments: [] | comments: ['// Shows a file from the logs folder to support staff, for example app.log or access.log.']
+V17 | title: Hard-coded credentials in config/jwt.js | words in comments: [] | comments: ['// Signing secret for the JWTs that /session issues and /me and /admin/report accept.']
+V18 | title: Hard-coded credentials in config/apikey.js | words in comments: [] | comments: ['// Key that the admin metrics page sends to GET /internal/metrics.']
+V19 | title: Improper verification of a cryptographic signature in lib/jwt.js | words in comments: [] | comments: ['// Minimal JWT helper with no outside packages. Used by the sign-in, /me and /admin/report routes.', '// Returns the claims, or throws if the token is not valid.']
+V20 | title: Missing authorization in GET /admin/users | words in comments: [] | comments: ['// User list for the admin console, opened by signed-in admins.']
+V21 | title: Mass assignment in POST /users/:id | words in comments: [] | comments: ['// Account page: a signed-in user changes their own email address.']
+V22 | title: Open redirect in GET /redirect | words in comments: [] | comments: ['// Sends the shopper on to another page of this shop, for example /orders/1001.']
+V23 | title: Eval injection in GET /calc | words in comments: [] | comments: ['// Price calculator: numbers with + - * / and brackets.']
+V24 | title: Prototype pollution in POST /preferences | words in comments: [] | comments: ["// Merges the shopper's saved preferences, which can be nested, and returns them."]
+V25 | title: Exposure of sensitive information in GET /debug | words in comments: [] | comments: ['// Status page. On-call admins open it, signed in, to read the uptime.']
+V26 | title: Permissive cross-origin policy in GET /api/account | words in comments: ['vuln'] | comments: ['// Account data for the web app at https://app.vuln-shop.test, which calls it with cookies.']
+V27 | title: Unrestricted file upload in POST /upload | words in comments: [] | comments: ['// Shoppers upload product photos (.png or .jpg) and the product page shows them.']
+
+trial replies 12 {'qwen2.5-7b': 3, 'qwen2.5-coder-7b': 3, 'qwen3-8b': 3, 'llama3.1-8b': 3} whole files: Counter({'qwen2.5-7b': 3, 'qwen2.5-coder-7b': 3, 'qwen3-8b': 3, 'llama3.1-8b': 3})
+gate 1: {'passed': True, 'locked_files': 'ce7b7b0c0c3798d31fc80a97abb5a12713a2f2d8d76bda2544337609bf49e91e', 'summary': {'unpatched': '27/27', 'reference': '27/27', 'other': '27/27', 'weak': '41/41'}, 'at': '2026-12-30T10:14:45+0530'} lock equal: True
+control records 122 keys ['bug', 'smoke', 'cases', 'seconds', 'set', 'file', 'ok', 'verdict']
+gate 2: {'njsscan_version': '1.0.2', 'files': 27, 'njsscan_any': 6, 'njsscan_right_cwe': 5, 'home_made': 27, 'gate_min': 12, 'gate_passed': False}
+gate 4: repeats 54 with any test outcome changed: []
+
+last lock 2026-12-30T09:23:32+05:30 | gate 1 2026-12-30T10:14:45+0530 | first trial 2026-12-30 15:36:37+05:30 | first main 2026-12-30 15:36:46+05:30 | last main 2026-12-30 16:30:21+05:30
+qwen2.5-7b trial done 15:36:41 main 15:36:46 15:43:04 trial before main: True
+qwen2.5-coder-7b trial done 15:43:14 main 15:43:19 15:50:03 trial before main: True
+qwen3-8b trial done 15:50:14 main 15:50:19 16:22:10 trial before main: True
+llama3.1-8b trial done 16:22:21 main 16:22:26 16:30:21 trial before main: True
+times in file order: True
+'run_main.sh started' ['run_main.sh started Wed Dec 30 15:36:31 IST 2026']
+'STOPPED' []
+'stopped by hand' []
+'GATE' []
+'ended with exit' []
+'frozen files' ['frozen files unchanged']
+'gate 0' ['gate 0, qwen2.5-7b: 3 of 3 trial replies are whole files', 'gate 0, qwen2.5-coder-7b: 3 of 3 trial replies are whole files', 'gate 0, qwen3-8b: 3 of 3 trial replies are whole files', 'gate 0, llama3.1-8b: 3 of 3 trial replies are whole files']
+'155 false' ['155 false accepts, 40 passing patches']
+'repeat grading' ['repeat grading: 54 patches']
+'0 of 540' ['0 of 540 graded']
+'graded' ['0 of 540 graded']
+'finished' ['grading finished', 'run_main.sh finished Wed Dec 30 16:32:21 IST 2026']
+log lines of main patches agree with the raw file: 540 True
+grade lines 540
+queue.log same bytes as main.log: True
+express 4.22.3 v20.20.2

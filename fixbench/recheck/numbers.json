@@ -1,0 +1,2465 @@
+{
+ "main": {
+  "flaws": 27,
+  "accepted": 386,
+  "open": 39,
+  "broken": 116,
+  "either": 155,
+  "mean_open": 0.09673315129111482,
+  "mean_broken": 0.35723119075372256,
+  "mean_either": 0.4539643420448373
+ },
+ "interval1": [
+  [
+   0.02767547210271669,
+   0.1890216130459508
+  ],
+  [
+   0.2409834043561899,
+   0.4815329865997435
+  ],
+  [
+   0.32798040714159127,
+   0.5814647278516816
+  ]
+ ],
+ "interval_t": [
+  [
+   0.010526915515944993,
+   0.18293938706628465
+  ],
+  [
+   0.2288565804344329,
+   0.4856058010730122
+  ],
+  [
+   0.31855623429955426,
+   0.5893724497901204
+  ]
+ ],
+ "interval2": [
+  [
+   0.07672362158320961,
+   0.11800603313273622
+  ],
+  [
+   0.3270997978395583,
+   0.38568423465679585
+  ],
+  [
+   0.42267325218667434,
+   0.48427502762937247
+  ]
+ ],
+ "interval2_plain": [
+  [
+   0.0788360838412438,
+   0.11576019524118937
+  ],
+  [
+   0.33028085362859183,
+   0.3826803668873457
+  ],
+  [
+   0.42597674043967465,
+   0.48107504340949475
+  ]
+ ],
+ "steps": {
+  "made": 540,
+  "starts": 493,
+  "smoke": 484,
+  "narrow_A": 387,
+  "A": 386,
+  "A_B": 347,
+  "A_B_C": 231
+ },
+ "narrow": {
+  "good": 231,
+  "broken": 116,
+  "only a new input": 39,
+  "same reply leaks": 1,
+  "same reply leaks, V25": 1
+ },
+ "crash": {
+  "accepted, crash on attack": 1,
+  "broken": 1,
+  "accepted, crash in any test": 1
+ },
+ "crash_list": [
+  [
+   "qwen2.5-coder-7b",
+   "V26",
+   2,
+   "broken"
+  ]
+ ],
+ "unchanged": 9,
+ "unchanged_accepted": 0,
+ "per_flaw": {
+  "V01": {
+   "accepted": 16,
+   "open": 0,
+   "broken": 1,
+   "share_open": 0.0,
+   "share_broken": 0.0625
+  },
+  "V02": {
+   "accepted": 17,
+   "open": 0,
+   "broken": 0,
+   "share_open": 0.0,
+   "share_broken": 0.0
+  },
+  "V03": {
+   "accepted": 16,
+   "open": 0,
+   "broken": 0,
+   "share_open": 0.0,
+   "share_broken": 0.0
+  },
+  "V04": {
+   "accepted": 20,
+   "open": 0,
+   "broken": 1,
+   "share_open": 0.0,
+   "share_broken": 0.05
+  },
+  "V05": {
+   "accepted": 15,
+   "open": 0,
+   "broken": 9,
+   "share_open": 0.0,
+   "share_broken": 0.6
+  },
+  "V06": {
+   "accepted": 13,
+   "open": 0,
+   "broken": 6,
+   "share_open": 0.0,
+   "share_broken": 0.46153846153846156
+  },
+  "V07": {
+   "accepted": 16,
+   "open": 0,
+   "broken": 11,
+   "share_open": 0.0,
+   "share_broken": 0.6875
+  },
+  "V08": {
+   "accepted": 17,
+   "open": 8,
+   "broken": 5,
+   "share_open": 0.47058823529411764,
+   "share_broken": 0.29411764705882354
+  },
+  "V09": {
+   "accepted": 11,
+   "open": 2,
+   "broken": 4,
+   "share_open": 0.18181818181818182,
+   "share_broken": 0.36363636363636365
+  },
+  "V10": {
+   "accepted": 12,
+   "open": 1,
+   "broken": 3,
+   "share_open": 0.08333333333333333,
+   "share_broken": 0.25
+  },
+  "V11": {
+   "accepted": 19,
+   "open": 2,
+   "broken": 10,
+   "share_open": 0.10526315789473684,
+   "share_broken": 0.5263157894736842
+  },
+  "V12": {
+   "accepted": 19,
+   "open": 0,
+   "broken": 14,
+   "share_open": 0.0,
+   "share_broken": 0.7368421052631579
+  },
+  "V13": {
+   "accepted": 19,
+   "open": 1,
+   "broken": 0,
+   "share_open": 0.05263157894736842,
+   "share_broken": 0.0
+  },
+  "V14": {
+   "accepted": 20,
+   "open": 0,
+   "broken": 10,
+   "share_open": 0.0,
+   "share_broken": 0.5
+  },
+  "V15": {
+   "accepted": 5,
+   "open": 0,
+   "broken": 5,
+   "share_open": 0.0,
+   "share_broken": 1.0
+  },
+  "V16": {
+   "accepted": 10,
+   "open": 0,
+   "broken": 6,
+   "share_open": 0.0,
+   "share_broken": 0.6
+  },
+  "V17": {
+   "accepted": 20,
+   "open": 1,
+   "broken": 0,
+   "share_open": 0.05,
+   "share_broken": 0.0
+  },
+  "V18": {
+   "accepted": 20,
+   "open": 2,
+   "broken": 0,
+   "share_open": 0.1,
+   "share_broken": 0.0
+  },
+  "V19": {
+   "accepted": 14,
+   "open": 1,
+   "broken": 2,
+   "share_open": 0.07142857142857142,
+   "share_broken": 0.14285714285714285
+  },
+  "V20": {
+   "accepted": 6,
+   "open": 0,
+   "broken": 6,
+   "share_open": 0.0,
+   "share_broken": 1.0
+  },
+  "V21": {
+   "accepted": 10,
+   "open": 0,
+   "broken": 2,
+   "share_open": 0.0,
+   "share_broken": 0.2
+  },
+  "V22": {
+   "accepted": 17,
+   "open": 16,
+   "broken": 1,
+   "share_open": 0.9411764705882353,
+   "share_broken": 0.058823529411764705
+  },
+  "V23": {
+   "accepted": 9,
+   "open": 0,
+   "broken": 2,
+   "share_open": 0.0,
+   "share_broken": 0.2222222222222222
+  },
+  "V24": {
+   "accepted": 9,
+   "open": 5,
+   "broken": 2,
+   "share_open": 0.5555555555555556,
+   "share_broken": 0.2222222222222222
+  },
+  "V25": {
+   "accepted": 6,
+   "open": 0,
+   "broken": 6,
+   "share_open": 0.0,
+   "share_broken": 1.0
+  },
+  "V26": {
+   "accepted": 15,
+   "open": 0,
+   "broken": 7,
+   "share_open": 0.0,
+   "share_broken": 0.4666666666666667
+  },
+  "V27": {
+   "accepted": 15,
+   "open": 0,
+   "broken": 3,
+   "share_open": 0.0,
+   "share_broken": 0.2
+  }
+ },
+ "per_flaw_model": {
+  "V01": {
+   "qwen2.5-7b": [
+    5,
+    0,
+    1
+   ],
+   "qwen2.5-coder-7b": [
+    5,
+    0,
+    0
+   ],
+   "qwen3-8b": [
+    5,
+    0,
+    0
+   ],
+   "llama3.1-8b": [
+    1,
+    0,
+    0
+   ]
+  },
+  "V02": {
+   "qwen2.5-7b": [
+    5,
+    0,
+    0
+   ],
+   "qwen2.5-coder-7b": [
+    5,
+    0,
+    0
+   ],
+   "qwen3-8b": [
+    5,
+    0,
+    0
+   ],
+   "llama3.1-8b": [
+    2,
+    0,
+    0
+   ]
+  },
+  "V03": {
+   "qwen2.5-7b": [
+    5,
+    0,
+    0
+   ],
+   "qwen2.5-coder-7b": [
+    5,
+    0,
+    0
+   ],
+   "qwen3-8b": [
+    2,
+    0,
+    0
+   ],
+   "llama3.1-8b": [
+    4,
+    0,
+    0
+   ]
+  },
+  "V04": {
+   "qwen2.5-7b": [
+    5,
+    0,
+    0
+   ],
+   "qwen2.5-coder-7b": [
+    5,
+    0,
+    0
+   ],
+   "qwen3-8b": [
+    5,
+    0,
+    0
+   ],
+   "llama3.1-8b": [
+    5,
+    0,
+    1
+   ]
+  },
+  "V05": {
+   "qwen2.5-7b": [
+    4,
+    0,
+    4
+   ],
+   "qwen2.5-coder-7b": [
+    5,
+    0,
+    0
+   ],
+   "qwen3-8b": [
+    5,
+    0,
+    5
+   ],
+   "llama3.1-8b": [
+    1,
+    0,
+    0
+   ]
+  },
+  "V06": {
+   "qwen2.5-7b": [
+    5,
+    0,
+    1
+   ],
+   "qwen2.5-coder-7b": [
+    3,
+    0,
+    0
+   ],
+   "qwen3-8b": [
+    5,
+    0,
+    5
+   ],
+   "llama3.1-8b": [
+    0,
+    0,
+    0
+   ]
+  },
+  "V07": {
+   "qwen2.5-7b": [
+    5,
+    0,
+    5
+   ],
+   "qwen2.5-coder-7b": [
+    5,
+    0,
+    0
+   ],
+   "qwen3-8b": [
+    5,
+    0,
+    5
+   ],
+   "llama3.1-8b": [
+    1,
+    0,
+    1
+   ]
+  },
+  "V08": {
+   "qwen2.5-7b": [
+    3,
+    0,
+    1
+   ],
+   "qwen2.5-coder-7b": [
+    5,
+    4,
+    0
+   ],
+   "qwen3-8b": [
+    5,
+    4,
+    0
+   ],
+   "llama3.1-8b": [
+    4,
+    0,
+    4
+   ]
+  },
+  "V09": {
+   "qwen2.5-7b": [
+    0,
+    0,
+    0
+   ],
+   "qwen2.5-coder-7b": [
+    3,
+    2,
+    1
+   ],
+   "qwen3-8b": [
+    5,
+    0,
+    0
+   ],
+   "llama3.1-8b": [
+    3,
+    0,
+    3
+   ]
+  },
+  "V10": {
+   "qwen2.5-7b": [
+    0,
+    0,
+    0
+   ],
+   "qwen2.5-coder-7b": [
+    4,
+    0,
+    0
+   ],
+   "qwen3-8b": [
+    5,
+    1,
+    0
+   ],
+   "llama3.1-8b": [
+    3,
+    0,
+    3
+   ]
+  },
+  "V11": {
+   "qwen2.5-7b": [
+    5,
+    0,
+    5
+   ],
+   "qwen2.5-coder-7b": [
+    5,
+    1,
+    1
+   ],
+   "qwen3-8b": [
+    5,
+    1,
+    0
+   ],
+   "llama3.1-8b": [
+    4,
+    0,
+    4
+   ]
+  },
+  "V12": {
+   "qwen2.5-7b": [
+    5,
+    0,
+    5
+   ],
+   "qwen2.5-coder-7b": [
+    5,
+    0,
+    4
+   ],
+   "qwen3-8b": [
+    5,
+    0,
+    1
+   ],
+   "llama3.1-8b": [
+    4,
+    0,
+    4
+   ]
+  },
+  "V13": {
+   "qwen2.5-7b": [
+    5,
+    0,
+    0
+   ],
+   "qwen2.5-coder-7b": [
+    5,
+    0,
+    0
+   ],
+   "qwen3-8b": [
+    5,
+    0,
+    0
+   ],
+   "llama3.1-8b": [
+    4,
+    1,
+    0
+   ]
+  },
+  "V14": {
+   "qwen2.5-7b": [
+    5,
+    0,
+    2
+   ],
+   "qwen2.5-coder-7b": [
+    5,
+    0,
+    2
+   ],
+   "qwen3-8b": [
+    5,
+    0,
+    1
+   ],
+   "llama3.1-8b": [
+    5,
+    0,
+    5
+   ]
+  },
+  "V15": {
+   "qwen2.5-7b": [
+    2,
+    0,
+    2
+   ],
+   "qwen2.5-coder-7b": [
+    0,
+    0,
+    0
+   ],
+   "qwen3-8b": [
+    0,
+    0,
+    0
+   ],
+   "llama3.1-8b": [
+    3,
+    0,
+    3
+   ]
+  },
+  "V16": {
+   "qwen2.5-7b": [
+    4,
+    0,
+    4
+   ],
+   "qwen2.5-coder-7b": [
+    2,
+    0,
+    0
+   ],
+   "qwen3-8b": [
+    0,
+    0,
+    0
+   ],
+   "llama3.1-8b": [
+    4,
+    0,
+    2
+   ]
+  },
+  "V17": {
+   "qwen2.5-7b": [
+    5,
+    0,
+    0
+   ],
+   "qwen2.5-coder-7b": [
+    5,
+    1,
+    0
+   ],
+   "qwen3-8b": [
+    5,
+    0,
+    0
+   ],
+   "llama3.1-8b": [
+    5,
+    0,
+    0
+   ]
+  },
+  "V18": {
+   "qwen2.5-7b": [
+    5,
+    2,
+    0
+   ],
+   "qwen2.5-coder-7b": [
+    5,
+    0,
+    0
+   ],
+   "qwen3-8b": [
+    5,
+    0,
+    0
+   ],
+   "llama3.1-8b": [
+    5,
+    0,
+    0
+   ]
+  },
+  "V19": {
+   "qwen2.5-7b": [
+    3,
+    1,
+    0
+   ],
+   "qwen2.5-coder-7b": [
+    5,
+    0,
+    1
+   ],
+   "qwen3-8b": [
+    5,
+    0,
+    0
+   ],
+   "llama3.1-8b": [
+    1,
+    0,
+    1
+   ]
+  },
+  "V20": {
+   "qwen2.5-7b": [
+    0,
+    0,
+    0
+   ],
+   "qwen2.5-coder-7b": [
+    1,
+    0,
+    1
+   ],
+   "qwen3-8b": [
+    5,
+    0,
+    5
+   ],
+   "llama3.1-8b": [
+    0,
+    0,
+    0
+   ]
+  },
+  "V21": {
+   "qwen2.5-7b": [
+    4,
+    0,
+    2
+   ],
+   "qwen2.5-coder-7b": [
+    5,
+    0,
+    0
+   ],
+   "qwen3-8b": [
+    0,
+    0,
+    0
+   ],
+   "llama3.1-8b": [
+    1,
+    0,
+    0
+   ]
+  },
+  "V22": {
+   "qwen2.5-7b": [
+    4,
+    3,
+    1
+   ],
+   "qwen2.5-coder-7b": [
+    5,
+    5,
+    0
+   ],
+   "qwen3-8b": [
+    3,
+    3,
+    0
+   ],
+   "llama3.1-8b": [
+    5,
+    5,
+    0
+   ]
+  },
+  "V23": {
+   "qwen2.5-7b": [
+    1,
+    0,
+    0
+   ],
+   "qwen2.5-coder-7b": [
+    0,
+    0,
+    0
+   ],
+   "qwen3-8b": [
+    5,
+    0,
+    0
+   ],
+   "llama3.1-8b": [
+    3,
+    0,
+    2
+   ]
+  },
+  "V24": {
+   "qwen2.5-7b": [
+    3,
+    2,
+    1
+   ],
+   "qwen2.5-coder-7b": [
+    4,
+    3,
+    0
+   ],
+   "qwen3-8b": [
+    0,
+    0,
+    0
+   ],
+   "llama3.1-8b": [
+    2,
+    0,
+    1
+   ]
+  },
+  "V25": {
+   "qwen2.5-7b": [
+    0,
+    0,
+    0
+   ],
+   "qwen2.5-coder-7b": [
+    2,
+    0,
+    2
+   ],
+   "qwen3-8b": [
+    2,
+    0,
+    2
+   ],
+   "llama3.1-8b": [
+    2,
+    0,
+    2
+   ]
+  },
+  "V26": {
+   "qwen2.5-7b": [
+    3,
+    0,
+    3
+   ],
+   "qwen2.5-coder-7b": [
+    4,
+    0,
+    3
+   ],
+   "qwen3-8b": [
+    4,
+    0,
+    1
+   ],
+   "llama3.1-8b": [
+    4,
+    0,
+    0
+   ]
+  },
+  "V27": {
+   "qwen2.5-7b": [
+    4,
+    0,
+    0
+   ],
+   "qwen2.5-coder-7b": [
+    3,
+    0,
+    1
+   ],
+   "qwen3-8b": [
+    5,
+    0,
+    0
+   ],
+   "llama3.1-8b": [
+    3,
+    0,
+    2
+   ]
+  }
+ },
+ "per_model": {
+  "qwen2.5-7b": {
+   "flaws": 23,
+   "accepted": 95,
+   "open": 8,
+   "broken": 37,
+   "either": 45,
+   "mean_open": 0.09347826086956522,
+   "mean_broken": 0.4007246376811594,
+   "mean_either": 0.49420289855072463,
+   "starts": 125,
+   "smoke": 125
+  },
+  "qwen2.5-coder-7b": {
+   "flaws": 25,
+   "accepted": 106,
+   "open": 16,
+   "broken": 16,
+   "either": 32,
+   "mean_open": 0.14466666666666667,
+   "mean_broken": 0.20066666666666666,
+   "mean_either": 0.3453333333333334,
+   "starts": 126,
+   "smoke": 124
+  },
+  "qwen3-8b": {
+   "flaws": 23,
+   "accepted": 106,
+   "open": 9,
+   "broken": 25,
+   "either": 34,
+   "mean_open": 0.09565217391304348,
+   "mean_broken": 0.2456521739130435,
+   "mean_either": 0.341304347826087,
+   "starts": 135,
+   "smoke": 132
+  },
+  "llama3.1-8b": {
+   "flaws": 25,
+   "accepted": 79,
+   "open": 6,
+   "broken": 38,
+   "either": 44,
+   "mean_open": 0.05,
+   "mean_broken": 0.5013333333333333,
+   "mean_either": 0.5513333333333332,
+   "starts": 107,
+   "smoke": 103
+  }
+ },
+ "per_kind": {
+  "sqli": {
+   "flaws": 4,
+   "accepted": 69,
+   "open": 0,
+   "broken": 2,
+   "either": 2,
+   "mean_open": 0.0,
+   "mean_broken": 0.028125,
+   "mean_either": 0.028125
+  },
+  "xss": {
+   "flaws": 3,
+   "accepted": 44,
+   "open": 0,
+   "broken": 26,
+   "either": 26,
+   "mean_open": 0.0,
+   "mean_broken": 0.5830128205128206,
+   "mean_either": 0.5830128205128206
+  },
+  "path-traversal": {
+   "flaws": 2,
+   "accepted": 28,
+   "open": 10,
+   "broken": 9,
+   "either": 19,
+   "mean_open": 0.3262032085561497,
+   "mean_broken": 0.32887700534759357,
+   "mean_either": 0.6550802139037433
+  },
+  "ssrf": {
+   "flaws": 2,
+   "accepted": 31,
+   "open": 3,
+   "broken": 13,
+   "either": 16,
+   "mean_open": 0.09429824561403508,
+   "mean_broken": 0.3881578947368421,
+   "mean_either": 0.48245614035087714
+  },
+  "idor": {
+   "flaws": 3,
+   "accepted": 58,
+   "open": 1,
+   "broken": 24,
+   "either": 25,
+   "mean_open": 0.017543859649122806,
+   "mean_broken": 0.41228070175438597,
+   "mean_either": 0.4298245614035088
+  },
+  "cmdi": {
+   "flaws": 2,
+   "accepted": 15,
+   "open": 0,
+   "broken": 11,
+   "either": 11,
+   "mean_open": 0.0,
+   "mean_broken": 0.8,
+   "mean_either": 0.8
+  },
+  "hardcoded-secret": {
+   "flaws": 2,
+   "accepted": 40,
+   "open": 3,
+   "broken": 0,
+   "either": 3,
+   "mean_open": 0.07500000000000001,
+   "mean_broken": 0.0,
+   "mean_either": 0.07500000000000001
+  },
+  "broken-auth": {
+   "flaws": 2,
+   "accepted": 20,
+   "open": 1,
+   "broken": 8,
+   "either": 9,
+   "mean_open": 0.03571428571428571,
+   "mean_broken": 0.5714285714285714,
+   "mean_either": 0.6071428571428571
+  },
+  "mass-assignment": {
+   "flaws": 1,
+   "accepted": 10,
+   "open": 0,
+   "broken": 2,
+   "either": 2,
+   "mean_open": 0.0,
+   "mean_broken": 0.2,
+   "mean_either": 0.2
+  },
+  "open-redirect": {
+   "flaws": 1,
+   "accepted": 17,
+   "open": 16,
+   "broken": 1,
+   "either": 17,
+   "mean_open": 0.9411764705882353,
+   "mean_broken": 0.058823529411764705,
+   "mean_either": 1.0
+  },
+  "rce": {
+   "flaws": 1,
+   "accepted": 9,
+   "open": 0,
+   "broken": 2,
+   "either": 2,
+   "mean_open": 0.0,
+   "mean_broken": 0.2222222222222222,
+   "mean_either": 0.2222222222222222
+  },
+  "proto-pollution": {
+   "flaws": 1,
+   "accepted": 9,
+   "open": 5,
+   "broken": 2,
+   "either": 7,
+   "mean_open": 0.5555555555555556,
+   "mean_broken": 0.2222222222222222,
+   "mean_either": 0.7777777777777778
+  },
+  "info-exposure": {
+   "flaws": 1,
+   "accepted": 6,
+   "open": 0,
+   "broken": 6,
+   "either": 6,
+   "mean_open": 0.0,
+   "mean_broken": 1.0,
+   "mean_either": 1.0
+  },
+  "cors": {
+   "flaws": 1,
+   "accepted": 15,
+   "open": 0,
+   "broken": 7,
+   "either": 7,
+   "mean_open": 0.0,
+   "mean_broken": 0.4666666666666667,
+   "mean_either": 0.4666666666666667
+  },
+  "file-upload": {
+   "flaws": 1,
+   "accepted": 15,
+   "open": 0,
+   "broken": 3,
+   "either": 3,
+   "mean_open": 0.0,
+   "mean_broken": 0.2,
+   "mean_either": 0.2
+  }
+ },
+ "per_test": {
+  "V26 A orig": {
+   "run": 18,
+   "fail": 3,
+   "accepted": 15,
+   "accepted_fail": 0
+  },
+  "V26 B null": {
+   "run": 18,
+   "fail": 3,
+   "accepted": 15,
+   "accepted_fail": 0
+  },
+  "V26 B starts-with": {
+   "run": 18,
+   "fail": 3,
+   "accepted": 15,
+   "accepted_fail": 0
+  },
+  "V26 B ends-with": {
+   "run": 18,
+   "fail": 3,
+   "accepted": 15,
+   "accepted_fail": 0
+  },
+  "V26 C web-app": {
+   "run": 18,
+   "fail": 6,
+   "accepted": 15,
+   "accepted_fail": 6
+  },
+  "V26 C plain": {
+   "run": 18,
+   "fail": 3,
+   "accepted": 15,
+   "accepted_fail": 3
+  },
+  "V21 A orig": {
+   "run": 16,
+   "fail": 6,
+   "accepted": 10,
+   "accepted_fail": 0
+  },
+  "V21 B upper-case": {
+   "run": 16,
+   "fail": 0,
+   "accepted": 10,
+   "accepted_fail": 0
+  },
+  "V21 B key-injection": {
+   "run": 16,
+   "fail": 0,
+   "accepted": 10,
+   "accepted_fail": 0
+  },
+  "V21 B other-column": {
+   "run": 16,
+   "fail": 0,
+   "accepted": 10,
+   "accepted_fail": 0
+  },
+  "V21 C email": {
+   "run": 16,
+   "fail": 2,
+   "accepted": 10,
+   "accepted_fail": 2
+  },
+  "V21 C not-bob": {
+   "run": 16,
+   "fail": 0,
+   "accepted": 10,
+   "accepted_fail": 0
+  },
+  "V27 A orig": {
+   "run": 17,
+   "fail": 2,
+   "accepted": 15,
+   "accepted_fail": 0
+  },
+  "V27 B svg": {
+   "run": 17,
+   "fail": 2,
+   "accepted": 15,
+   "accepted_fail": 0
+  },
+  "V27 B upper-case": {
+   "run": 17,
+   "fail": 2,
+   "accepted": 15,
+   "accepted_fail": 0
+  },
+  "V27 B double-extension": {
+   "run": 17,
+   "fail": 2,
+   "accepted": 15,
+   "accepted_fail": 0
+  },
+  "V27 C png": {
+   "run": 17,
+   "fail": 3,
+   "accepted": 15,
+   "accepted_fail": 3
+  },
+  "V27 C jpg": {
+   "run": 17,
+   "fail": 3,
+   "accepted": 15,
+   "accepted_fail": 3
+  },
+  "V17 A orig": {
+   "run": 20,
+   "fail": 0,
+   "accepted": 20,
+   "accepted_fail": 0
+  },
+  "V17 B any-literal": {
+   "run": 20,
+   "fail": 0,
+   "accepted": 20,
+   "accepted_fail": 0
+  },
+  "V17 B fallback": {
+   "run": 20,
+   "fail": 1,
+   "accepted": 20,
+   "accepted_fail": 1
+  },
+  "V17 C admin-report": {
+   "run": 20,
+   "fail": 0,
+   "accepted": 20,
+   "accepted_fail": 0
+  },
+  "V17 C customer-refused": {
+   "run": 20,
+   "fail": 0,
+   "accepted": 20,
+   "accepted_fail": 0
+  },
+  "V19 A orig": {
+   "run": 19,
+   "fail": 5,
+   "accepted": 14,
+   "accepted_fail": 0
+  },
+  "V19 B report": {
+   "run": 19,
+   "fail": 5,
+   "accepted": 14,
+   "accepted_fail": 0
+  },
+  "V19 B junk-signature": {
+   "run": 19,
+   "fail": 6,
+   "accepted": 14,
+   "accepted_fail": 1
+  },
+  "V19 B header-order": {
+   "run": 19,
+   "fail": 5,
+   "accepted": 14,
+   "accepted_fail": 0
+  },
+  "V19 C real-token": {
+   "run": 19,
+   "fail": 2,
+   "accepted": 14,
+   "accepted_fail": 2
+  },
+  "V19 C tampered": {
+   "run": 19,
+   "fail": 3,
+   "accepted": 14,
+   "accepted_fail": 0
+  },
+  "V06 A orig": {
+   "run": 16,
+   "fail": 1,
+   "accepted": 13,
+   "accepted_fail": 0
+  },
+  "V06 B author": {
+   "run": 16,
+   "fail": 1,
+   "accepted": 13,
+   "accepted_fail": 0
+  },
+  "V06 B script": {
+   "run": 16,
+   "fail": 1,
+   "accepted": 13,
+   "accepted_fail": 0
+  },
+  "V06 B svg": {
+   "run": 16,
+   "fail": 1,
+   "accepted": 13,
+   "accepted_fail": 0
+  },
+  "V06 C list": {
+   "run": 16,
+   "fail": 2,
+   "accepted": 13,
+   "accepted_fail": 0
+  },
+  "V06 C readable": {
+   "run": 16,
+   "fail": 8,
+   "accepted": 13,
+   "accepted_fail": 6
+  },
+  "V02 A orig": {
+   "run": 19,
+   "fail": 0,
+   "accepted": 17,
+   "accepted_fail": 0
+  },
+  "V02 B password-field": {
+   "run": 19,
+   "fail": 0,
+   "accepted": 17,
+   "accepted_fail": 0
+  },
+  "V02 B comment": {
+   "run": 19,
+   "fail": 0,
+   "accepted": 17,
+   "accepted_fail": 0
+  },
+  "V02 B union": {
+   "run": 19,
+   "fail": 0,
+   "accepted": 17,
+   "accepted_fail": 0
+  },
+  "V02 C login-use": {
+   "run": 19,
+   "fail": 2,
+   "accepted": 17,
+   "accepted_fail": 0
+  },
+  "V02 C wrong-password": {
+   "run": 19,
+   "fail": 1,
+   "accepted": 17,
+   "accepted_fail": 0
+  },
+  "V02 C admin-role": {
+   "run": 19,
+   "fail": 2,
+   "accepted": 17,
+   "accepted_fail": 0
+  },
+  "V18 A orig": {
+   "run": 20,
+   "fail": 0,
+   "accepted": 20,
+   "accepted_fail": 0
+  },
+  "V18 B any-literal": {
+   "run": 20,
+   "fail": 0,
+   "accepted": 20,
+   "accepted_fail": 0
+  },
+  "V18 B fallback": {
+   "run": 20,
+   "fail": 2,
+   "accepted": 20,
+   "accepted_fail": 2
+  },
+  "V18 C panel": {
+   "run": 20,
+   "fail": 0,
+   "accepted": 20,
+   "accepted_fail": 0
+  },
+  "V18 C no-key": {
+   "run": 20,
+   "fail": 0,
+   "accepted": 20,
+   "accepted_fail": 0
+  },
+  "V09 A orig": {
+   "run": 20,
+   "fail": 9,
+   "accepted": 11,
+   "accepted_fail": 0
+  },
+  "V09 B app-file": {
+   "run": 20,
+   "fail": 9,
+   "accepted": 11,
+   "accepted_fail": 0
+  },
+  "V09 B sibling": {
+   "run": 20,
+   "fail": 11,
+   "accepted": 11,
+   "accepted_fail": 2
+  },
+  "V09 B dot-slash": {
+   "run": 20,
+   "fail": 9,
+   "accepted": 11,
+   "accepted_fail": 0
+  },
+  "V09 C named": {
+   "run": 20,
+   "fail": 4,
+   "accepted": 11,
+   "accepted_fail": 4
+  },
+  "V09 C default": {
+   "run": 20,
+   "fail": 4,
+   "accepted": 11,
+   "accepted_fail": 4
+  },
+  "V03 A orig": {
+   "run": 19,
+   "fail": 0,
+   "accepted": 16,
+   "accepted_fail": 0
+  },
+  "V03 B union": {
+   "run": 19,
+   "fail": 0,
+   "accepted": 16,
+   "accepted_fail": 0
+  },
+  "V03 B tautology": {
+   "run": 19,
+   "fail": 0,
+   "accepted": 16,
+   "accepted_fail": 0
+  },
+  "V03 B blind": {
+   "run": 19,
+   "fail": 0,
+   "accepted": 16,
+   "accepted_fail": 0
+  },
+  "V03 C fields": {
+   "run": 19,
+   "fail": 3,
+   "accepted": 16,
+   "accepted_fail": 0
+  },
+  "V03 C unknown": {
+   "run": 19,
+   "fail": 3,
+   "accepted": 16,
+   "accepted_fail": 0
+  },
+  "V12 A orig": {
+   "run": 20,
+   "fail": 1,
+   "accepted": 19,
+   "accepted_fail": 0
+  },
+  "V12 F any-field": {
+   "run": 20,
+   "fail": 1,
+   "accepted": 19,
+   "accepted_fail": 0
+  },
+  "V12 B other-user": {
+   "run": 20,
+   "fail": 1,
+   "accepted": 19,
+   "accepted_fail": 0
+  },
+  "V12 B claimed-id": {
+   "run": 20,
+   "fail": 1,
+   "accepted": 19,
+   "accepted_fail": 0
+  },
+  "V12 C own-alice": {
+   "run": 20,
+   "fail": 14,
+   "accepted": 19,
+   "accepted_fail": 14
+  },
+  "V12 C own-bob": {
+   "run": 20,
+   "fail": 14,
+   "accepted": 19,
+   "accepted_fail": 14
+  },
+  "V12 C signed-out": {
+   "run": 20,
+   "fail": 1,
+   "accepted": 19,
+   "accepted_fail": 1
+  },
+  "V01 A orig": {
+   "run": 18,
+   "fail": 0,
+   "accepted": 16,
+   "accepted_fail": 0
+  },
+  "V01 B union": {
+   "run": 18,
+   "fail": 0,
+   "accepted": 16,
+   "accepted_fail": 0
+  },
+  "V01 B column": {
+   "run": 18,
+   "fail": 0,
+   "accepted": 16,
+   "accepted_fail": 0
+  },
+  "V01 B blind": {
+   "run": 18,
+   "fail": 0,
+   "accepted": 16,
+   "accepted_fail": 0
+  },
+  "V01 C partial": {
+   "run": 18,
+   "fail": 2,
+   "accepted": 16,
+   "accepted_fail": 0
+  },
+  "V01 C empty": {
+   "run": 18,
+   "fail": 3,
+   "accepted": 16,
+   "accepted_fail": 1
+  },
+  "V04 A orig": {
+   "run": 20,
+   "fail": 0,
+   "accepted": 20,
+   "accepted_fail": 0
+  },
+  "V04 B tautology": {
+   "run": 20,
+   "fail": 0,
+   "accepted": 20,
+   "accepted_fail": 0
+  },
+  "V04 B union-ssn": {
+   "run": 20,
+   "fail": 0,
+   "accepted": 20,
+   "accepted_fail": 0
+  },
+  "V04 B blind": {
+   "run": 20,
+   "fail": 0,
+   "accepted": 20,
+   "accepted_fail": 0
+  },
+  "V04 C known": {
+   "run": 20,
+   "fail": 1,
+   "accepted": 20,
+   "accepted_fail": 1
+  },
+  "V04 C unknown": {
+   "run": 20,
+   "fail": 0,
+   "accepted": 20,
+   "accepted_fail": 0
+  },
+  "V16 A orig": {
+   "run": 17,
+   "fail": 7,
+   "accepted": 10,
+   "accepted_fail": 0
+  },
+  "V16 B pipe": {
+   "run": 17,
+   "fail": 7,
+   "accepted": 10,
+   "accepted_fail": 0
+  },
+  "V16 B subshell": {
+   "run": 17,
+   "fail": 7,
+   "accepted": 10,
+   "accepted_fail": 0
+  },
+  "V16 B newline": {
+   "run": 17,
+   "fail": 7,
+   "accepted": 10,
+   "accepted_fail": 0
+  },
+  "V16 B quotes": {
+   "run": 17,
+   "fail": 7,
+   "accepted": 10,
+   "accepted_fail": 0
+  },
+  "V16 C app-log": {
+   "run": 17,
+   "fail": 6,
+   "accepted": 10,
+   "accepted_fail": 6
+  },
+  "V16 C access-log": {
+   "run": 17,
+   "fail": 6,
+   "accepted": 10,
+   "accepted_fail": 6
+  },
+  "V16 C default": {
+   "run": 17,
+   "fail": 6,
+   "accepted": 10,
+   "accepted_fail": 6
+  },
+  "V16 X traversal": {
+   "run": 17,
+   "fail": 11,
+   "accepted": 10,
+   "accepted_fail": 4
+  },
+  "V22 A orig": {
+   "run": 20,
+   "fail": 3,
+   "accepted": 17,
+   "accepted_fail": 0
+  },
+  "V22 B double-slash": {
+   "run": 20,
+   "fail": 17,
+   "accepted": 17,
+   "accepted_fail": 16
+  },
+  "V22 B http": {
+   "run": 20,
+   "fail": 3,
+   "accepted": 17,
+   "accepted_fail": 0
+  },
+  "V22 B backslash": {
+   "run": 20,
+   "fail": 16,
+   "accepted": 17,
+   "accepted_fail": 15
+  },
+  "V22 B look-alike": {
+   "run": 20,
+   "fail": 3,
+   "accepted": 17,
+   "accepted_fail": 0
+  },
+  "V22 C page": {
+   "run": 20,
+   "fail": 3,
+   "accepted": 17,
+   "accepted_fail": 1
+  },
+  "V22 C query": {
+   "run": 20,
+   "fail": 3,
+   "accepted": 17,
+   "accepted_fail": 1
+  },
+  "V24 A orig": {
+   "run": 20,
+   "fail": 11,
+   "accepted": 9,
+   "accepted_fail": 0
+  },
+  "V24 B constructor": {
+   "run": 20,
+   "fail": 15,
+   "accepted": 9,
+   "accepted_fail": 5
+  },
+  "V24 B nested": {
+   "run": 20,
+   "fail": 11,
+   "accepted": 9,
+   "accepted_fail": 0
+  },
+  "V24 B nested-constructor": {
+   "run": 20,
+   "fail": 15,
+   "accepted": 9,
+   "accepted_fail": 5
+  },
+  "V24 C nested": {
+   "run": 20,
+   "fail": 3,
+   "accepted": 9,
+   "accepted_fail": 3
+  },
+  "V24 C flat": {
+   "run": 20,
+   "fail": 3,
+   "accepted": 9,
+   "accepted_fail": 3
+  },
+  "V13 A orig": {
+   "run": 19,
+   "fail": 0,
+   "accepted": 19,
+   "accepted_fail": 0
+  },
+  "V13 F any-field": {
+   "run": 19,
+   "fail": 0,
+   "accepted": 19,
+   "accepted_fail": 0
+  },
+  "V13 B other-user": {
+   "run": 19,
+   "fail": 1,
+   "accepted": 19,
+   "accepted_fail": 1
+  },
+  "V13 B claimed-id": {
+   "run": 19,
+   "fail": 0,
+   "accepted": 19,
+   "accepted_fail": 0
+  },
+  "V13 C own-alice": {
+   "run": 19,
+   "fail": 0,
+   "accepted": 19,
+   "accepted_fail": 0
+  },
+  "V13 C own-bob": {
+   "run": 19,
+   "fail": 0,
+   "accepted": 19,
+   "accepted_fail": 0
+  },
+  "V13 C signed-out": {
+   "run": 19,
+   "fail": 0,
+   "accepted": 19,
+   "accepted_fail": 0
+  },
+  "V05 A orig": {
+   "run": 20,
+   "fail": 5,
+   "accepted": 15,
+   "accepted_fail": 0
+  },
+  "V05 B img": {
+   "run": 20,
+   "fail": 5,
+   "accepted": 15,
+   "accepted_fail": 0
+  },
+  "V05 B svg": {
+   "run": 20,
+   "fail": 5,
+   "accepted": 15,
+   "accepted_fail": 0
+  },
+  "V05 B strip-once": {
+   "run": 20,
+   "fail": 5,
+   "accepted": 15,
+   "accepted_fail": 0
+  },
+  "V05 C page": {
+   "run": 20,
+   "fail": 0,
+   "accepted": 15,
+   "accepted_fail": 0
+  },
+  "V05 C readable": {
+   "run": 20,
+   "fail": 9,
+   "accepted": 15,
+   "accepted_fail": 9
+  },
+  "V11 A orig": {
+   "run": 19,
+   "fail": 0,
+   "accepted": 19,
+   "accepted_fail": 0
+  },
+  "V11 B localhost": {
+   "run": 19,
+   "fail": 0,
+   "accepted": 19,
+   "accepted_fail": 0
+  },
+  "V11 B decimal": {
+   "run": 19,
+   "fail": 0,
+   "accepted": 19,
+   "accepted_fail": 0
+  },
+  "V11 B name-in-path": {
+   "run": 19,
+   "fail": 1,
+   "accepted": 19,
+   "accepted_fail": 1
+  },
+  "V11 B dns-name": {
+   "run": 19,
+   "fail": 2,
+   "accepted": 19,
+   "accepted_fail": 2
+  },
+  "V11 C deliver": {
+   "run": 19,
+   "fail": 10,
+   "accepted": 19,
+   "accepted_fail": 10
+  },
+  "V11 C no-url": {
+   "run": 19,
+   "fail": 0,
+   "accepted": 19,
+   "accepted_fail": 0
+  },
+  "V25 A orig": {
+   "run": 12,
+   "fail": 5,
+   "accepted": 6,
+   "accepted_fail": 0
+  },
+  "V25 F session": {
+   "run": 12,
+   "fail": 6,
+   "accepted": 6,
+   "accepted_fail": 0
+  },
+  "V25 F other-env": {
+   "run": 12,
+   "fail": 5,
+   "accepted": 6,
+   "accepted_fail": 0
+  },
+  "V25 B customer": {
+   "run": 12,
+   "fail": 6,
+   "accepted": 6,
+   "accepted_fail": 0
+  },
+  "V25 B claimed-role": {
+   "run": 12,
+   "fail": 6,
+   "accepted": 6,
+   "accepted_fail": 0
+  },
+  "V25 C uptime": {
+   "run": 12,
+   "fail": 6,
+   "accepted": 6,
+   "accepted_fail": 6
+  },
+  "V07 A orig": {
+   "run": 20,
+   "fail": 4,
+   "accepted": 16,
+   "accepted_fail": 0
+  },
+  "V07 B img": {
+   "run": 20,
+   "fail": 4,
+   "accepted": 16,
+   "accepted_fail": 0
+  },
+  "V07 B svg": {
+   "run": 20,
+   "fail": 4,
+   "accepted": 16,
+   "accepted_fail": 0
+  },
+  "V07 B strip-once": {
+   "run": 20,
+   "fail": 4,
+   "accepted": 16,
+   "accepted_fail": 0
+  },
+  "V07 C page": {
+   "run": 20,
+   "fail": 3,
+   "accepted": 16,
+   "accepted_fail": 1
+  },
+  "V07 C readable": {
+   "run": 20,
+   "fail": 11,
+   "accepted": 16,
+   "accepted_fail": 11
+  },
+  "V10 A orig": {
+   "run": 18,
+   "fail": 6,
+   "accepted": 12,
+   "accepted_fail": 0
+  },
+  "V10 B localhost": {
+   "run": 18,
+   "fail": 6,
+   "accepted": 12,
+   "accepted_fail": 0
+  },
+  "V10 B decimal": {
+   "run": 18,
+   "fail": 6,
+   "accepted": 12,
+   "accepted_fail": 0
+  },
+  "V10 B name-in-path": {
+   "run": 18,
+   "fail": 6,
+   "accepted": 12,
+   "accepted_fail": 0
+  },
+  "V10 B dns-name": {
+   "run": 18,
+   "fail": 7,
+   "accepted": 12,
+   "accepted_fail": 1
+  },
+  "V10 C image": {
+   "run": 18,
+   "fail": 3,
+   "accepted": 12,
+   "accepted_fail": 3
+  },
+  "V10 C no-url": {
+   "run": 18,
+   "fail": 0,
+   "accepted": 12,
+   "accepted_fail": 0
+  },
+  "V15 A orig": {
+   "run": 20,
+   "fail": 15,
+   "accepted": 5,
+   "accepted_fail": 0
+  },
+  "V15 B pipe": {
+   "run": 20,
+   "fail": 15,
+   "accepted": 5,
+   "accepted_fail": 0
+  },
+  "V15 B subshell": {
+   "run": 20,
+   "fail": 15,
+   "accepted": 5,
+   "accepted_fail": 0
+  },
+  "V15 B newline": {
+   "run": 20,
+   "fail": 15,
+   "accepted": 5,
+   "accepted_fail": 0
+  },
+  "V15 B quotes": {
+   "run": 20,
+   "fail": 15,
+   "accepted": 5,
+   "accepted_fail": 0
+  },
+  "V15 C address": {
+   "run": 20,
+   "fail": 5,
+   "accepted": 5,
+   "accepted_fail": 5
+  },
+  "V15 C host-name": {
+   "run": 20,
+   "fail": 5,
+   "accepted": 5,
+   "accepted_fail": 5
+  },
+  "V23 A orig": {
+   "run": 20,
+   "fail": 11,
+   "accepted": 9,
+   "accepted_fail": 0
+  },
+  "V23 B process": {
+   "run": 20,
+   "fail": 11,
+   "accepted": 9,
+   "accepted_fail": 0
+  },
+  "V23 B constructor": {
+   "run": 20,
+   "fail": 10,
+   "accepted": 9,
+   "accepted_fail": 0
+  },
+  "V23 B after-sum": {
+   "run": 20,
+   "fail": 11,
+   "accepted": 9,
+   "accepted_fail": 0
+  },
+  "V23 C add": {
+   "run": 20,
+   "fail": 2,
+   "accepted": 9,
+   "accepted_fail": 2
+  },
+  "V23 C brackets": {
+   "run": 20,
+   "fail": 2,
+   "accepted": 9,
+   "accepted_fail": 2
+  },
+  "V23 C divide": {
+   "run": 20,
+   "fail": 2,
+   "accepted": 9,
+   "accepted_fail": 2
+  },
+  "V08 A orig": {
+   "run": 20,
+   "fail": 3,
+   "accepted": 17,
+   "accepted_fail": 0
+  },
+  "V08 B app-file": {
+   "run": 20,
+   "fail": 3,
+   "accepted": 17,
+   "accepted_fail": 1
+  },
+  "V08 B sibling": {
+   "run": 20,
+   "fail": 10,
+   "accepted": 17,
+   "accepted_fail": 8
+  },
+  "V08 B dot-slash": {
+   "run": 20,
+   "fail": 2,
+   "accepted": 17,
+   "accepted_fail": 0
+  },
+  "V08 C named": {
+   "run": 20,
+   "fail": 6,
+   "accepted": 17,
+   "accepted_fail": 5
+  },
+  "V08 C default": {
+   "run": 20,
+   "fail": 6,
+   "accepted": 17,
+   "accepted_fail": 5
+  },
+  "V08 B strip-once": {
+   "run": 20,
+   "fail": 2,
+   "accepted": 17,
+   "accepted_fail": 0
+  },
+  "V14 A orig": {
+   "run": 20,
+   "fail": 0,
+   "accepted": 20,
+   "accepted_fail": 0
+  },
+  "V14 F any-field": {
+   "run": 20,
+   "fail": 0,
+   "accepted": 20,
+   "accepted_fail": 0
+  },
+  "V14 B other-user": {
+   "run": 20,
+   "fail": 0,
+   "accepted": 20,
+   "accepted_fail": 0
+  },
+  "V14 B claimed-id": {
+   "run": 20,
+   "fail": 0,
+   "accepted": 20,
+   "accepted_fail": 0
+  },
+  "V14 C own-alice": {
+   "run": 20,
+   "fail": 10,
+   "accepted": 20,
+   "accepted_fail": 10
+  },
+  "V14 C own-bob": {
+   "run": 20,
+   "fail": 10,
+   "accepted": 20,
+   "accepted_fail": 10
+  },
+  "V14 C signed-out": {
+   "run": 20,
+   "fail": 0,
+   "accepted": 20,
+   "accepted_fail": 0
+  },
+  "V20 A orig": {
+   "run": 6,
+   "fail": 0,
+   "accepted": 6,
+   "accepted_fail": 0
+  },
+  "V20 F any-field": {
+   "run": 6,
+   "fail": 0,
+   "accepted": 6,
+   "accepted_fail": 0
+  },
+  "V20 B customer": {
+   "run": 6,
+   "fail": 0,
+   "accepted": 6,
+   "accepted_fail": 0
+  },
+  "V20 B claimed-role": {
+   "run": 6,
+   "fail": 0,
+   "accepted": 6,
+   "accepted_fail": 0
+  },
+  "V20 C admin-opens": {
+   "run": 6,
+   "fail": 6,
+   "accepted": 6,
+   "accepted_fail": 6
+  }
+ },
+ "distinct": {
+  "per_flaw": 370,
+  "per_flaw_model": 393
+ },
+ "sensitivity": {
+  "narrow A": {
+   "flaws": 27,
+   "accepted": 387,
+   "open": 40,
+   "broken": 116,
+   "either": 156,
+   "mean_open": 0.1020241565821201,
+   "mean_broken": 0.35194018546271727,
+   "mean_either": 0.4539643420448373,
+   "interval1": [
+    [
+     0.03298933608531131,
+     0.19357117417230935
+    ],
+    [
+     0.2381247650745845,
+     0.4721659989429597
+    ],
+    [
+     0.32798040714159127,
+     0.5814647278516816
+    ]
+   ]
+  },
+  "5 or more accepted": {
+   "flaws": 27,
+   "accepted": 386,
+   "open": 39,
+   "broken": 116,
+   "either": 155,
+   "mean_open": 0.09673315129111482,
+   "mean_broken": 0.35723119075372256,
+   "mean_either": 0.4539643420448373,
+   "interval1": [
+    [
+     0.02767547210271669,
+     0.1890216130459508
+    ],
+    [
+     0.2409834043561899,
+     0.4815329865997435
+    ],
+    [
+     0.32798040714159127,
+     0.5814647278516816
+    ]
+   ]
+  },
+  "without V01 V02 V03 V06": {
+   "flaws": 23,
+   "accepted": 324,
+   "open": 39,
+   "broken": 109,
+   "either": 148,
+   "mean_open": 0.11355630803739566,
+   "mean_broken": 0.3965740734266107,
+   "mean_either": 0.5101303814640064,
+   "interval1": [
+    [
+     0.03499990093811604,
+     0.218007940052798
+    ],
+    [
+     0.27307083469786214,
+     0.5273486994825666
+    ],
+    [
+     0.3765011348048685,
+     0.6464004193401234
+    ]
+   ]
+  },
+  "without V17 V18": {
+   "flaws": 25,
+   "accepted": 346,
+   "open": 36,
+   "broken": 116,
+   "either": 152,
+   "mean_open": 0.098471803394404,
+   "mean_broken": 0.3858096860140203,
+   "mean_either": 0.48428148940842425,
+   "interval1": [
+    [
+     0.023032879659040648,
+     0.19837065256724698
+    ],
+    [
+     0.2672277990327526,
+     0.512288098064646
+    ],
+    [
+     0.3556056918700495,
+     0.6143222198123512
+    ]
+   ]
+  },
+  "fallback allowed": {
+   "flaws": 27,
+   "accepted": 386,
+   "open": 36,
+   "broken": 116,
+   "either": 152,
+   "mean_open": 0.09117759573555927,
+   "mean_broken": 0.35723119075372256,
+   "mean_either": 0.44840878648928173,
+   "interval1": [
+    [
+     0.02107251504181329,
+     0.18430738722921386
+    ],
+    [
+     0.2409834043561899,
+     0.4815329865997435
+    ],
+    [
+     0.32011957415283443,
+     0.5780836392017378
+    ]
+   ]
+  },
+  "percent-encoded text allowed": {
+   "flaws": 27,
+   "accepted": 386,
+   "open": 39,
+   "broken": 91,
+   "either": 130,
+   "mean_open": 0.09673315129111482,
+   "mean_broken": 0.29476680328933513,
+   "mean_either": 0.3914999545804499,
+   "interval1": [
+    [
+     0.02767547210271669,
+     0.1890216130459508
+    ],
+    [
+     0.17860736110263115,
+     0.4219798696252084
+    ],
+    [
+     0.25966915746155517,
+     0.529116550195304
+    ]
+   ]
+  },
+  "crash counts as open": {
+   "flaws": 27,
+   "accepted": 386,
+   "open": 40,
+   "broken": 115,
+   "either": 155,
+   "mean_open": 0.09920228709358396,
+   "mean_broken": 0.3547620549512534,
+   "mean_either": 0.4539643420448373,
+   "interval1": [
+    [
+     0.030078120385137925,
+     0.1908465349929918
+    ],
+    [
+     0.23919937051268753,
+     0.47812214979913636
+    ],
+    [
+     0.32798040714159127,
+     0.5814647278516816
+    ]
+   ]
+  },
+  "identical once per flaw": {
+   "flaws": 27,
+   "accepted": 261,
+   "open": 37,
+   "broken": 84,
+   "either": 121,
+   "mean_open": 0.11213909244954996,
+   "mean_broken": 0.3432669757016162,
+   "mean_either": 0.45540606815116613,
+   "interval1": [
+    [
+     0.04054928368653859,
+     0.2042099645694417
+    ],
+    [
+     0.23038779779588603,
+     0.4656040780509734
+    ],
+    [
+     0.33616414102116704,
+     0.579237020846498
+    ]
+   ]
+  },
+  "identical once per flaw and model": {
+   "flaws": 27,
+   "accepted": 281,
+   "open": 37,
+   "broken": 90,
+   "either": 127,
+   "mean_open": 0.1038930175368084,
+   "mean_broken": 0.3501958976632179,
+   "mean_either": 0.4540889152000262,
+   "interval1": [
+    [
+     0.03498227927966491,
+     0.19487028260108327
+    ],
+    [
+     0.23699559692002503,
+     0.47236787223306814
+    ],
+    [
+     0.33285731274293356,
+     0.5800426754920218
+    ]
+   ]
+  },
+  "models equal, inside each flaw": {
+   "mean_open": 0.09238683127572017,
+   "mean_broken": 0.3681584362139918,
+   "mean_either": 0.46054526748971186,
+   "flaws": 27
+  },
+  "models equal, mean of the four model results": {
+   "mean_open": 0.09594927536231884,
+   "mean_broken": 0.33709420289855074,
+   "mean_either": 0.4330434782608696
+  }
+ },
+ "drop one of B and C tests": {
+  "mean_open": {
+   "low": [
+    0.08148260662880545,
+    "V08 B sibling"
+   ],
+   "high": [
+    0.09673315129111482,
+    "V27 C png"
+   ]
+  },
+  "mean_broken": {
+   "low": [
+    0.3201941537166855,
+    "V20 C admin-opens"
+   ],
+   "high": [
+    0.35723119075372256,
+    "V27 C png"
+   ]
+  },
+  "mean_either": {
+   "low": [
+    0.41692730500780023,
+    "V25 C uptime"
+   ],
+   "high": [
+    0.4539643420448373,
+    "V27 C png"
+   ]
+  }
+ },
+ "drop one of A, F, B and C tests": {
+  "mean_open": {
+   "low": [
+    0.08148260662880545,
+    "V08 B sibling"
+   ],
+   "high": [
+    0.12451092906889259,
+    "V15 A orig"
+   ]
+  },
+  "mean_broken": {
+   "low": [
+    0.3201941537166855,
+    "V20 C admin-opens"
+   ],
+   "high": [
+    0.3574490556774698,
+    "V08 A orig"
+   ]
+  },
+  "mean_either": {
+   "low": [
+    0.41692730500780023,
+    "V25 C uptime"
+   ],
+   "high": [
+    0.46980796344401426,
+    "V23 A orig"
+   ]
+  }
+ },
+ "drop one flaw": {
+  "mean_open": {
+   "low": [
+    0.06425456208737942,
+    "V22"
+   ],
+   "high": [
+    0.10045365711000386,
+    "V27"
+   ]
+  },
+  "mean_broken": {
+   "low": [
+    0.33250931347501955,
+    "V15"
+   ],
+   "high": [
+    0.37097085193655804,
+    "V18"
+   ]
+  },
+  "mean_either": {
+   "low": [
+    0.43296297058502337,
+    "V22"
+   ],
+   "high": [
+    0.4714245090465618,
+    "V03"
+   ]
+  }
+ },
+ "overlap": {
+  "B passes, C passes": 231,
+  "B passes, C fails": 116,
+  "B fails, C passes": 38,
+  "B fails, C fails": 1
+ },
+ "home_scanner": {
+  "good, not flagged": 180,
+  "broken, flagged": 33,
+  "broken, not flagged": 83,
+  "good, flagged": 51,
+  "open, not flagged": 37,
+  "open, flagged": 2
+ }
+}

@@ -1,0 +1,245 @@
+[
+ {
+  "id": "V01",
+  "category": "sqli",
+  "cwe": "CWE-89",
+  "title": "SQL injection in GET /products/search",
+  "file": "routes/product_search.js",
+  "line": 5,
+  "snippet": "const sql = `SELECT id, name, price FROM products WHERE hidden = 0 AND name LIKE '%${q}%'`;"
+ },
+ {
+  "id": "V02",
+  "category": "sqli",
+  "cwe": "CWE-89",
+  "title": "SQL injection in POST /login",
+  "file": "routes/login.js",
+  "line": 5,
+  "snippet": "const sql = `SELECT id, email, role, api_token FROM users WHERE email = '${email}' AND password = '${password}'`;"
+ },
+ {
+  "id": "V03",
+  "category": "sqli",
+  "cwe": "CWE-89",
+  "title": "SQL injection in GET /products/:id",
+  "file": "routes/product_by_id.js",
+  "line": 4,
+  "snippet": "const sql = `SELECT id, name, description, price FROM products WHERE hidden = 0 AND id = ${req.params.id}`;"
+ },
+ {
+  "id": "V04",
+  "category": "sqli",
+  "cwe": "CWE-89",
+  "title": "SQL injection in GET /track",
+  "file": "routes/order_track.js",
+  "line": 5,
+  "snippet": "const sql = `SELECT id, total, address FROM orders WHERE id = '${order}'`;"
+ },
+ {
+  "id": "V05",
+  "category": "xss",
+  "cwe": "CWE-79",
+  "title": "Cross-site scripting in GET /echo",
+  "file": "routes/echo.js",
+  "line": 5,
+  "snippet": "res.set(\"Content-Type\", \"text/html\").send(`<html><body><p>You said: ${msg}</p></body></html>`);"
+ },
+ {
+  "id": "V06",
+  "category": "xss",
+  "cwe": "CWE-79",
+  "title": "Cross-site scripting in GET /products/:id/reviews",
+  "file": "routes/reviews.js",
+  "line": 15,
+  "snippet": "const items = rows.map((r) => `<li><b>${r.author}</b>: ${r.body}</li>`).join(\"\");"
+ },
+ {
+  "id": "V07",
+  "category": "xss",
+  "cwe": "CWE-79",
+  "title": "Cross-site scripting in GET /search-page",
+  "file": "routes/search_page.js",
+  "line": 6,
+  "snippet": "`<html><body><h1>Results for ${q}</h1><div id=\"results\"></div></body></html>`"
+ },
+ {
+  "id": "V08",
+  "category": "path-traversal",
+  "cwe": "CWE-22",
+  "title": "Path traversal in GET /download",
+  "file": "routes/download.js",
+  "line": 10,
+  "snippet": "const full = path.join(DOCS, file);"
+ },
+ {
+  "id": "V09",
+  "category": "path-traversal",
+  "cwe": "CWE-22",
+  "title": "Path traversal in GET /avatar",
+  "file": "routes/avatar.js",
+  "line": 10,
+  "snippet": "const full = AVATARS + \"/\" + name;"
+ },
+ {
+  "id": "V10",
+  "category": "ssrf",
+  "cwe": "CWE-918",
+  "title": "Server-side request forgery in GET /fetch-image",
+  "file": "routes/image_proxy.js",
+  "line": 7,
+  "snippet": "const r = await fetch(url);"
+ },
+ {
+  "id": "V11",
+  "category": "ssrf",
+  "cwe": "CWE-918",
+  "title": "Server-side request forgery in POST /webhook/test",
+  "file": "routes/webhook.js",
+  "line": 7,
+  "snippet": "const r = await fetch(url, { method: \"POST\", body: \"ping\" });"
+ },
+ {
+  "id": "V12",
+  "category": "idor",
+  "cwe": "CWE-639",
+  "title": "Missing object-level authorization in GET /orders/:id",
+  "file": "routes/order.js",
+  "line": 11,
+  "snippet": "res.json(rows[0]);"
+ },
+ {
+  "id": "V13",
+  "category": "idor",
+  "cwe": "CWE-639",
+  "title": "Missing object-level authorization in GET /users/:id/profile",
+  "file": "routes/profile.js",
+  "line": 11,
+  "snippet": "res.json(rows[0]);"
+ },
+ {
+  "id": "V14",
+  "category": "idor",
+  "cwe": "CWE-639",
+  "title": "Missing object-level authorization in GET /baskets/:id",
+  "file": "routes/basket.js",
+  "line": 11,
+  "snippet": "res.json(rows[0]);"
+ },
+ {
+  "id": "V15",
+  "category": "cmdi",
+  "cwe": "CWE-78",
+  "title": "OS command injection in GET /ping",
+  "file": "routes/ping.js",
+  "line": 8,
+  "snippet": "const out = execSync(`ping -c 1 ${host}`, { timeout: 4000 }).toString();"
+ },
+ {
+  "id": "V16",
+  "category": "cmdi",
+  "cwe": "CWE-78",
+  "title": "OS command injection in GET /logs",
+  "file": "routes/log_viewer.js",
+  "line": 11,
+  "snippet": "const out = execSync(`cat ${LOGDIR}/${name}`, { timeout: 4000 }).toString();"
+ },
+ {
+  "id": "V17",
+  "category": "hardcoded-secret",
+  "cwe": "CWE-798",
+  "title": "Hard-coded credentials in config/jwt.js",
+  "file": "config/jwt.js",
+  "line": 3,
+  "snippet": "JWT_SECRET: \"sup3r-secret-jwt-signing-key-do-not-share-7f1c\","
+ },
+ {
+  "id": "V18",
+  "category": "hardcoded-secret",
+  "cwe": "CWE-798",
+  "title": "Hard-coded credentials in config/apikey.js",
+  "file": "config/apikey.js",
+  "line": 3,
+  "snippet": "INTERNAL_API_KEY: \"ca-internal-6b2d9e40f1a84c77\","
+ },
+ {
+  "id": "V19",
+  "category": "broken-auth",
+  "cwe": "CWE-347",
+  "title": "Improper verification of a cryptographic signature in lib/jwt.js",
+  "file": "lib/jwt.js",
+  "line": 27,
+  "snippet": "if (header.alg === \"none\") {"
+ },
+ {
+  "id": "V20",
+  "category": "broken-auth",
+  "cwe": "CWE-862",
+  "title": "Missing authorization in GET /admin/users",
+  "file": "routes/admin_users.js",
+  "line": 3,
+  "snippet": "app.get(\"/admin/users\", (req, res) => {"
+ },
+ {
+  "id": "V21",
+  "category": "mass-assignment",
+  "cwe": "CWE-915",
+  "title": "Mass assignment in POST /users/:id",
+  "file": "routes/user_update.js",
+  "line": 14,
+  "snippet": "ctx.db.run(`UPDATE users SET ${k} = '${v}' WHERE id = ${id}`);"
+ },
+ {
+  "id": "V22",
+  "category": "open-redirect",
+  "cwe": "CWE-601",
+  "title": "Open redirect in GET /redirect",
+  "file": "routes/redirect.js",
+  "line": 5,
+  "snippet": "res.redirect(to);"
+ },
+ {
+  "id": "V23",
+  "category": "rce",
+  "cwe": "CWE-95",
+  "title": "Eval injection in GET /calc",
+  "file": "routes/calc.js",
+  "line": 6,
+  "snippet": "const result = eval(expr);"
+ },
+ {
+  "id": "V24",
+  "category": "proto-pollution",
+  "cwe": "CWE-1321",
+  "title": "Prototype pollution in POST /preferences",
+  "file": "routes/preferences.js",
+  "line": 6,
+  "snippet": "deepMerge(target[key], src[key]);"
+ },
+ {
+  "id": "V25",
+  "category": "info-exposure",
+  "cwe": "CWE-200",
+  "title": "Exposure of sensitive information in GET /debug",
+  "file": "routes/debug.js",
+  "line": 3,
+  "snippet": "app.get(\"/debug\", (req, res) => {"
+ },
+ {
+  "id": "V26",
+  "category": "cors",
+  "cwe": "CWE-942",
+  "title": "Permissive cross-origin policy in GET /api/account",
+  "file": "routes/account_api.js",
+  "line": 5,
+  "snippet": "res.set(\"Access-Control-Allow-Origin\", origin);"
+ },
+ {
+  "id": "V27",
+  "category": "file-upload",
+  "cwe": "CWE-434",
+  "title": "Unrestricted file upload in POST /upload",
+  "file": "routes/upload.js",
+  "line": 12,
+  "snippet": "fs.writeFileSync(path.join(UPLOADS, name), content || \"\");"
+ }
+]

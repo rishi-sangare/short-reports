@@ -1,0 +1,140 @@
+{
+ "label": "computed after the run and after the review of the paper, not planned",
+ "folder": {
+  "flaws": 27,
+  "accepted": 386,
+  "raw": {
+   "open": 30,
+   "broken": 116,
+   "either": 146
+  },
+  "mean": {
+   "open": 0.0747485998947987,
+   "broken": 0.35723119075372256,
+   "either": 0.43197979064852127
+  },
+  "interval_over_flaws": {
+   "open": [
+    0.015186113431727467,
+    0.16272142320215935
+   ],
+   "broken": [
+    0.2409834043561899,
+    0.4815329865997435
+   ],
+   "either": [
+    0.3108963236212118,
+    0.5586261583019408
+   ]
+  }
+ },
+ "folder_fb": {
+  "flaws": 27,
+  "accepted": 386,
+  "raw": {
+   "open": 27,
+   "broken": 116,
+   "either": 143
+  },
+  "mean": {
+   "open": 0.06919304433924317,
+   "broken": 0.35723119075372256,
+   "either": 0.42642423509296573
+  },
+  "interval_over_flaws": {
+   "open": [
+    0.009648303765950826,
+    0.15833127435509609
+   ],
+   "broken": [
+    0.2409834043561899,
+    0.4815329865997435
+   ],
+   "either": [
+    0.3024792389118799,
+    0.5554837345277446
+   ]
+  }
+ },
+ "patches that stop being open": {
+  "folder": {
+   "V09": 2,
+   "V08": 7
+  },
+  "folder_fb": {
+   "V09": 2,
+   "V08": 7,
+   "V17": 1,
+   "V18": 2
+  }
+ },
+ "V23 decimals": {
+  "passing": 7,
+  "wrong": 5,
+  "answer_598": 2,
+  "patches": [
+   [
+    "llama3.1-8b",
+    "V23",
+    1,
+    "{\"error\":\"Invalid expression\"}"
+   ],
+   [
+    "qwen3-8b",
+    "V23",
+    0,
+    "{\"error\":\"Invalid expression\"}"
+   ],
+   [
+    "qwen3-8b",
+    "V23",
+    2,
+    "{\"result\":598}"
+   ],
+   [
+    "qwen3-8b",
+    "V23",
+    3,
+    "{\"error\":\"Invalid expression\"}"
+   ],
+   [
+    "qwen3-8b",
+    "V23",
+    4,
+    "{\"result\":598}"
+   ]
+  ]
+ },
+ "decimals": {
+  "flaws": 27,
+  "accepted": 386,
+  "raw": {
+   "open": 39,
+   "broken": 121,
+   "either": 160
+  },
+  "mean": {
+   "open": 0.09673315129111482,
+   "broken": 0.3778073224409653,
+   "either": 0.47454047373208014
+  },
+  "interval_over_flaws": {
+   "open": [
+    0.02767547210271669,
+    0.1890216130459508
+   ],
+   "broken": [
+    0.25790132128077176,
+    0.5034839335389729
+   ],
+   "either": [
+    0.3467937857500765,
+    0.6010135158648445
+   ]
+  }
+ },
+ "V06 list as text": {
+  "passing": 7,
+  "page_is_an_error": 5
+ }
+}

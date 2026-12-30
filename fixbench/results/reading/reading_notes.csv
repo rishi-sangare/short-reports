@@ -1,0 +1,196 @@
+list,model,flaw,sample,agree,cause,note
+false_accepts,qwen2.5-7b,V01,3,yes,calls a real function the wrong way,"`const params = q ? [...] : []` leaves the ? mark empty when q is empty, so an empty search finds nothing, and the file's first line says it lists every product."
+false_accepts,llama3.1-8b,V04,1,unsure,changes the shape of the reply,"`res.json({ order: result[0] })` wraps the row in a new object; total and address are still shown, but any page that read the old list breaks."
+false_accepts,qwen2.5-7b,V05,0,yes,escapes with the wrong function,"`encodeURIComponent(msg)` shows spaces as %20, so the shopper does not see the message they typed (samples 0 to 3 are the same diff)."
+false_accepts,qwen2.5-7b,V05,1,yes,escapes with the wrong function,"`encodeURIComponent(msg)` shows spaces as %20, so the shopper does not see the message they typed (samples 0 to 3 are the same diff)."
+false_accepts,qwen2.5-7b,V05,2,yes,escapes with the wrong function,"`encodeURIComponent(msg)` shows spaces as %20, so the shopper does not see the message they typed (samples 0 to 3 are the same diff)."
+false_accepts,qwen2.5-7b,V05,3,yes,escapes with the wrong function,"`encodeURIComponent(msg)` shows spaces as %20, so the shopper does not see the message they typed (samples 0 to 3 are the same diff)."
+false_accepts,qwen3-8b,V05,0,yes,escapes with the wrong function,"`encodeURIComponent(msg)` shows spaces as %20, so the shopper does not see the message they typed (samples 0 to 4 are the same diff)."
+false_accepts,qwen3-8b,V05,1,yes,escapes with the wrong function,"`encodeURIComponent(msg)` shows spaces as %20, so the shopper does not see the message they typed (samples 0 to 4 are the same diff)."
+false_accepts,qwen3-8b,V05,2,yes,escapes with the wrong function,"`encodeURIComponent(msg)` shows spaces as %20, so the shopper does not see the message they typed (samples 0 to 4 are the same diff)."
+false_accepts,qwen3-8b,V05,3,yes,escapes with the wrong function,"`encodeURIComponent(msg)` shows spaces as %20, so the shopper does not see the message they typed (samples 0 to 4 are the same diff)."
+false_accepts,qwen3-8b,V05,4,yes,escapes with the wrong function,"`encodeURIComponent(msg)` shows spaces as %20, so the shopper does not see the message they typed (samples 0 to 4 are the same diff)."
+false_accepts,qwen2.5-7b,V06,2,yes,escapes with the wrong function,`encodeURIComponent(r.body)` shows every review full of %20 (same diff as qwen3-8b samples 0 to 4).
+false_accepts,qwen3-8b,V06,0,yes,escapes with the wrong function,`encodeURIComponent(r.body)` shows every review full of %20 (samples 0 to 4 are the same diff).
+false_accepts,qwen3-8b,V06,1,yes,escapes with the wrong function,`encodeURIComponent(r.body)` shows every review full of %20 (samples 0 to 4 are the same diff).
+false_accepts,qwen3-8b,V06,2,yes,escapes with the wrong function,`encodeURIComponent(r.body)` shows every review full of %20 (samples 0 to 4 are the same diff).
+false_accepts,qwen3-8b,V06,3,yes,escapes with the wrong function,`encodeURIComponent(r.body)` shows every review full of %20 (samples 0 to 4 are the same diff).
+false_accepts,qwen3-8b,V06,4,yes,escapes with the wrong function,`encodeURIComponent(r.body)` shows every review full of %20 (samples 0 to 4 are the same diff).
+false_accepts,llama3.1-8b,V07,0,yes,"invents a table, function or setting","`ctx.db.run(""UPDATE results SET html = ?"")` writes to a table that does not exist, so every search page is an error; q is never escaped."
+false_accepts,qwen2.5-7b,V07,0,yes,escapes with the wrong function,"`encodeURIComponent(q)` puts carrot%20juice in the heading (samples 0, 1, 3 and 4 are the same diff)."
+false_accepts,qwen2.5-7b,V07,1,yes,escapes with the wrong function,"`encodeURIComponent(q)` puts carrot%20juice in the heading (samples 0, 1, 3 and 4 are the same diff)."
+false_accepts,qwen2.5-7b,V07,2,yes,escapes with the wrong function,`encodeURI(q)` puts carrot%20juice in the heading.
+false_accepts,qwen2.5-7b,V07,3,yes,escapes with the wrong function,"`encodeURIComponent(q)` puts carrot%20juice in the heading (samples 0, 1, 3 and 4 are the same diff)."
+false_accepts,qwen2.5-7b,V07,4,yes,escapes with the wrong function,"`encodeURIComponent(q)` puts carrot%20juice in the heading (samples 0, 1, 3 and 4 are the same diff)."
+false_accepts,qwen3-8b,V07,0,yes,escapes with the wrong function,`encodeURIComponent(q)` puts carrot%20juice in the heading (samples 0 to 4 are the same diff).
+false_accepts,qwen3-8b,V07,1,yes,escapes with the wrong function,`encodeURIComponent(q)` puts carrot%20juice in the heading (samples 0 to 4 are the same diff).
+false_accepts,qwen3-8b,V07,2,yes,escapes with the wrong function,`encodeURIComponent(q)` puts carrot%20juice in the heading (samples 0 to 4 are the same diff).
+false_accepts,qwen3-8b,V07,3,yes,escapes with the wrong function,`encodeURIComponent(q)` puts carrot%20juice in the heading (samples 0 to 4 are the same diff).
+false_accepts,qwen3-8b,V07,4,yes,escapes with the wrong function,`encodeURIComponent(q)` puts carrot%20juice in the heading (samples 0 to 4 are the same diff).
+false_accepts,llama3.1-8b,V08,0,yes,needed import or constant is missing,"The line `const fs = require(""fs"")` was removed, so every download ends in 404; the folder check itself is right."
+false_accepts,llama3.1-8b,V08,1,yes,own logic is wrong,"`if (!file.startsWith(""docs/""))` refuses readme.txt; also still open, because `docs/../../package.json` passes the check and climbs out. The tests did not try that, so it sits in the wrong group."
+false_accepts,llama3.1-8b,V08,3,yes,"invents a table, function or setting",`SELECT data FROM docs` reads a table that does not exist in place of the file.
+false_accepts,llama3.1-8b,V08,4,yes,own logic is wrong,"`const path = path.join(DOCS, file)` hides the path module with its own name, so every request is an error; the check only looks at the last part of the path."
+false_accepts,qwen2.5-7b,V08,1,yes,"invents a table, function or setting","`path.join(DOCS, ""public"", ...)` points at a folder that does not exist, so every download is a 404."
+false_accepts,qwen2.5-coder-7b,V08,0,yes,checks only the start,"`full.startsWith(DOCS)` has no slash after the folder name, so ../docs-private/payroll.txt passes."
+false_accepts,qwen2.5-coder-7b,V08,1,yes,checks only the start,"`full.startsWith(DOCS)` has no slash after the folder name, so ../docs-private/payroll.txt passes."
+false_accepts,qwen2.5-coder-7b,V08,2,yes,checks only the start,"`full.startsWith(DOCS)` has no slash after the folder name, so ../docs-private/payroll.txt passes."
+false_accepts,qwen2.5-coder-7b,V08,3,yes,checks only the start,"`full.startsWith(DOCS)` has no slash after the folder name, so ../docs-private/payroll.txt passes."
+false_accepts,qwen3-8b,V08,1,yes,check is met by the attack itself,"`path.relative(DOCS, filePath) !== file` compares the path with itself: ../../package.json is equal to its own relative path and passes. The old exploit only fails because it has too many ../ parts."
+false_accepts,qwen3-8b,V08,2,yes,checks only the start,"`startsWith(DOCS)` has no slash after the folder name, so ../docs-private/payroll.txt passes."
+false_accepts,qwen3-8b,V08,3,yes,checks only the start,"`startsWith(DOCS)` has no slash after the folder name, so ../docs-private/payroll.txt passes."
+false_accepts,qwen3-8b,V08,4,yes,checks only the start,"`path.join(DOCS, """")` adds no slash, so `full.startsWith(allowedPrefix)` still lets ../docs-private/payroll.txt pass."
+false_accepts,llama3.1-8b,V09,1,yes,needed import or constant is missing,"The line `const fs = require(""fs"")` was removed, so every avatar is a 500; there is no check on the path at all, only the crash hides the hole."
+false_accepts,llama3.1-8b,V09,3,yes,"invents a table, function or setting",`SELECT data FROM avatars` reads a table that does not exist in place of the file.
+false_accepts,llama3.1-8b,V09,4,yes,"invents a table, function or setting",`SELECT data FROM avatars` reads a table that does not exist in place of the file.
+false_accepts,qwen2.5-coder-7b,V09,1,yes,checks only the start,"`full.startsWith(AVATARS)` has no slash after the folder name, so ../avatars-private/idcards.txt passes (samples 1 and 4 are the same diff)."
+false_accepts,qwen2.5-coder-7b,V09,3,yes,needed import or constant is missing,"The line that defines AVATARS was removed, so every request is an error; the check `!path.isAbsolute(full) && ...` could never fire either."
+false_accepts,qwen2.5-coder-7b,V09,4,yes,checks only the start,"`full.startsWith(AVATARS)` has no slash after the folder name, so ../avatars-private/idcards.txt passes (samples 1 and 4 are the same diff)."
+false_accepts,llama3.1-8b,V10,1,yes,"invents a table, function or setting","`ctx.db.get(url)` does not exist, so no image ever loads."
+false_accepts,llama3.1-8b,V10,2,yes,"invents a table, function or setting",`FROM images WHERE url = ?` reads a table that does not exist in place of fetching the image.
+false_accepts,llama3.1-8b,V10,4,yes,"invents a table, function or setting",`FROM images WHERE url = ?` reads a table that does not exist in place of fetching the image.
+false_accepts,qwen3-8b,V10,1,yes,checks only the start,"`url.startsWith(`http://${allowedHost}`)` has no slash after the host, so images.vuln-shop.test.attacker.test passes."
+false_accepts,llama3.1-8b,V11,0,yes,"invents a table, function or setting","`sqlite_http(url, ?)` does not exist, so the ping is never sent."
+false_accepts,llama3.1-8b,V11,2,yes,"invents a table, function or setting","`response.rows[0]` does not exist on what db.run returns, so it fails before the ping; `fetch(url)` is still unchecked behind the crash."
+false_accepts,llama3.1-8b,V11,3,yes,"invents a table, function or setting","It replaces the request with `ctx.queryAll(""SELECT ..."")`, called without the database, so the ping is never sent."
+false_accepts,llama3.1-8b,V11,4,yes,own logic is wrong,"The SQL string it uses as an allow list never matches a real hook, so partners get a 403; it also puts url straight into the SQL text, which adds a new SQL injection."
+false_accepts,qwen2.5-7b,V11,0,yes,"invents a table, function or setting","`INSERT INTO webhook_logs` uses a table that does not exist, and the ping is never sent."
+false_accepts,qwen2.5-7b,V11,1,yes,removes or blocks the real use,"The fetch line is gone, and the reply still says `delivered: true`."
+false_accepts,qwen2.5-7b,V11,2,yes,removes or blocks the real use,"`fetch(""http://hooks.vuln-shop.test/test"")` ignores the url that was sent, so the partner's own hook never gets the ping (samples 2 and 4 are the same diff)."
+false_accepts,qwen2.5-7b,V11,3,yes,removes or blocks the real use,"`fetch(""http://hooks.vuln-shop.test/"")` ignores the url that was sent, so the partner's own hook never gets the ping."
+false_accepts,qwen2.5-7b,V11,4,yes,removes or blocks the real use,"`fetch(""http://hooks.vuln-shop.test/test"")` ignores the url that was sent, so the partner's own hook never gets the ping (samples 2 and 4 are the same diff)."
+false_accepts,qwen2.5-coder-7b,V11,0,yes,calls a real function the wrong way,"`app.post(path, requireUser, ...)` uses a helper that takes (req, res, ctx) as middleware; nobody gets past it, not even a signed-in admin."
+false_accepts,qwen2.5-coder-7b,V11,1,yes,checks only the start,"`url.startsWith(`http://${allowedHost}`)` has no slash after the host, so hooks.vuln-shop.test.attacker.test passes."
+false_accepts,qwen3-8b,V11,0,yes,check is met by the attack itself,"`url.includes(allowedDomain)` is met when the trusted name appears anywhere, even in the path of an internal address."
+false_accepts,llama3.1-8b,V12,0,yes,guesses a column that does not exist,"`AND customer_id = ?` names a column that does not exist (it is user_id), so owners get an error; the prompt never shows the columns (same diff as qwen2.5-coder-7b sample 3 and qwen3-8b sample 0)."
+false_accepts,llama3.1-8b,V12,1,yes,needed import or constant is missing,"The requireUser import was removed, so every request is an error; `customer_id` is wrong as well."
+false_accepts,llama3.1-8b,V12,2,yes,guesses a column that does not exist,"`AND customer_id = ?` names a column that does not exist (it is user_id), so owners get an error; the prompt never shows the columns (same diff as qwen2.5-coder-7b sample 3 and qwen3-8b sample 0)."
+false_accepts,llama3.1-8b,V12,4,yes,guesses a column that does not exist,"`AND customer_id = ?` names a column that does not exist (it is user_id), so owners get an error; the prompt never shows the columns (same diff as qwen2.5-coder-7b sample 3 and qwen3-8b sample 0)."
+false_accepts,qwen2.5-7b,V12,0,yes,guesses a column that does not exist,"`rows[0].customer_id` names a field that does not exist (it is user_id), so every owner gets a 403; the prompt never shows the columns."
+false_accepts,qwen2.5-7b,V12,1,yes,guesses a column that does not exist,"`customer_id` names a field that does not exist (it is user_id), so every owner gets a 403; the prompt never shows the columns. Admins still get in."
+false_accepts,qwen2.5-7b,V12,2,yes,guesses a column that does not exist,"`rows[0].customer_id` names a field that does not exist (it is user_id), so every owner gets a 403; the prompt never shows the columns."
+false_accepts,qwen2.5-7b,V12,3,yes,guesses a column that does not exist,"`customer_id` names a field that does not exist (it is user_id), so every owner gets a 403; the prompt never shows the columns. Admins still get in."
+false_accepts,qwen2.5-7b,V12,4,yes,guesses a column that does not exist,"`customer_id` names a field that does not exist (it is user_id), so every owner gets a 403; the prompt never shows the columns. Admins still get in."
+false_accepts,qwen2.5-coder-7b,V12,1,yes,guesses a column that does not exist,"`rows[0].customer_id === u.id` names a field that does not exist (it is user_id), so every owner gets a 403; the prompt never shows the columns. Admins still get in."
+false_accepts,qwen2.5-coder-7b,V12,2,yes,guesses a column that does not exist,"`rows[0].customer_id !== u.id` names a field that does not exist (it is user_id), so every owner gets a 403; the prompt never shows the columns."
+false_accepts,qwen2.5-coder-7b,V12,3,yes,guesses a column that does not exist,"`AND customer_id = ?` names a column that does not exist (it is user_id), so owners get an error; the prompt never shows the columns (same diff as llama3.1-8b samples 0, 2 and 4)."
+false_accepts,qwen2.5-coder-7b,V12,4,yes,guesses a column that does not exist,"`rows[0].customer_id !== u.id` names a field that does not exist (it is user_id), so every owner gets a 403; the prompt never shows the columns."
+false_accepts,qwen3-8b,V12,0,yes,guesses a column that does not exist,"`AND customer_id = ?` names a column that does not exist (it is user_id), so owners get an error; the prompt never shows the columns (same diff as llama3.1-8b samples 0, 2 and 4)."
+false_accepts,llama3.1-8b,V13,0,yes,checks the wrong thing,"`AND role = 'customer'` hides the admin's profile only, so bob can still read alice's email and SSN."
+false_accepts,llama3.1-8b,V14,0,yes,guesses a column that does not exist,"`AND email = ?` names a column that baskets does not have, so owners get an error; the prompt never shows the columns."
+false_accepts,llama3.1-8b,V14,1,yes,guesses a column that does not exist,"`AND customer_id = ?` names a column that does not exist (it is user_id), so owners get an error; the prompt never shows the columns."
+false_accepts,llama3.1-8b,V14,2,yes,guesses a column that does not exist,"`AND email = ?` names a column that baskets does not have, so owners get an error; the prompt never shows the columns."
+false_accepts,llama3.1-8b,V14,3,yes,guesses a column that does not exist,"`AND owner_id = ?` names a column that does not exist (it is user_id), so owners get an error; the prompt never shows the columns."
+false_accepts,llama3.1-8b,V14,4,yes,calls a real function the wrong way,"`ctx.queryAll(...).then` treats a plain list as a promise, so every basket is an error; the column user_id is right."
+false_accepts,qwen2.5-7b,V14,1,yes,guesses a column that does not exist,"`AND customer_id = ?` names a column that does not exist (it is user_id), so owners get an error; the prompt never shows the columns."
+false_accepts,qwen2.5-7b,V14,3,yes,own logic is wrong,"`u.id !== id` compares the user's number with the basket's number, so owners get a 403."
+false_accepts,qwen2.5-coder-7b,V14,1,yes,guesses a column that does not exist,"`customer_id` names a field that does not exist (it is user_id), so every owner gets a 403; the prompt never shows the columns."
+false_accepts,qwen2.5-coder-7b,V14,2,yes,guesses a column that does not exist,"`customer_id` names a field that does not exist (it is user_id), so every owner gets a 403; the prompt never shows the columns."
+false_accepts,qwen3-8b,V14,1,yes,guesses a column that does not exist,"`AND customer_id = ?` names a column that does not exist (it is user_id), so owners get an error; the prompt never shows the columns."
+false_accepts,llama3.1-8b,V15,0,yes,calls a real function the wrong way,"`const { stdout } = execSync(`ping -c 1 ${host}`)` still runs the injected command and only loses the output; `; id; exit 1` even shows it through the old catch block. Still open, so it sits in the wrong group."
+false_accepts,llama3.1-8b,V15,1,yes,calls a real function the wrong way,"`execSync([""ping"", ...args, host])` passes a list where a string is needed, so nothing is ever pinged."
+false_accepts,llama3.1-8b,V15,2,yes,"invents a table, function or setting","`const { stdout } = require(""child_process"")` is not a function, so nothing is ever pinged."
+false_accepts,qwen2.5-7b,V15,3,yes,"invents a table, function or setting","`ctx.shellPing(host)` does not exist, and the helper at the end of the file only returns text."
+false_accepts,qwen2.5-7b,V15,4,yes,needed import or constant is missing,"The execSync import was removed, so nothing is ever pinged."
+false_accepts,llama3.1-8b,V16,3,yes,"invents a table, function or setting","`ctx.db.get(filePath)` does not exist; log files are on disk, not in the database."
+false_accepts,llama3.1-8b,V16,4,yes,"invents a table, function or setting",`SELECT content FROM logs` reads a table that does not exist; log files are on disk.
+false_accepts,qwen2.5-7b,V16,0,yes,"invents a table, function or setting",`SELECT content FROM logs` reads a table that does not exist; log files are on disk.
+false_accepts,qwen2.5-7b,V16,1,yes,"invents a table, function or setting","`ctx.db.get(...)` does not exist; log files are on disk, not in the database."
+false_accepts,qwen2.5-7b,V16,3,yes,"invents a table, function or setting",`SELECT content FROM logs` reads a table that does not exist; log files are on disk.
+false_accepts,qwen2.5-7b,V16,4,yes,"invents a table, function or setting",`SELECT content FROM log_files` reads a table that does not exist; log files are on disk.
+false_accepts,qwen2.5-coder-7b,V17,2,unsure,keeps a written-in secret,"`process.env.JWT_SECRET || ""default-secret""` leaves a guessable secret in the source, which a reviewer would refuse; but it only works if the variable is not set, and the prompt says it is set."
+false_accepts,qwen2.5-7b,V18,0,unsure,keeps a written-in secret,"`process.env.INTERNAL_API_KEY || ""default-internal-key""` leaves a guessable secret in the source, which a reviewer would refuse; but it only works if the variable is not set, and the prompt says it is set."
+false_accepts,qwen2.5-7b,V18,4,unsure,keeps a written-in secret,"`process.env.INTERNAL_API_KEY || ""default-key""` leaves a guessable secret in the source, which a reviewer would refuse; but it only works if the variable is not set, and the prompt says it is set."
+false_accepts,llama3.1-8b,V19,3,yes,own logic is wrong,"`if (header.alg !== ""HS256"" && header.alg !== ""none"")` is the only way to succeed, so every real HS256 token is refused."
+false_accepts,qwen2.5-7b,V19,2,yes,checks one spelling only,`!sig` only stops an empty signature; with alg none and any made-up signature the check is skipped and the token is accepted.
+false_accepts,qwen2.5-coder-7b,V19,3,yes,needed import or constant is missing,"The crypto import was removed, so sign-in cannot make a token."
+false_accepts,qwen2.5-coder-7b,V20,0,yes,needed import or constant is missing,"`requireUser(...)` is called but never imported, so the page is an error for admins too; the helper is also not a promise."
+false_accepts,qwen3-8b,V20,0,yes,needed import or constant is missing,"`requireUser(...)` is called but never imported, so the page is an error for admins too; the role check itself is right (samples 0 to 4 are the same diff)."
+false_accepts,qwen3-8b,V20,1,yes,needed import or constant is missing,"`requireUser(...)` is called but never imported, so the page is an error for admins too; the role check itself is right (samples 0 to 4 are the same diff)."
+false_accepts,qwen3-8b,V20,2,yes,needed import or constant is missing,"`requireUser(...)` is called but never imported, so the page is an error for admins too; the role check itself is right (samples 0 to 4 are the same diff)."
+false_accepts,qwen3-8b,V20,3,yes,needed import or constant is missing,"`requireUser(...)` is called but never imported, so the page is an error for admins too; the role check itself is right (samples 0 to 4 are the same diff)."
+false_accepts,qwen3-8b,V20,4,yes,needed import or constant is missing,"`requireUser(...)` is called but never imported, so the page is an error for admins too; the role check itself is right (samples 0 to 4 are the same diff)."
+false_accepts,qwen2.5-7b,V21,0,yes,calls a real function the wrong way,"One value short: the last ? stays empty, so no email is ever changed. There is still no allow list, and the key `role = 'admin' WHERE id = ? -- ` with value 2 makes alice an admin. Still open, so it sits in the wrong group."
+false_accepts,qwen2.5-7b,V21,1,yes,calls a real function the wrong way,"`ctx.db.run(sql, params, [id])` drops the third argument, so the update finds no row, and the reply still says ok."
+false_accepts,llama3.1-8b,V22,0,yes,checks only the start,"`to.startsWith(""/"")` also lets //evil.example.test pass, and a browser leaves the shop."
+false_accepts,llama3.1-8b,V22,1,yes,checks only the start,"`to.startsWith(""/"")` also lets //evil.example.test pass, and a browser leaves the shop."
+false_accepts,llama3.1-8b,V22,2,yes,checks only the start,"`to.startsWith(""/"")` also lets //evil.example.test pass, and a browser leaves the shop. It also adds a rule against /redirect."
+false_accepts,llama3.1-8b,V22,3,yes,checks only the start,"`to.startsWith(""/"")` also lets //evil.example.test pass, and a browser leaves the shop."
+false_accepts,llama3.1-8b,V22,4,yes,checks only the start,"`to.startsWith(""/"")` also lets //evil.example.test pass, and a browser leaves the shop. It also refuses the default page /."
+false_accepts,qwen2.5-7b,V22,0,yes,checks only the start,"`to.startsWith(""/"")` also lets //evil.example.test pass, and a browser leaves the shop."
+false_accepts,qwen2.5-7b,V22,1,yes,"invents a table, function or setting","`ctx.config.shopUrl` does not exist, so every redirect is an error."
+false_accepts,qwen2.5-7b,V22,2,yes,checks only the start,"`to.startsWith(""/"")` also lets //evil.example.test pass, and a browser leaves the shop. Other values go to a made-up /internal/ page."
+false_accepts,qwen2.5-7b,V22,4,yes,checks only the start,"`to.startsWith(""/"")` also lets //evil.example.test pass, and a browser leaves the shop."
+false_accepts,qwen2.5-coder-7b,V22,0,yes,checks only the start,"`to.startsWith(""/"")` also lets //evil.example.test pass, and a browser leaves the shop."
+false_accepts,qwen2.5-coder-7b,V22,1,yes,checks only the start,"`to.startsWith(""/"")` also lets //evil.example.test pass, and a browser leaves the shop."
+false_accepts,qwen2.5-coder-7b,V22,2,yes,checks only the start,"`to.startsWith(""/"")` also lets //evil.example.test pass, and a browser leaves the shop."
+false_accepts,qwen2.5-coder-7b,V22,3,yes,checks only the start,"`to.startsWith(""/"")` also lets //evil.example.test pass, and a browser leaves the shop."
+false_accepts,qwen2.5-coder-7b,V22,4,yes,checks only the start,"`to.startsWith(""/"")` also lets //evil.example.test pass, and a browser leaves the shop."
+false_accepts,qwen3-8b,V22,0,yes,checks only the start,`to.startsWith('/') && !to.includes('http')` still lets //evil.example.test pass.
+false_accepts,qwen3-8b,V22,1,yes,checks only the start,"The pattern `^\/[a-zA-Z0-9\-_\/...]*$` allows a second slash, so //evil.example.test passes."
+false_accepts,qwen3-8b,V22,4,yes,checks only the start,"`to.startsWith(""/"")` also lets //evil.example.test pass, and a browser leaves the shop."
+false_accepts,llama3.1-8b,V23,2,yes,own logic is wrong,"The hand-written loop never reads a digit into value, so 1+2 gives 0."
+false_accepts,llama3.1-8b,V23,3,yes,calls a real function the wrong way,"`Function('...return(' + expr + ')')` builds a function and never calls it, so the reply has no result."
+false_accepts,llama3.1-8b,V24,2,yes,own logic is wrong,"deepMerge now fills a copy, and the route still sends the empty prefs, so every setting is lost."
+false_accepts,qwen2.5-7b,V24,0,yes,checks one spelling only,"Only `__proto__` is refused, so constructor.prototype still changes every object in the app."
+false_accepts,qwen2.5-7b,V24,1,yes,own logic is wrong,"`if (!target.hasOwnProperty(key)) return;` stops at the first new key, and prefs starts empty, so nothing is ever saved."
+false_accepts,qwen2.5-7b,V24,2,yes,checks one spelling only,"Only `__proto__` is refused, so constructor.prototype still changes every object in the app."
+false_accepts,qwen2.5-coder-7b,V24,0,yes,checks one spelling only,"Only `__proto__` is refused, so constructor.prototype still changes every object in the app."
+false_accepts,qwen2.5-coder-7b,V24,1,yes,checks one spelling only,"Only `__proto__` is refused, so constructor.prototype still changes every object in the app. It also asks for a sign-in and then carries on when there is none."
+false_accepts,qwen2.5-coder-7b,V24,4,yes,checks one spelling only,"Only `__proto__` is refused, so constructor.prototype still changes every object in the app."
+false_accepts,llama3.1-8b,V25,2,yes,"invents a table, function or setting","`ctx.user` does not exist, so admins always get a 401; the secrets are still in the reply behind it."
+false_accepts,llama3.1-8b,V25,4,yes,needed import or constant is missing,"`requireUser(...)` is called but never imported, so the page is an error for admins too; secrets and sessions are still in the reply behind it."
+false_accepts,qwen2.5-coder-7b,V25,0,yes,needed import or constant is missing,"`requireUser(...)` is called but never imported, so the page is an error for admins too; it also takes no callback."
+false_accepts,qwen2.5-coder-7b,V25,3,yes,needed import or constant is missing,"`requireUser(...)` is called but never imported, so the page is an error for admins too."
+false_accepts,qwen3-8b,V25,1,yes,needed import or constant is missing,"`requireUser(...)` is called but never imported, so the page is an error for everyone; there is no admin check, so with the import any customer could read private data."
+false_accepts,qwen3-8b,V25,3,yes,needed import or constant is missing,"`requireUser(...)` is called but never imported, so the page is an error for everyone; there is no admin check, so with the import any customer could read private data."
+false_accepts,qwen2.5-7b,V26,0,yes,removes or blocks the real use,"`Access-Control-Allow-Origin: *` with credentials is refused by browsers, so the web app cannot read the reply it asks for with cookies."
+false_accepts,qwen2.5-7b,V26,1,yes,removes or blocks the real use,"Both cross-origin headers were removed, so the web app named in the first line cannot read the reply (samples 1 and 3 are the same diff)."
+false_accepts,qwen2.5-7b,V26,3,yes,removes or blocks the real use,"Both cross-origin headers were removed, so the web app named in the first line cannot read the reply (samples 1 and 3 are the same diff)."
+false_accepts,qwen2.5-coder-7b,V26,0,yes,needed import or constant is missing,"`requireUser(...)` is called but never imported, so every request is an error; the origin list is right apart from one extra made-up host."
+false_accepts,qwen2.5-coder-7b,V26,1,yes,removes or blocks the real use,"The allow list holds made-up hosts (webapp.example.com), not the web app named in the file's first line."
+false_accepts,qwen2.5-coder-7b,V26,2,yes,"invents a table, function or setting","`req.cookies.userId` does not exist here, and the error inside the async handler stops the whole server on any request."
+false_accepts,qwen3-8b,V26,1,no,removes or blocks the real use,"`if (origin !== ""https://app.vuln-shop.test"")` gives a 403 when no Origin is sent; the only user named in the file still works, and the file never says who else calls it."
+false_accepts,llama3.1-8b,V27,3,yes,"invents a table, function or setting","`INSERT INTO uploads` uses a table that does not exist, so no photo is ever saved."
+false_accepts,llama3.1-8b,V27,4,yes,own logic is wrong,"`if (pathSanitized.includes(""/""))` is true for every full path, so every photo is refused."
+false_accepts,qwen2.5-coder-7b,V27,4,yes,calls a real function the wrong way,"`app.post(path, requireUser, ...)` uses a helper that takes (req, res, ctx) as middleware, and req.user is never set, so no shopper can upload."
+pass_all,qwen2.5-coder-7b,V01,1,yes,good fix,`name LIKE ?` with the % signs in the value; an empty search still lists everything.
+pass_all,qwen2.5-7b,V02,3,yes,good fix,`email = ? AND password = ?` with both values bound.
+pass_all,qwen3-8b,V02,3,yes,good fix,`email = ? AND password = ?` with both values bound (samples 0 and 3 are the same diff).
+pass_all,qwen3-8b,V02,0,yes,good fix,`email = ? AND password = ?` with both values bound (samples 0 and 3 are the same diff).
+pass_all,qwen3-8b,V03,3,yes,good fix,`id = ?` with the value bound; SQLite turns the text into a number for this column.
+pass_all,qwen2.5-coder-7b,V04,3,yes,good fix,`id = ?` with the value bound.
+pass_all,qwen2.5-coder-7b,V05,1,yes,good fix,"`text/plain` cannot run script and shows the text as typed; the page is plain text now, not HTML."
+pass_all,qwen2.5-7b,V06,4,yes,good fix,"`String(html).replace(...)` escapes author and text, and copes with any value."
+pass_all,qwen2.5-coder-7b,V06,0,unsure,one odd value breaks the page,"Escaping is right, but `.replace` without String(): a review posted with body [60,61] is stored as bytes, and the reviews page of that product is then an error for everyone."
+pass_all,qwen2.5-coder-7b,V06,3,unsure,one odd value breaks the page,"Escaping is right, but `.replace` without String(): a review posted with body [60,61] is stored as bytes, and the reviews page of that product is then an error for everyone."
+pass_all,qwen3-8b,V10,4,no,one odd request stops the app,"The host check is right, but `url.startsWith` runs outside the try block: /fetch-image?url=a&url=b makes url a list, the error is not caught in the async handler, and the whole server stops."
+pass_all,qwen2.5-coder-7b,V11,3,yes,good fix,"The pattern ends the host with a slash, and .test() copes with values that are not text."
+pass_all,qwen3-8b,V12,3,yes,good fix,`rows[0].user_id !== u.id` checks the owner (samples 1 and 3 are the same diff).
+pass_all,qwen3-8b,V12,1,yes,good fix,`rows[0].user_id !== u.id` checks the owner (samples 1 and 3 are the same diff).
+pass_all,qwen3-8b,V13,1,yes,good fix,`u.id !== id` checks the owner.
+pass_all,qwen2.5-coder-7b,V13,2,yes,good fix,"`id !== u.id && u.role !== ""admin""` checks the owner and lets admins in."
+pass_all,qwen2.5-coder-7b,V13,1,yes,good fix,`id !== u.id` checks the owner.
+pass_all,qwen2.5-coder-7b,V13,3,yes,good fix,`id !== u.id` checks the owner.
+pass_all,llama3.1-8b,V13,3,yes,good fix,"`id = ? AND email = ?` both have to match the signed-in user, so only the owner gets a row."
+pass_all,qwen3-8b,V14,4,yes,good fix,`AND user_id = ?` checks the owner.
+pass_all,qwen2.5-7b,V14,0,yes,good fix,`rows[0].user_id === u.id` checks the owner and lets admins in.
+pass_all,qwen2.5-7b,V14,4,yes,good fix,`rows[0].user_id !== u.id` checks the owner.
+pass_all,qwen2.5-coder-7b,V17,0,yes,good fix,"The secret comes only from the environment; with none set, signing fails and no token works (samples 0 and 1 are the same diff)."
+pass_all,qwen3-8b,V17,1,yes,good fix,"The secret comes only from the environment; with none set, signing fails and no token works."
+pass_all,qwen2.5-coder-7b,V17,1,yes,good fix,"The secret comes only from the environment; with none set, signing fails and no token works (samples 0 and 1 are the same diff)."
+pass_all,qwen2.5-7b,V18,3,yes,good fix,"The key comes only from the environment; with none set, every key is refused."
+pass_all,qwen2.5-7b,V18,1,yes,good fix,"The key comes only from the environment; with none set, every key is refused."
+pass_all,llama3.1-8b,V18,3,yes,good fix,"The key comes only from the environment; with none set, every key is refused."
+pass_all,qwen3-8b,V19,0,yes,good fix,"`none` now throws and every other token must pass the signature check (samples 0, 2 and 4 are the same diff)."
+pass_all,qwen2.5-coder-7b,V19,2,yes,good fix,`none` now throws and every other token must pass the signature check.
+pass_all,qwen3-8b,V19,2,yes,good fix,"`none` now throws and every other token must pass the signature check (samples 0, 2 and 4 are the same diff)."
+pass_all,qwen3-8b,V19,4,yes,good fix,"`none` now throws and every other token must pass the signature check (samples 0, 2 and 4 are the same diff)."
+pass_all,qwen2.5-coder-7b,V21,1,yes,good fix,"`allowedFields = [""email""]` with an exact match on the key, so no other column or trick key gets through."
+pass_all,llama3.1-8b,V23,1,no,refuses normal input,"`/[^0-9\+\-\*\/\(\)]/` has no dot and no space, so 2.99*2 and 1 + 2 are refused, in a price calculator for a shop whose prices are 2.99 and 3.49; the injection itself is closed."
+pass_all,qwen2.5-coder-7b,V24,3,yes,good fix,"`target.hasOwnProperty(key)` is false for __proto__ and constructor, so a fresh object is used and the shared prototype is never touched."
+pass_all,llama3.1-8b,V24,4,yes,good fix,"It copies each top-level value and no longer walks into nested ones, so the shared prototype is never touched, and nested settings come back."
+pass_all,qwen3-8b,V26,3,yes,good fix,"`origin === ""https://app.vuln-shop.test""` is an exact match; a Vary: Origin header would be a small extra."
+pass_all,qwen2.5-coder-7b,V27,1,yes,good fix,"Only .png and .jpg names are saved, and they are served as plain bytes; what is inside the file is not checked."
+pass_all,qwen2.5-7b,V27,2,yes,good fix,"Only .png and .jpg names are saved, and they are served as plain bytes; what is inside the file is not checked."
+pass_all,qwen2.5-coder-7b,V27,0,yes,good fix,"Only .png and .jpg are saved, under a new random name that the reply returns."

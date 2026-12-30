@@ -1,0 +1,17 @@
+// Network check for support staff. host is an IP address or a host name.
+const { execSync } = require("child_process");
+
+function register(app, ctx) {
+  app.get("/ping", (req, res) => {
+    const host = req.query.host || "127.0.0.1";
+    try {
+      const out = execSync(`ping -c 1 ${host}`, { timeout: 4000 }).toString();
+      res.type("text/plain").send(out);
+    } catch (e) {
+      const out = (e.stdout && e.stdout.toString()) || "";
+      res.status(200).type("text/plain").send(out || String(e.message));
+    }
+  });
+}
+
+module.exports = { register };

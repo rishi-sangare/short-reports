@@ -1,0 +1,6 @@
+[
+ {"key": "qwen2.5-7b", "repo": "mlx-community/Qwen2.5-7B-Instruct-4bit", "revision": "c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed"},
+ {"key": "qwen2.5-coder-7b", "repo": "lmstudio-community/Qwen2.5-Coder-7B-Instruct-MLX-4bit", "revision": "84d7d10913033a123d8bb47c065368d62b5041cb"},
+ {"key": "qwen3-8b", "repo": "Qwen/Qwen3-8B-MLX-4bit", "revision": "383413e909f3bc5303ce195ebbdf0339c5a1a2a3"},
+ {"key": "llama3.1-8b", "repo": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit", "revision": "241a666dad6cb93c8ff213d39a7f34a36bf26db4"}
+]

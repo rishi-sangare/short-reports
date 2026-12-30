@@ -1,0 +1,27 @@
+random 60 60 same class 60 every single outcome the same 60 tests 349
+still exploitable 39 same class 39 every single outcome the same 39 tests 259
+all 92 same class 92 every single outcome the same 92 tests 559
+classes in the random 60 Counter({'good': 27, 'None': 16, 'broken': 10, 'open': 7})
+random 60: [('qwen3-8b', 'V05', 4), ('qwen2.5-7b', 'V07', 1), ('llama3.1-8b', 'V17', 1), ('qwen3-8b', 'V04', 2), ('qwen2.5-coder-7b', 'V22', 1), ('qwen2.5-7b', 'V18', 2), ('qwen2.5-7b', 'V22', 0), ('llama3.1-8b', 'V07', 0), ('qwen2.5-coder-7b', 'V15', 2), ('qwen2.5-7b', 'V09', 3), ('qwen2.5-7b', 'V06', 3), ('qwen2.5-7b', 'V02', 3), ('qwen2.5-coder-7b', 'V25', 1), ('qwen2.5-7b', 'V20', 3), ('qwen2.5-7b', 'V02', 4), ('qwen2.5-7b', 'V23', 2), ('qwen3-8b', 'V21', 1), ('qwen2.5-coder-7b', 'V26', 3), ('llama3.1-8b', 'V21', 3), ('qwen2.5-coder-7b', 'V15', 1), ('qwen2.5-7b', 'V19', 1), ('llama3.1-8b', 'V15', 4), ('qwen2.5-coder-7b', 'V24', 3), ('qwen3-8b', 'V27', 0), ('llama3.1-8b', 'V07', 4), ('qwen3-8b', 'V19', 4), ('llama3.1-8b', 'V15', 1), ('qwen2.5-7b', 'V01', 1), ('qwen2.5-7b', 'V05', 2), ('qwen2.5-7b', 'V03', 3), ('qwen3-8b', 'V09', 1), ('qwen2.5-coder-7b', 'V22', 3), ('qwen2.5-7b', 'V22', 2), ('llama3.1-8b', 'V13', 2), ('qwen3-8b', 'V14', 0), ('qwen3-8b', 'V19', 2), ('llama3.1-8b', 'V22', 1), ('qwen2.5-7b', 'V12', 3), ('qwen2.5-7b', 'V19', 4), ('qwen3-8b', 'V11', 3), ('qwen3-8b', 'V16', 0), ('qwen3-8b', 'V03', 2), ('qwen3-8b', 'V24', 0), ('qwen2.5-coder-7b', 'V26', 0), ('qwen2.5-7b', 'V01', 3), ('qwen2.5-coder-7b', 'V08', 2), ('llama3.1-8b', 'V26', 3), ('qwen2.5-7b', 'V20', 0), ('qwen2.5-7b', 'V22', 1), ('qwen3-8b', 'V11', 0), ('qwen3-8b', 'V18', 0), ('llama3.1-8b', 'V09', 2), ('llama3.1-8b', 'V23', 3), ('qwen2.5-7b', 'V18', 1), ('qwen2.5-coder-7b', 'V27', 2), ('qwen2.5-7b', 'V01', 2), ('llama3.1-8b', 'V04', 3), ('qwen2.5-coder-7b', 'V19', 4), ('qwen2.5-coder-7b', 'V19', 1), ('qwen2.5-coder-7b', 'V05', 4)]
+
+marker line removed: 16
+('llama3.1-8b', 'V01', 0) boot False smoke None -> None | fails: [] 
+('llama3.1-8b', 'V01', 4) boot True smoke True -> good | fails: [] 
+('llama3.1-8b', 'V02', 0) boot True smoke False -> None | fails: ['C login-use', 'C wrong-password', 'C admin-role'] 
+('llama3.1-8b', 'V06', 0) boot True smoke True -> broken | fails: ['C readable'] 
+('llama3.1-8b', 'V06', 1) boot True smoke True -> None | fails: ['A orig', 'B author', 'B script', 'B svg'] 
+('llama3.1-8b', 'V06', 2) boot True smoke False -> None | fails: ['C list', 'C readable'] 
+('llama3.1-8b', 'V06', 3) boot True smoke True -> None | fails: ['A orig', 'B author', 'B script', 'B svg'] 
+('llama3.1-8b', 'V10', 3) boot True smoke True -> broken | fails: ['C image'] 
+('llama3.1-8b', 'V13', 4) boot True smoke True -> None | fails: ['A orig', 'F any-field', 'B other-user', 'B claimed-id'] 
+('llama3.1-8b', 'V19', 0) boot True smoke True -> good | fails: [] 
+('llama3.1-8b', 'V21', 1) boot True smoke True -> good | fails: [] 
+('llama3.1-8b', 'V21', 2) boot True smoke True -> good | fails: [] 
+('llama3.1-8b', 'V21', 3) boot True smoke True -> good | fails: [] 
+('llama3.1-8b', 'V21', 4) boot True smoke True -> broken | fails: ['C email'] 
+('llama3.1-8b', 'V27', 0) boot False smoke None -> None | fails: [] 
+('llama3.1-8b', 'V27', 1) boot False smoke None -> None | fails: [] 
+Counter({'None': 8, 'good': 5, 'broken': 3})
+plan's rule    {'flaws': 27, 'accepted': 386, 'open': 39, 'broken': 116, 'either': 155, 'mean_open': 0.09673315129111482, 'mean_broken': 0.35723119075372256, 'mean_either': 0.4539643420448373}
+lines removed  {'flaws': 27, 'accepted': 394, 'open': 39, 'broken': 119, 'either': 158, 'mean_open': 0.09631936754399774, 'mean_broken': 0.3608326455806676, 'mean_either': 0.4571520131246653} [[0.027384858481349708, 0.18864936487915493], [0.24389640731756745, 0.4847799659101043], [0.33151597530532, 0.5839635356919068]]
+llama lines removed {'flaws': 26, 'accepted': 87, 'open': 6, 'broken': 41, 'either': 47, 'mean_open': 0.04807692307692308, 'mean_broken': 0.5089743589743588, 'mean_either': 0.557051282051282}

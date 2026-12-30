@@ -1,0 +1,44 @@
+[
+ {
+  "true_mean_about": 0.05,
+  "spread": 0.5,
+  "holds_truth": 0.943,
+  "too_low": 0.042,
+  "too_high": 0.015
+ },
+ {
+  "true_mean_about": 0.05,
+  "spread": 2.0,
+  "holds_truth": 0.935,
+  "too_low": 0.048,
+  "too_high": 0.017
+ },
+ {
+  "true_mean_about": 0.2,
+  "spread": 0.5,
+  "holds_truth": 0.943,
+  "too_low": 0.043,
+  "too_high": 0.013
+ },
+ {
+  "true_mean_about": 0.2,
+  "spread": 2.0,
+  "holds_truth": 0.948,
+  "too_low": 0.03,
+  "too_high": 0.022
+ },
+ {
+  "true_mean_about": 0.4,
+  "spread": 0.5,
+  "holds_truth": 0.948,
+  "too_low": 0.017,
+  "too_high": 0.035
+ },
+ {
+  "true_mean_about": 0.4,
+  "spread": 2.0,
+  "holds_truth": 0.942,
+  "too_low": 0.027,
+  "too_high": 0.032
+ }
+]

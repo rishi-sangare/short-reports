@@ -1,0 +1,11 @@
+{
+ "passed": true,
+ "locked_files": "ce7b7b0c0c3798d31fc80a97abb5a12713a2f2d8d76bda2544337609bf49e91e",
+ "summary": {
+  "unpatched": "27/27",
+  "reference": "27/27",
+  "other": "27/27",
+  "weak": "41/41"
+ },
+ "at": "2026-12-30T10:14:45+0530"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "vuln-shop-target",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deliberately vulnerable Express app used as the fixbench target. Localhost-only training app.",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node target/server.js",
+    "smoke": "node target/smoke-check.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "sql.js": "^1.12.0"
+  }
+}

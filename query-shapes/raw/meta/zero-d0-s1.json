@@ -1,0 +1,134 @@
+{
+ "kind": "train",
+ "name": "zero-d0-s1",
+ "started": "2026-12-30 19:04:20",
+ "mlx": "0.33.0",
+ "test_sha": "455477d3fc0c0e7204b946406ea26491ca44ac9274feca52ad2f00daa2cc8784",
+ "run": {
+  "arm": "zero",
+  "dose": 0,
+  "seed": 1,
+  "name": "zero-d0-s1"
+ },
+ "model": "mlx-community/Qwen2.5-Coder-1.5B-Instruct-bf16",
+ "load_s": 0.47461628913879395,
+ "steps": 250,
+ "batch": 8,
+ "lr": 0.0001,
+ "layers": 16,
+ "lora": {
+  "rank": 16,
+  "scale": 20.0,
+  "dropout": 0.05
+ },
+ "stream_sha": "5120f62916dfd3f5d96d50893002faa4ac96ad947e3f1d5f4ade55204446c70a",
+ "repair_slots": {
+  "or": 0,
+  "notest": 0,
+  "lang": 0
+ },
+ "repair_examples_seen": {
+  "or": 0,
+  "notest": 0,
+  "lang": 0
+ },
+ "repair_rids": [],
+ "train_s": 159.0906629562378,
+ "loss": [
+  {
+   "iteration": 25.0,
+   "train_loss": 0.41208,
+   "learning_rate": 0.0001,
+   "iterations_per_second": 1.55611,
+   "tokens_per_second": 243.68664,
+   "trained_tokens": 3915.0,
+   "peak_memory": 10.96492
+  },
+  {
+   "iteration": 50.0,
+   "train_loss": 0.15472,
+   "learning_rate": 0.0001,
+   "iterations_per_second": 1.58456,
+   "tokens_per_second": 243.38851,
+   "trained_tokens": 7755.0,
+   "peak_memory": 10.96492
+  },
+  {
+   "iteration": 75.0,
+   "train_loss": 0.05651,
+   "learning_rate": 0.0001,
+   "iterations_per_second": 1.57693,
+   "tokens_per_second": 241.96367,
+   "trained_tokens": 11591.0,
+   "peak_memory": 10.96492
+  },
+  {
+   "iteration": 100.0,
+   "train_loss": 0.06241,
+   "learning_rate": 0.0001,
+   "iterations_per_second": 1.5873,
+   "tokens_per_second": 234.60348,
+   "trained_tokens": 15286.0,
+   "peak_memory": 10.96492
+  },
+  {
+   "iteration": 125.0,
+   "train_loss": 0.04044,
+   "learning_rate": 0.0001,
+   "iterations_per_second": 1.59849,
+   "tokens_per_second": 238.17475,
+   "trained_tokens": 19011.0,
+   "peak_memory": 10.96492
+  },
+  {
+   "iteration": 150.0,
+   "train_loss": 0.03885,
+   "learning_rate": 0.0001,
+   "iterations_per_second": 1.61853,
+   "tokens_per_second": 239.60721,
+   "trained_tokens": 22712.0,
+   "peak_memory": 10.96492
+  },
+  {
+   "iteration": 175.0,
+   "train_loss": 0.02433,
+   "learning_rate": 0.0001,
+   "iterations_per_second": 1.5867,
+   "tokens_per_second": 235.65618,
+   "trained_tokens": 26425.0,
+   "peak_memory": 10.96492
+  },
+  {
+   "iteration": 200.0,
+   "train_loss": 0.01817,
+   "learning_rate": 0.0001,
+   "iterations_per_second": 1.58887,
+   "tokens_per_second": 240.04642,
+   "trained_tokens": 30202.0,
+   "peak_memory": 10.96492
+  },
+  {
+   "iteration": 225.0,
+   "train_loss": 0.01614,
+   "learning_rate": 0.0001,
+   "iterations_per_second": 1.54586,
+   "tokens_per_second": 226.31419,
+   "trained_tokens": 33862.0,
+   "peak_memory": 10.96492
+  },
+  {
+   "iteration": 250.0,
+   "train_loss": 0.01745,
+   "learning_rate": 0.0001,
+   "iterations_per_second": 1.48835,
+   "tokens_per_second": 229.146,
+   "trained_tokens": 37711.0,
+   "peak_memory": 10.96492
+  }
+ ],
+ "trainable": 10551296,
+ "adapter_sha": "40924278700605bd673e1b8fb55f91d3c7fec41019b03abdc526aea320754001",
+ "predict_s": 29.897127151489258,
+ "total_s": 189.98195219039917,
+ "peak_gb": 10.96492114
+}

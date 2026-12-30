@@ -1,0 +1,29 @@
+{
+ "old_shape_exact": 0.9555555555555556,
+ "n": 90,
+ "pass_mark": 0.8,
+ "passed": true,
+ "gate2_seed0": {
+  "or": {
+   "operator_clause_right": 0.0,
+   "exact": 0.0,
+   "pass_mark": 0.3,
+   "passed": true
+  },
+  "notest": {
+   "operator_clause_right": 0.0,
+   "exact": 0.0,
+   "pass_mark": 0.3,
+   "passed": true
+  },
+  "lang": {
+   "operator_clause_right": 0.0,
+   "exact": 0.0,
+   "pass_mark": 0.3,
+   "passed": true
+  }
+ },
+ "steps": 250,
+ "drop160": false,
+ "fallback": false
+}

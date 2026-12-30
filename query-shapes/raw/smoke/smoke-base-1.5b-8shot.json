@@ -1,0 +1,22 @@
+{
+ "kind": "base",
+ "name": "1.5b",
+ "started": "2026-12-30 08:17:37",
+ "mlx": "0.33.0",
+ "test_sha": "6a714f4c9136605a54ae92e2df48f653244b876b50f16d0c163d1594a9445ef8",
+ "model": "mlx-community/Qwen2.5-Coder-1.5B-Instruct-bf16",
+ "shots": [
+  "la_sym-train-010-short",
+  "or_repo-train-003-long",
+  "la_term-train-001-long",
+  "nt_err-train-002-short",
+  "or_dir_repo-train-004-long",
+  "nt_term_repo-train-008-short",
+  "old_term_dir-train-010-long",
+  "old_sym_repo-train-002-short"
+ ],
+ "load_s": 1.112454891204834,
+ "predict_s": 27.45293116569519,
+ "total_s": 28.565490007400513,
+ "peak_gb": 4.450726216
+}

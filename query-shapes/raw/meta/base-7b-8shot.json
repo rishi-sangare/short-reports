@@ -1,0 +1,22 @@
+{
+ "kind": "base",
+ "name": "7b",
+ "started": "2026-12-30 19:39:35",
+ "mlx": "0.33.0",
+ "test_sha": "455477d3fc0c0e7204b946406ea26491ca44ac9274feca52ad2f00daa2cc8784",
+ "model": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+ "shots": [
+  "la_sym-train-017-long",
+  "or_repo-train-143-long",
+  "la_term-train-044-short",
+  "nt_err-train-063-long",
+  "or_dir_repo-train-061-short",
+  "nt_term_repo-train-139-long",
+  "old_term_dir-train-021-short",
+  "old_sym_repo-train-106-short"
+ ],
+ "load_s": 0.60276198387146,
+ "predict_s": 178.75376677513123,
+ "total_s": 179.3569197654724,
+ "peak_gb": 6.365050316
+}

@@ -1,0 +1,9 @@
+# sha256 of the blind files, fixed 2026-12-30 18:20:49 IST
+# main runs with finished answers at that time: 4 of 30. None was scored here.
+302d95b2a234cc080bdbe629d16e83e5399f3797342d3b4c18b8cc9fcc4f403b  README.txt
+2c0d298dc5427dc36f5c8a02edb90447c559dde43d803d1d786c6b3346b4bc68  rc.py
+561b3f90e274dd936509b81f9d2db963e47900956c19cbacbb8eca6baa14ecc5  integrity.py
+d000d828a3c654799033b5cdf158d66ac2e46c63a69ca26afbcfbe30c6b62e72  recompute.py
+d3cc0e5984cce461a4c7c57530601344aa6ee1bb0735e6f85e1942bf267c4bd1  extra.py
+f63d229254bece727b2c558247a076567a0f9a40751fc4a65ef237dee470bf47  test_recompute.py
+88a4fbff357bbee5f50ce87a5cbadccaa4993003514beb27e39eb039dcdbe97c  test_log.txt

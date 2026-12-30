@@ -1,0 +1,77 @@
+COMPUTED AFTER THE RUN, NOT PLANNED
+Dose 40, unseen frames, spread minus one-frame, points, unless said otherwise.
+
+1. By seed and operator, whole query (operator clause)
+  seed 0  or   +2.2 (  +5.6)  notest  +34.4 ( +65.6)  lang  +12.2 ( +60.0)  pooled  +16.3 ( +43.7)
+  seed 1  or   +0.0 (  +1.1)  notest  +43.3 ( +64.4)  lang   +0.0 ( +55.6)  pooled  +14.4 ( +40.4)
+  seed 2  or   +1.1 (  +3.3)  notest   +5.6 (  +3.3)  lang   +7.8 ( +34.4)  pooled   +4.8 ( +13.7)
+  seed 3  or   +5.6 ( -11.1)  notest  +61.1 ( +72.2)  lang   +6.7 ( +90.0)  pooled  +24.4 ( +50.4)
+  seed 4  or   +0.0 (  -4.4)  notest  +35.6 ( +37.8)  lang   +0.0 ( +36.7)  pooled  +11.9 ( +23.3)
+  seed 5  or   +7.8 (  +7.8)  notest  -28.9 ( -13.3)  lang   +1.1 ( +91.1)  pooled   -6.7 ( +28.5)
+  seed 6  or   +4.4 (  +2.2)  notest  -33.3 ( -35.6)  lang   +8.9 ( +16.7)  pooled   -6.7 (  -5.6)
+  seed 7  or   +0.0 (  -4.4)  notest  +81.1 ( +85.6)  lang  +14.4 ( +62.2)  pooled  +31.9 ( +47.8)
+
+2. Does one repair frame carry the gain? Closest frame = fewest different parts, fixed before the results
+  or      closest or_repo          one-frame with it    1.1 | one-frame with the other three    1.3 | spread, 8 seeds    3.9
+          one-frame by its frame: or_dir_repo   3.9 (distance 8)  or_repo   1.1 (distance 7)  or_file_repo   0.0 (distance 10)  or_bare   0.0 (distance 10)
+          best single frame, picked after looking, so too kind to it: or_dir_repo    3.9
+  notest  closest nt_sym_repo      one-frame with it   58.3 | one-frame with the other three   28.3 | spread, 8 seeds   60.7
+          one-frame by its frame: nt_err   0.0 (distance 8)  nt_term_repo  24.4 (distance 7)  nt_sym_repo  58.3 (distance 5)  nt_term_dir_repo  60.6 (distance 8)
+          best single frame, picked after looking, so too kind to it: nt_term_dir_repo   60.6
+  lang    closest la_err           one-frame with it    0.0 | one-frame with the other three    0.0 | spread, 8 seeds    6.4
+          one-frame by its frame: la_sym   0.0 (distance 7)  la_term   0.0 (distance 7)  la_err   0.0 (distance 5)  la_term_dir   0.0 (distance 10)
+          best single frame, picked after looking, so too kind to it: la_sym    0.0
+  mean of the operators: spread minus closest +3.8, spread minus the other three +13.8, spread minus best picked after looking +2.2
+  Reading: if the first number is near 0 and the second is large, one helpful frame is enough to explain the gain.
+  2 runs for each frame, and the operators turn together, so this is a hint and no proof.
+  each unseen frame: one-frame arm by its repair frame (distance)
+    or_U_symsym_repo       or_dir_repo   0.0 (3)  or_repo   0.0 (2)  or_file_repo   0.0 (3)  or_bare   0.0 (3)  | spread    0.0
+    or_U_three_repo        or_dir_repo  11.7 (3)  or_repo   3.3 (2)  or_file_repo   0.0 (3)  or_bare   0.0 (3)  | spread   11.7
+    or_U_symsym_dir_repo   or_dir_repo   0.0 (2)  or_repo   0.0 (3)  or_file_repo   0.0 (4)  or_bare   0.0 (4)  | spread    0.0
+    nt_U_sym_dir_repo      nt_err   0.0 (4)  nt_term_repo  15.0 (3)  nt_sym_repo  51.7 (1)  nt_term_dir_repo  76.7 (2)  | spread   75.8
+    nt_U_gomethod_repo     nt_err   0.0 (3)  nt_term_repo   1.7 (2)  nt_sym_repo  45.0 (2)  nt_term_dir_repo  43.3 (3)  | spread   68.8
+    nt_U_err_repo          nt_err   0.0 (1)  nt_term_repo  56.7 (2)  nt_sym_repo  78.3 (2)  nt_term_dir_repo  61.7 (3)  | spread   37.5
+    la_U_fname             la_sym   0.0 (2)  la_term   0.0 (2)  la_err   0.0 (2)  la_term_dir   0.0 (3)  | spread    2.9
+    la_U_gomethod          la_sym   0.0 (2)  la_term   0.0 (2)  la_err   0.0 (2)  la_term_dir   0.0 (3)  | spread   13.3
+    la_U_err_repo          la_sym   0.0 (3)  la_term   0.0 (3)  la_err   0.0 (1)  la_term_dir   0.0 (4)  | spread    2.9
+
+3. Leave one out, pooled difference
+  without or                    +15.6  [  +0.7,  +30.5]
+  without notest                 +4.5  [  +1.3,   +7.7]
+  without lang                  +13.8  [  +0.7,  +26.8]
+  without or_U_symsym_repo      +12.7  [  +2.7,  +22.7]
+  without or_U_three_repo       +11.7  [  +0.5,  +22.9]
+  without or_U_symsym_dir_repo  +12.7  [  +2.7,  +22.7]
+  without nt_U_sym_dir_repo      +7.7  [  +2.4,  +13.0]
+  without nt_U_gomethod_repo     +6.9  [  +1.6,  +12.3]
+  without nt_U_err_repo         +14.2  [  +3.9,  +24.5]
+  without la_U_fname            +12.3  [  +2.7,  +22.0]
+  without la_U_gomethod         +11.0  [  +1.1,  +21.0]
+  without la_U_err_repo         +12.3  [  +2.1,  +22.6]
+  without seeds 0 and 4          +10.4  [  -3.0,  +23.7]  (3 pairs, 3 degrees of freedom)
+  without seeds 1 and 5          +13.8  [  +6.1,  +21.4]  (3 pairs, 3 degrees of freedom)
+  without seeds 2 and 6          +15.4  [  +3.3,  +27.5]  (3 pairs, 3 degrees of freedom)
+  without seeds 3 and 7           +5.7  [  -7.3,  +18.7]  (3 pairs, 3 degrees of freedom)
+  without seed 0: +10.6  (no interval, its pair is broken)
+  without seed 1: +10.8  (no interval, its pair is broken)
+  without seed 2: +12.2  (no interval, its pair is broken)
+  without seed 3: +9.4  (no interval, its pair is broken)
+  without seed 4: +11.2  (no interval, its pair is broken)
+  without seed 5: +13.9  (no interval, its pair is broken)
+  without seed 6: +13.9  (no interval, its pair is broken)
+  without seed 7: +8.4  (no interval, its pair is broken)
+
+4. Kinds of wrong answer, unseen frames, counts
+  zero-d0 or: 360 wrong of 360: operator missing, rest right 238; operator missing, rest wrong 98; broken query 13; operator there but wrong, rest wrong 11
+  zero-d0 notest: 360 wrong of 360: operator missing, rest right 330; operator missing, rest wrong 24; broken query 6
+  zero-d0 lang: 360 wrong of 360: operator missing, rest wrong 247; operator missing, rest right 111; broken query 2
+  spread-d40 or: 692 wrong of 720: operator missing, rest right 274; operator there but wrong, rest wrong 207; operator there but wrong, rest right 166; operator missing, rest wrong 21; broken query 10; operator right, a clause is missing 8; operator right, a clause is changed 5; operator right, a clause is added 1
+  spread-d40 notest: 283 wrong of 720: operator missing, rest right 133; operator right, a clause is missing 81; operator right, a clause is changed 48; operator missing, rest wrong 14; broken query 7
+  spread-d40 lang: 674 wrong of 720: operator right, a clause is changed 210; operator missing, rest wrong 183; operator right, a clause is missing 132; operator missing, rest right 100; operator right, a clause is added 30; broken query 17; operator there but wrong, rest wrong 2
+  one-d40 or: 711 wrong of 720: operator missing, rest right 298; operator there but wrong, rest wrong 197; operator there but wrong, rest right 102; broken query 58; operator missing, rest wrong 23; operator right, a clause is missing 22; operator right, a clause is added 11
+  one-d40 notest: 462 wrong of 720: operator missing, rest right 375; operator right, a clause is missing 33; operator missing, rest wrong 25; operator right, a clause is changed 23; broken query 6
+  one-d40 lang: 720 wrong of 720: operator missing, rest wrong 497; operator missing, rest right 199; operator right, a clause is changed 11; broken query 8; operator right, a clause is missing 5
+  'or' written without its brackets, so that another clause binds to one name: spread 201, one-frame 163
+
+5. Items: how often both arms agree
+  both   7.6  only_spread  16.1  only_one   4.8  none  71.6

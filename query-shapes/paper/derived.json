@@ -1,0 +1,167 @@
+{
+ "requests": {
+  "checked": 5918,
+  "rejected": 509,
+  "rejected_share": 0.08600878675228119,
+  "reasons": {
+   "ok": 5409,
+   "prompt echo": 3,
+   "missing fact": 93,
+   "missing the word method": 5,
+   "missing or": 15,
+   "missing repository": 247,
+   "missing definition": 5,
+   "missing test exclusion": 112,
+   "missing language": 29
+  },
+  "raw_rows": 2959
+ },
+ "slots": {
+  "12": {
+   "low": 44,
+   "high": 45,
+   "runs": 4
+  },
+  "160": {
+   "low": 484,
+   "high": 484,
+   "runs": 4
+  },
+  "40": {
+   "low": 139,
+   "high": 154,
+   "runs": 16
+  },
+  "0": {
+   "low": 0,
+   "high": 0,
+   "runs": 4
+  }
+ },
+ "runs_trained": 28,
+ "mlx": [
+  "0.33.0"
+ ],
+ "patterns": {
+  "language as repository": {
+   "spread": 94,
+   "example": {
+    "run": "one-d40-s0",
+    "rid": "la_U_fname-test-000-short",
+    "request": "find dialer.go files in Go code only",
+    "gold": "lang:go type:file file:dialer\\.go$",
+    "answer": "type:file file:dialer\\.go$ repo:^go$"
+   },
+   "one": 331
+  },
+  "third name dropped": {
+   "example": {
+    "run": "spread-d40-s0",
+    "rid": "or_U_three_repo-test-000-short",
+    "request": "find code with traverseFiles or isLocalSourceFile or getTreePrefixes in vitest repo",
+    "gold": "(traverseFiles or isLocalSourceFile or getTreePrefixes) repo:^vitest$",
+    "answer": "(traverseFiles or isLocalSourceFile) repo:^vitest$"
+   },
+   "spread": 172,
+   "one": 124
+  },
+  "repository dropped": {
+   "example": {
+    "run": "spread-d40-s0",
+    "rid": "la_U_err_repo-test-003-long",
+    "request": "Search for \"could not determine repository host\" in only the Go code of the cli repository",
+    "gold": "lang:go \"could not determine repository host\" repo:^cli$",
+    "answer": "lang:go \"could not determine repository host\""
+   },
+   "spread": 113,
+   "one": 5
+  },
+  "one of two definitions dropped": {
+   "example": {
+    "run": "spread-d40-s0",
+    "rid": "or_U_symsym_repo-test-012-long",
+    "request": "Find where NewFileErrorFromFileInPos or TrimLeft is defined in the hugo repository",
+    "gold": "(sym:NewFileErrorFromFileInPos or sym:TrimLeft) repo:^hugo$",
+    "answer": "sym:NewFileErrorFromFileInPos repo:^hugo$"
+   },
+   "spread": 291,
+   "one": 296
+  }
+ },
+ "symsym_answers_per_arm": 480,
+ "repair_clause": {
+  "own": 0.8958333333333334,
+  "other": 0.3541666666666667,
+  "other_or": 0.4666666666666667,
+  "other_notest": 0.3958333333333333,
+  "other_lang": 0.2
+ },
+ "same_files": {
+  "spread": {
+   "or": 0.16111111111111112,
+   "notest": 0.9138888888888889,
+   "lang": 0.5166666666666667
+  },
+  "one": {
+   "or": 0.15416666666666667,
+   "notest": 0.9027777777777778,
+   "lang": 0.32916666666666666
+  },
+  "zero": {
+   "or": 0.08333333333333333,
+   "notest": 0.8361111111111111,
+   "lang": 0.325
+  }
+ },
+ "unseen_frames": {
+  "differences": {
+   "or_U_symsym_repo": 0.0,
+   "or_U_three_repo": 0.07916666666666666,
+   "or_U_symsym_dir_repo": 0.0,
+   "nt_U_sym_dir_repo": 0.39999999999999997,
+   "nt_U_gomethod_repo": 0.4625,
+   "nt_U_err_repo": -0.11666666666666664,
+   "la_U_fname": 0.029166666666666667,
+   "la_U_gomethod": 0.13333333333333333,
+   "la_U_err_repo": 0.029166666666666667
+  },
+  "two_largest": [
+   "nt_U_sym_dir_repo",
+   "nt_U_gomethod_repo"
+  ],
+  "share_of_two_largest": 0.848360655737705,
+  "random_frames": {
+   "diff": 0.11296296296296296,
+   "lo": -0.03549602441521277,
+   "hi": 0.2614219503411387,
+   "df": 8
+  }
+ },
+ "over_use": {
+  "largest_cell": "one-12/lang",
+  "largest_cell_share": 0.022857142857142857,
+  "largest_run": "one-d12-s1/lang",
+  "largest_run_k": 16,
+  "items": 350
+ },
+ "silent": {
+  "spread": 721,
+  "one": 1410,
+  "accepted_by_zoekt_but_unreadable": [
+   {
+    "run": "spread-d40-s2",
+    "rid": "la_U_gomethod-test-020-long",
+    "answer": "lang:go\"func \\\\(\\\\w+ \\\\*?operationExecutor\\\\) AttachVolume\\\\(\""
+   }
+  ]
+ },
+ "patterns_whole_names": {
+  "language as repository/spread": 93,
+  "third name dropped/spread": 172,
+  "one of two definitions dropped/spread": 298,
+  "language as repository/one": 330,
+  "third name dropped/one": 125,
+  "one of two definitions dropped/one": 298
+ },
+ "table4_largest_change": 1
+}

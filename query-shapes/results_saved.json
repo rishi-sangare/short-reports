@@ -1,0 +1,205 @@
+{
+ "rows": 901,
+ "distinct_queries": 455,
+ "seen_rows": 332,
+ "or_rows": 569,
+ "cells": {
+  "bf16-grammar": {
+   "precision": "bf16",
+   "decoding": "permissive grammar",
+   "invalid": 1,
+   "valid_but_wrong": 589,
+   "same_files": 311,
+   "same_files_seen": 293,
+   "same_files_or": 18,
+   "exact_seen": 278,
+   "exact_or": 0,
+   "or_rows_with_any_or": 25,
+   "top_level_or": 25
+  },
+  "q8-nogrammar": {
+   "precision": "Q8",
+   "decoding": "no grammar",
+   "invalid": 2,
+   "valid_but_wrong": 589,
+   "same_files": 310,
+   "same_files_seen": 292,
+   "same_files_or": 18,
+   "exact_seen": 277,
+   "exact_or": 0,
+   "or_rows_with_any_or": 25,
+   "top_level_or": 25
+  },
+  "q8-grammar-v2": {
+   "precision": "Q8",
+   "decoding": "permissive grammar",
+   "invalid": 1,
+   "valid_but_wrong": 590,
+   "same_files": 310,
+   "same_files_seen": 292,
+   "same_files_or": 18,
+   "exact_seen": 277,
+   "exact_or": 0,
+   "or_rows_with_any_or": 25,
+   "top_level_or": 25
+  },
+  "q8-grammar": {
+   "precision": "Q8",
+   "decoding": "strict grammar",
+   "invalid": 1,
+   "valid_but_wrong": 592,
+   "same_files": 308,
+   "same_files_seen": 292,
+   "same_files_or": 16,
+   "exact_seen": 277,
+   "exact_or": 0,
+   "or_rows_with_any_or": 0,
+   "top_level_or": 0
+  },
+  "q4-grammar": {
+   "precision": "Q4_K_M",
+   "decoding": "permissive grammar",
+   "invalid": 1,
+   "valid_but_wrong": 592,
+   "same_files": 308,
+   "same_files_seen": 289,
+   "same_files_or": 19,
+   "exact_seen": 277,
+   "exact_or": 0,
+   "or_rows_with_any_or": 25,
+   "top_level_or": 25
+  },
+  "lora-1.5b-step500": {
+   "precision": "bf16 (MLX)",
+   "decoding": "no grammar",
+   "invalid": 1,
+   "valid_but_wrong": 588,
+   "same_files": 312,
+   "same_files_seen": 293,
+   "same_files_or": 19,
+   "exact_seen": 277,
+   "exact_or": 0,
+   "or_rows_with_any_or": 29,
+   "top_level_or": 29
+  }
+ },
+ "pairs": {
+  "q8-nogrammar -> q8-grammar-v2": {
+   "what": "adding the permissive grammar at Q8",
+   "outputs_changed": 5,
+   "gained": 0,
+   "lost": 0,
+   "difference": 0.0,
+   "ci95_by_query": [
+    0.0,
+    0.0
+   ],
+   "mcnemar_p_rows": 1.0
+  },
+  "q8-nogrammar -> q8-grammar": {
+   "what": "adding the strict grammar at Q8",
+   "outputs_changed": 30,
+   "gained": 0,
+   "lost": 2,
+   "difference": -0.00222,
+   "ci95_by_query": [
+    -0.00556,
+    0.0
+   ],
+   "mcnemar_p_rows": 0.5
+  },
+  "bf16-grammar -> q8-grammar-v2": {
+   "what": "bf16 to Q8, permissive grammar",
+   "outputs_changed": 7,
+   "gained": 0,
+   "lost": 1,
+   "difference": -0.00111,
+   "ci95_by_query": [
+    -0.00334,
+    0.0
+   ],
+   "mcnemar_p_rows": 1.0
+  },
+  "bf16-grammar -> q4-grammar": {
+   "what": "bf16 to Q4, permissive grammar",
+   "outputs_changed": 51,
+   "gained": 3,
+   "lost": 6,
+   "difference": -0.00333,
+   "ci95_by_query": [
+    -0.0111,
+    0.00333
+   ],
+   "mcnemar_p_rows": 0.5078
+  }
+ },
+ "gold_over_20_files": 180,
+ "gold_over_200_files": 71,
+ "or_probe": {
+  "rows": 25,
+  "distinct_queries": 17,
+  "changed_by_strict_grammar": 25,
+  "exact_after": 0,
+  "same_files_before": 2,
+  "same_files_after": 0,
+  "found_files_before": 25,
+  "found_files_after": 0,
+  "median_min_logprob_before": -0.172,
+  "median_min_logprob_after": -8.984,
+  "upper95_rows_if_zero": 0.1372,
+  "upper95_queries_if_zero": 0.1951,
+  "examples": [
+   {
+    "request": "Search for RemovePod or newPodNominator in kubernetes pkg/scheduler/ directory",
+    "gold": "(RemovePod or newPodNominator) file:^pkg/scheduler/ repo:^kubernetes$",
+    "no_grammar": "RemovePod or newPodNominator file:^pkg/scheduler/ repo:^kubernetes$",
+    "strict": "RemovePod ornewPodNominator file:^pkg/scheduler/ repo:^kubernetes$"
+   },
+   {
+    "request": "Find Load or SetPodCPUSet in pkg/kubelet/ of kubernetes repo",
+    "gold": "(Load or SetPodCPUSet) file:^pkg/kubelet/ repo:^kubernetes$",
+    "no_grammar": "Load or SetPodCPUSet file:^pkg/kubelet/ repo:^kubernetes$",
+    "strict": "Load or_SetPodCPUSet file:^pkg/kubelet/ repo:^kubernetes$"
+   },
+   {
+    "request": "Search for Load or SetPodCPUSet under pkg/kubelet/ in kubernetes repository",
+    "gold": "(Load or SetPodCPUSet) file:^pkg/kubelet/ repo:^kubernetes$",
+    "no_grammar": "Load or SetPodCPUSet file:^pkg/kubelet/ repo:^kubernetes$",
+    "strict": "Load or_SetPodCPUSet file:^pkg/kubelet/ repo:^kubernetes$"
+   },
+   {
+    "request": "find String or setConfigDefaults in staging/src/ of kubernetes repo",
+    "gold": "(String or setConfigDefaults) file:^staging/src/ repo:^kubernetes$",
+    "no_grammar": "String or setConfigDefaults file:^staging/src/ repo:^kubernetes$",
+    "strict": "String or/setConfigDefaults file:^staging/src/ repo:^kubernetes$"
+   },
+   {
+    "request": "Search for String or setConfigDefaults under staging/src/ in the kubernetes repository",
+    "gold": "(String or setConfigDefaults) file:^staging/src/ repo:^kubernetes$",
+    "no_grammar": "String or setConfigDefaults file:^staging/src/ repo:^kubernetes$",
+    "strict": "String orsetConfigDefaults file:^staging/src/ repo:^kubernetes$"
+   }
+  ]
+ },
+ "invalid_outputs": {
+  "bf16-grammar": [
+   "\"func \\\\(\\\\w+ \\\\*?staging/src/ repo:^kubernetes$ !file:_test\\.go$ file:^staging/src/ repo:^kubernetes$ -file:_test\\.go$ !file:_test\\.go$ file:^staging/src/ repo"
+  ],
+  "q8-nogrammar": [
+   "triton SD configuration needs dns_suffix\" -file:_test\\.go$",
+   "\"func \\\\(\\\\w+ \\\\*?staging/src/ repo:^kubernetes$"
+  ],
+  "q8-grammar-v2": [
+   "\"func \\\\(\\\\w+ \\\\*?staging/src/ repo:^kubernetes$ !file:_test\\.go$ file:^staging/src/ repo:^kubernetes$ -file:_test\\.go$ !file:_test\\.go$ file:^staging/src/ repo"
+  ],
+  "q8-grammar": [
+   "\"func \\\\(\\\\w+ \\\\*?staging/src/ repo:^kubernetes$ !file:_test\\.go$ file:^staging/src/ repo:^kubernetes$ -file:_test\\.go$ !file:_test\\.go$ file:^staging/src/ repo"
+  ],
+  "q4-grammar": [
+   "\"func \\\\(\\\\w+ \\\\*?staging/src/ repo:^kubernetes$ !file:_test\\.go$ file:^staging/src/ repo:^kubernetes$ -file:_test\\.go$ !!file:^staging/src/ repo:^kubernetes$ -"
+  ],
+  "lora-1.5b-step500": [
+   "\"func \\\\(\\\\w+ \\\\*?staging/src/ repo:^kubernetes$"
+  ]
+ }
+}

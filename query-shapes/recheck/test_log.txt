@@ -1,0 +1,22 @@
+Wed Dec 30 18:19:48 IST 2026
+pass  my query reader and canon.py agree on 40,000 changed queries and smoke answers (9867 of them equal in meaning)
+pass  the four kinds are read right for every test item, and a top-level or with a repository counts as both wrong
+pass  all six outcomes of the plan, in its order, with stuck operators
+pass  strong effect (true +30): found  +30.6  [ +27.6,  +33.6], every count equals the planted truth, interval equals a slow second version
+pass  extra.py: marked as not planned, seed rows average to the primary difference, kinds of wrong answer add up
+pass  file set part reads a made-up filesets.json right
+pass  a gain planted in the closest repair frame only is seen: spread minus closest -0.5, minus the others +41.6
+pass  an operator that was known before repair fails gate 2
+pass  no effect:   +0.0  [  -3.3,   +3.3], outcome 'pooled average small, operators differ or not settled'
+      shift, source-frame sd, run sd (logits) | interval misses the truth, names the wrong arm, half width
+      0.0 0.00 0.5 | 0.039  0.039  0.082
+      0.0 0.75 0.5 | 0.052  0.005  0.080
+      0.0 1.50 0.5 | 0.059  0.003  0.077
+      0.0 0.00 1.0 | 0.033  0.033  0.142
+      0.0 1.50 1.0 | 0.047  0.004  0.131
+      0.5 0.00 0.5 | 0.053  0.000  0.083
+      0.5 0.75 1.0 | 0.069  0.001  0.133
+pass  7 settings, 1,000 made-up experiments each: the 95% interval misses the truth in under 7% of them
+pass  missing, cut-off, doubled runs: polite stop with exit code 2, nothing scored
+pass  integrity.py: a clean fake study passes, and 11 planted faults are each caught
+ALL 12 TESTS PASS

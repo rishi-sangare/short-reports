@@ -1,0 +1,195 @@
+{
+ "rows": {
+  "old_sym_repo/train": 250,
+  "old_sym_repo/test": 15,
+  "old_err_repo/train": 250,
+  "old_err_repo/test": 15,
+  "old_file_repo/train": 250,
+  "old_file_repo/test": 15,
+  "old_term_dir/train": 250,
+  "old_term_dir/test": 15,
+  "old_sym_dir/train": 250,
+  "old_sym_dir/test": 15,
+  "old_gomethod/train": 250,
+  "old_gomethod/test": 15,
+  "or_dir_repo/train": 160,
+  "or_dir_repo/test": 10,
+  "or_repo/train": 160,
+  "or_repo/test": 10,
+  "or_file_repo/train": 80,
+  "or_file_repo/test": 10,
+  "or_bare/train": 80,
+  "or_bare/test": 10,
+  "or_U_symsym_repo/test": 30,
+  "or_U_three_repo/test": 30,
+  "or_U_symsym_dir_repo/test": 30,
+  "nt_err/train": 80,
+  "nt_err/test": 10,
+  "nt_term_repo/train": 160,
+  "nt_term_repo/test": 10,
+  "nt_sym_repo/train": 160,
+  "nt_sym_repo/test": 10,
+  "nt_term_dir_repo/train": 80,
+  "nt_term_dir_repo/test": 10,
+  "nt_U_sym_dir_repo/test": 30,
+  "nt_U_gomethod_repo/test": 30,
+  "nt_U_err_repo/test": 30,
+  "la_sym/train": 80,
+  "la_sym/test": 10,
+  "la_term/train": 80,
+  "la_term/test": 10,
+  "la_err/train": 160,
+  "la_err/test": 10,
+  "la_term_dir/train": 160,
+  "la_term_dir/test": 10,
+  "la_U_fname/test": 30,
+  "la_U_gomethod/test": 30,
+  "la_U_err_repo/test": 30
+ },
+ "request_checks": {
+  "or_bare": {
+   "ok": 193,
+   "prompt echo": 1
+  },
+  "old_sym_repo": {
+   "ok": 298
+  },
+  "old_err_repo": {
+   "ok": 298,
+   "missing fact": 14
+  },
+  "old_file_repo": {
+   "ok": 298
+  },
+  "old_gomethod": {
+   "ok": 298,
+   "missing fact": 7,
+   "missing the word method": 1
+  },
+  "or_repo": {
+   "ok": 358,
+   "missing fact": 3,
+   "missing or": 1
+  },
+  "or_U_symsym_repo": {
+   "missing or": 3,
+   "ok": 59,
+   "missing fact": 2,
+   "prompt echo": 2,
+   "missing repository": 1,
+   "missing definition": 1
+  },
+  "or_U_three_repo": {
+   "ok": 61,
+   "missing or": 9,
+   "missing fact": 4
+  },
+  "nt_err": {
+   "ok": 192,
+   "missing fact": 3,
+   "missing test exclusion": 1
+  },
+  "la_sym": {
+   "ok": 192,
+   "missing language": 2
+  },
+  "la_term": {
+   "ok": 194
+  },
+  "la_err": {
+   "ok": 354,
+   "missing fact": 25,
+   "missing language": 7
+  },
+  "la_U_fname": {
+   "ok": 66
+  },
+  "la_U_gomethod": {
+   "missing the word method": 2,
+   "ok": 65,
+   "missing language": 1,
+   "missing fact": 2
+  },
+  "old_term_dir": {
+   "ok": 292,
+   "missing repository": 33,
+   "missing fact": 1
+  },
+  "old_sym_dir": {
+   "ok": 285,
+   "missing repository": 92,
+   "missing fact": 5
+  },
+  "or_dir_repo": {
+   "ok": 285,
+   "missing repository": 77,
+   "missing fact": 4,
+   "missing or": 2
+  },
+  "or_file_repo": {
+   "ok": 175,
+   "missing fact": 11,
+   "missing repository": 16
+  },
+  "or_U_symsym_dir_repo": {
+   "missing definition": 4,
+   "ok": 39,
+   "missing repository": 25
+  },
+  "nt_term_repo": {
+   "ok": 347,
+   "missing test exclusion": 15
+  },
+  "nt_sym_repo": {
+   "missing test exclusion": 38,
+   "ok": 324
+  },
+  "nt_U_gomethod_repo": {
+   "ok": 62,
+   "missing fact": 8,
+   "missing the word method": 2
+  },
+  "nt_U_err_repo": {
+   "ok": 51,
+   "missing test exclusion": 15,
+   "missing fact": 4
+  },
+  "la_term_dir": {
+   "ok": 345,
+   "missing language": 17
+  },
+  "la_U_err_repo": {
+   "ok": 64,
+   "missing language": 2
+  },
+  "nt_term_dir_repo": {
+   "ok": 160,
+   "missing repository": 3,
+   "missing test exclusion": 31
+  },
+  "nt_U_sym_dir_repo": {
+   "missing test exclusion": 12,
+   "ok": 54
+  }
+ },
+ "partial": false,
+ "dropped_test_candidates": [],
+ "sha256": {
+  "canon.py": "571e2e9e87e2c7219915fa375cabf54a3f28bb4131204176ac932a5c657234cc",
+  "frames.py": "cf5cca6d42e3647cef2e885560bfcc6fa495fa9f6b032293b89d1b809af08bb0",
+  "build.py": "fc7058c9e221a6b23caa19bcf7df20de050dea910e7ecfb37e41853c15843686",
+  "schedule.py": "f3c2f72cae52a87f996a60553937ef2129de0d9a9295e5bf92f8eae9db29f75a",
+  "run_one.py": "d30188db42295e51a55982448bfed1b3f1ab8383b5ed7c2dfd6a1f3c19473c51",
+  "stats.py": "91b8ae8d90f95a7e5cd2e3eb6c91015ee8e8908057750ae6eb911dbb278b997d",
+  "data/queries.jsonl": "1cb082df296262ce8932fbf1608121bd40f0c982b5fa5b68f618b0d1fd765fb4",
+  "data/train_pool.jsonl": "52be95c7a0a75fdbf9661f15e3b8912105aae78d424f5a9dc2aa67494711597a",
+  "data/test.jsonl": "455477d3fc0c0e7204b946406ea26491ca44ac9274feca52ad2f00daa2cc8784"
+ },
+ "recorded_not_enforced": {
+  "analyze.py": "44bb69225e50a79d8864b11a9cf2e7f228f659cd8d34c6e5a7c1a8df881efbc0",
+  "describe.py": "23fbf6bc18a645ec4af0635b57fd610a68881948344e5c6cbc150c06fd944ebe",
+  "run.py": "56babe4d57201176d785baad8ce37dd4626a183e66673ec7099f4ca4bb208d5a",
+  "run_main.sh": "f1d7f921ee224e57277d8558a19373757bf8b149b6f501a0295c40db5242e93c",
+  "PROTOCOL.md": "0cc8e248efc12ab059da6e59818a905281223b047a984c373ee65eebc6e0b4b2"
+ }
+}

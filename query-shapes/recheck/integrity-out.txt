@@ -1,0 +1,123 @@
+1. Frozen files
+  ok    canon.py unchanged since the freeze
+  ok    frames.py unchanged since the freeze
+  ok    build.py unchanged since the freeze
+  ok    schedule.py unchanged since the freeze
+  ok    run_one.py unchanged since the freeze
+  ok    stats.py unchanged since the freeze
+  ok    data/queries.jsonl unchanged since the freeze
+  ok    data/train_pool.jsonl unchanged since the freeze
+  ok    data/test.jsonl unchanged since the freeze
+  ok    PROTOCOL.md unchanged since the freeze
+  ok    manifest is of the full freeze
+2. Requests and the pause
+  ok    no request row is doubled
+  ok    every request row belongs to a gold query
+  ok    at most 4 attempts for a query
+  ok    writer seeds: each batch of at most 32 rows has seed 20261230 + number of rows before it
+  ok    a new batch starts at row 2016, where the step was stopped
+  ok    rows were added after the stop
+  ok    no query was asked again as a first try after the stop
+  ok    the first 2016 rows are byte for byte those saved in git at the pause (6f079c6)
+        2959 rows, 2016 queries before the stop, 943 after
+3. Data built again from the raw requests
+  ok    accept and reject counts equal the manifest, so all rows before and after the stop were read once
+  ok    train rows equal my own build, same rows, same order, same text
+  ok    test rows equal my own build, same rows, same order, same text
+        used queries: 2725, of them 826 written after the stop; 226 accepted requests left over
+4. Pool and test set
+  ok    test: 15 for each old shape, 10 for each repair frame, 30 for each unseen frame, 480 in all
+  ok    each test item is a different query
+  ok    no repeated row id
+  ok    no unseen frame in the training pool
+  ok    no training query has the skeleton of an unseen frame, whatever its label
+  ok    no test query is a training query
+  ok    no name, error text or file name of a test item occurs in the training text
+  ok    each gold query uses exactly the operator of its frame, never two
+  ok    gold queries unchanged and 1 to 200 files each
+  ok    names of the test side only in the test set
+5. The 28 planned runs, my own schedule against the rules of the plan
+  ok    28 runs: zero 4 seeds, dose 40 8 seeds an arm, doses 12 and 160 2 seeds an arm
+  ok    2,000 rows a run
+  ok    repair examples per operator equal the dose and are different queries
+  ok    no unseen frame in any run
+  ok    spread arm: a quarter from each of the four frames
+  ok    one-frame arm: one frame, turning with the seed
+  ok    the two arms of a seed have the same base rows in the same places
+  ok    smaller doses are inside larger doses
+  ok    over 8 seeds both arms use the same 320 examples per operator
+  ok    each frame twice over seeds 0 to 7, seeds 4 to 7 repeat 0 to 3
+6. Finished runs against their settings files
+  ok    zero-d0-s0: seed, settings, 2,000 training rows and order, 480 answers
+  ok    spread-d40-s0: seed, settings, 2,000 training rows and order, 480 answers
+  ok    one-d40-s0: seed, settings, 2,000 training rows and order, 480 answers
+  ok    one-d40-s1: seed, settings, 2,000 training rows and order, 480 answers
+  ok    spread-d40-s1: seed, settings, 2,000 training rows and order, 480 answers
+  ok    spread-d40-s2: seed, settings, 2,000 training rows and order, 480 answers
+  ok    one-d40-s2: seed, settings, 2,000 training rows and order, 480 answers
+  ok    one-d40-s3: seed, settings, 2,000 training rows and order, 480 answers
+  ok    spread-d40-s3: seed, settings, 2,000 training rows and order, 480 answers
+  ok    spread-d40-s4: seed, settings, 2,000 training rows and order, 480 answers
+  ok    one-d40-s4: seed, settings, 2,000 training rows and order, 480 answers
+  ok    one-d40-s5: seed, settings, 2,000 training rows and order, 480 answers
+  ok    spread-d40-s5: seed, settings, 2,000 training rows and order, 480 answers
+  ok    spread-d40-s6: seed, settings, 2,000 training rows and order, 480 answers
+  ok    one-d40-s6: seed, settings, 2,000 training rows and order, 480 answers
+  ok    one-d40-s7: seed, settings, 2,000 training rows and order, 480 answers
+  ok    spread-d40-s7: seed, settings, 2,000 training rows and order, 480 answers
+  ok    zero-d0-s1: seed, settings, 2,000 training rows and order, 480 answers
+  ok    zero-d0-s2: seed, settings, 2,000 training rows and order, 480 answers
+  ok    zero-d0-s3: seed, settings, 2,000 training rows and order, 480 answers
+  ok    spread-d160-s0: seed, settings, 2,000 training rows and order, 480 answers
+  ok    one-d160-s0: seed, settings, 2,000 training rows and order, 480 answers
+  ok    spread-d160-s1: seed, settings, 2,000 training rows and order, 480 answers
+  ok    one-d160-s1: seed, settings, 2,000 training rows and order, 480 answers
+  ok    spread-d12-s0: seed, settings, 2,000 training rows and order, 480 answers
+  ok    one-d12-s0: seed, settings, 2,000 training rows and order, 480 answers
+  ok    spread-d12-s1: seed, settings, 2,000 training rows and order, 480 answers
+  ok    one-d12-s1: seed, settings, 2,000 training rows and order, 480 answers
+  ok    every run has its own weights
+  ok    runs were done in the planned order
+  ok    one version of mlx
+  ok    base-1.5b-8shot: 8 examples, 2 per operator from two frames, 2 old shapes, all from the pool
+  ok    base-1.5b-8shot: model, test set and order
+  ok    base-7b-8shot: 8 examples, 2 per operator from two frames, 2 old shapes, all from the pool
+  ok    base-7b-8shot: model, test set and order
+  ok    both baselines saw the same 8 examples
+  ok    no run outside the plan
+  ok    the fallback setting was not used
+7. Models on disk (the settings files name no revision, so this is the copy on disk now)
+  ok    mlx-community/Qwen2.5-7B-Instruct-4bit at c26a38f6a37d, the only copy
+  ok    mlx-community/Qwen2.5-Coder-1.5B-Instruct-bf16 at 7bbfcac4ac72, the only copy
+8. Gates 1 and 2
+  ok    gate 1: 86 of 90 old shapes right in the first run, mark 80%
+  ok    gate 1 equals the saved gate file
+  ok    gate 2, or: operator clause right on 0.0% without repair, mark 30%
+  ok    gate 2, or: first run equals the saved gate file
+  ok    gate 2, notest: operator clause right on 0.0% without repair, mark 30%
+  ok    gate 2, notest: first run equals the saved gate file
+  ok    gate 2, lang: operator clause right on 0.0% without repair, mark 30%
+  ok    gate 2, lang: first run equals the saved gate file
+9. 20 gold queries run again with the search tool
+  ok    old_sym_dir-test-009-short: 1 files
+  ok    nt_U_gomethod_repo-test-001-long: 12 files
+  ok    la_U_gomethod-test-014-long: 2 files
+  ok    la_U_fname-test-020-short: 1 files
+  ok    la_U_fname-test-001-long: 28 files
+  ok    old_file_repo-test-002-short: 1 files
+  ok    or_U_symsym_repo-test-000-long: 2 files
+  ok    old_sym_dir-test-000-long: 1 files
+  ok    nt_term_dir_repo-test-003-long: 5 files
+  ok    la_term_dir-test-009-long: 1 files
+  ok    nt_term_repo-test-000-short: 2 files
+  ok    nt_sym_repo-test-001-long: 1 files
+  ok    nt_U_err_repo-test-015-long: 1 files
+  ok    or_U_symsym_dir_repo-test-005-long: 2 files
+  ok    la_U_fname-test-013-long: 132 files
+  ok    or_repo-test-008-long: 50 files
+  ok    old_term_dir-test-003-long: 2 files
+  ok    nt_sym_repo-test-009-long: 1 files
+  ok    old_sym_repo-test-014-short: 1 files
+  ok    la_U_err_repo-test-007-long: 1 files
+
+0 checks failed, 0 of 30 runs and baselines missing

@@ -1,0 +1,47 @@
+old_err_repo           test  want  15 rows, made 30/30 queries  {'no fit': 133, 'name already used': 4}
+nt_err                 test  want  10 rows, made 22/22 queries  {'no fit': 57, 'name already used': 4}
+nt_U_err_repo          test  want  30 rows, made 54/54 queries  {'no fit': 293, 'name already used': 31}
+la_err                 test  want  10 rows, made 22/22 queries  {'no fit': 85, 'name already used': 13}
+la_U_err_repo          test  want  30 rows, made 54/54 queries  {'no fit': 570, 'name already used': 149}
+old_sym_repo           test  want  15 rows, made 30/30 queries  {'no fit': 136}
+old_file_repo          test  want  15 rows, made 30/30 queries  {'no fit': 91}
+old_term_dir           test  want  15 rows, made 30/30 queries  {'no fit': 161, 'name already used': 2}
+old_sym_dir            test  want  15 rows, made 30/30 queries  {'no fit': 159, 'over 200 files': 1}
+old_gomethod           test  want  15 rows, made 30/30 queries  {'name already used': 7, 'no fit': 756}
+or_dir_repo            test  want  10 rows, made 22/22 queries  {'no fit': 94, 'name already used': 4}
+or_repo                test  want  10 rows, made 22/22 queries  {'no fit': 54, 'name already used': 2}
+or_file_repo           test  want  10 rows, made 22/22 queries  {'no fit': 755, 'name already used': 9}
+or_bare                test  want  10 rows, made 22/22 queries  {'no fit': 99, 'name already used': 4, 'over 200 files': 1}
+or_U_symsym_repo       test  want  30 rows, made 54/54 queries  {'no fit': 293, 'name already used': 23}
+or_U_three_repo        test  want  30 rows, made 54/54 queries  {'name already used': 35, 'no fit': 264, 'over 200 files': 3}
+or_U_symsym_dir_repo   test  want  30 rows, made 54/54 queries  {'no fit': 333, 'name already used': 26, 'no result': 1}
+nt_term_repo           test  want  10 rows, made 22/22 queries  {'name already used': 5, 'no fit': 81}
+nt_sym_repo            test  want  10 rows, made 22/22 queries  {'no fit': 91, 'name already used': 7}
+nt_term_dir_repo       test  want  10 rows, made 22/22 queries  {'no fit': 92, 'name already used': 4}
+nt_U_sym_dir_repo      test  want  30 rows, made 54/54 queries  {'no fit': 259, 'name already used': 16}
+nt_U_gomethod_repo     test  want  30 rows, made 54/54 queries  {'no fit': 3043, 'name already used': 100, 'no result': 1}
+la_sym                 test  want  10 rows, made 22/22 queries  {'no fit': 150, 'name already used': 9, 'no result': 4}
+la_term                test  want  10 rows, made 22/22 queries  {'no fit': 105, 'name already used': 2}
+la_term_dir            test  want  10 rows, made 22/22 queries  {'no fit': 91, 'name already used': 7, 'over 200 files': 1}
+la_U_fname             test  want  30 rows, made 54/54 queries  {'no fit': 279, 'name already used': 22}
+la_U_gomethod          test  want  30 rows, made 54/54 queries  {'no fit': 3375, 'name already used': 168, 'no result': 1}
+old_err_repo           train want 250 rows, made 206/206 queries  {'no fit': 69, 'name already used': 29}
+nt_err                 train want  80 rows, made 134/134 queries  {'name already used': 37, 'no fit': 55}
+la_err                 train want 160 rows, made 262/262 queries  {'name already used': 555, 'no fit': 381}
+old_sym_repo           train want 250 rows, made 206/206 queries  {'no fit': 71, 'over 200 files': 5, 'no result': 2, 'name already used': 2}
+old_file_repo          train want 250 rows, made 206/206 queries  {'no fit': 72, 'name already used': 12}
+old_term_dir           train want 250 rows, made 206/206 queries  {'no fit': 99, 'name already used': 11, 'over 200 files': 2}
+old_sym_dir            train want 250 rows, made 206/206 queries  {'no fit': 96, 'name already used': 12, 'over 200 files': 4, 'no result': 4}
+old_gomethod           train want 250 rows, made 206/206 queries  {'no fit': 218, 'name already used': 94, 'no result': 4}
+or_dir_repo            train want 160 rows, made 262/262 queries  {'no fit': 149, 'name already used': 76, 'over 200 files': 1}
+or_repo                train want 160 rows, made 262/262 queries  {'no fit': 134, 'name already used': 95, 'over 200 files': 10}
+or_file_repo           train want  80 rows, made 134/134 queries  {'no fit': 188, 'name already used': 59}
+or_bare                train want  80 rows, made 134/134 queries  {'name already used': 77, 'no fit': 77, 'over 200 files': 6}
+nt_term_repo           train want 160 rows, made 262/262 queries  {'no fit': 113, 'name already used': 55, 'over 200 files': 2}
+nt_sym_repo            train want 160 rows, made 262/262 queries  {'name already used': 69, 'no fit': 100, 'over 200 files': 2}
+nt_term_dir_repo       train want  80 rows, made 134/134 queries  {'name already used': 31, 'no fit': 70}
+la_sym                 train want  80 rows, made 134/134 queries  {'name already used': 32, 'no fit': 63, 'no result': 11}
+la_term                train want  80 rows, made 134/134 queries  {'no fit': 68, 'name already used': 52, 'over 200 files': 1}
+la_term_dir            train want 160 rows, made 262/262 queries  {'no fit': 142, 'name already used': 89}
+dropped 13 test queries that share a name with a training query: ['la_U_gomethod-test-030', 'la_U_gomethod-test-038', 'la_err-test-000', 'nt_U_err_repo-test-007', 'nt_U_gomethod_repo-test-030', 'old_err_repo-test-012', 'old_gomethod-test-011', 'old_gomethod-test-021', 'old_sym_dir-test-001', 'or_U_symsym_dir_repo-test-011', 'or_U_symsym_dir_repo-test-022', 'or_U_three_repo-test-021', 'or_repo-test-006']
+test queries left, smallest cells: [('nt_term_dir_repo', 22), ('la_sym', 22), ('la_term', 22), ('la_term_dir', 22), ('la_err', 21), ('or_repo', 21)]

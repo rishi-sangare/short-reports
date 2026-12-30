@@ -1,0 +1,480 @@
+{"rid": "old_sym_repo-test-000-short", "raw": "sym:AllowCreateOnUpdate repo:^kubernetes$", "ms": 54.0}
+{"rid": "old_sym_repo-test-001-long", "raw": "sym:DaemonSetStatus repo:^kubernetes$", "ms": 54.0}
+{"rid": "old_sym_repo-test-002-short", "raw": "sym:spansToSpansProto repo:^prometheus$", "ms": 54.0}
+{"rid": "old_sym_repo-test-003-long", "raw": "sym:validateHorizontalPodAutoscalerSpec repo:^kubernetes$", "ms": 54.0}
+{"rid": "old_sym_repo-test-004-short", "raw": "sym:NewDOTVertex repo:^kubernetes$", "ms": 54.0}
+{"rid": "old_sym_repo-test-005-long", "raw": "sym:NewAlarmListCommand repo:^etcd$", "ms": 54.0}
+{"rid": "old_sym_repo-test-006-short", "raw": "sym:SliceInfo repo:^kubernetes$", "ms": 54.0}
+{"rid": "old_sym_repo-test-007-long", "raw": "sym:protocVersion repo:^grpc-go$", "ms": 54.0}
+{"rid": "old_sym_repo-test-008-short", "raw": "sym:withInvertedIndex repo:^hugo$", "ms": 54.0}
+{"rid": "old_sym_repo-test-009-long", "raw": "sym:ParseAddresses repo:^caddy$", "ms": 54.0}
+{"rid": "old_sym_repo-test-010-short", "raw": "sym:NewStat repo:^grpc-go$", "ms": 54.0}
+{"rid": "old_sym_repo-test-011-long", "raw": "sym:AppendSTZeroSample repo:^prometheus$", "ms": 54.0}
+{"rid": "old_sym_repo-test-012-short", "raw": "sym:newSelfSubjectRulesReviews repo:^kubernetes$", "ms": 54.0}
+{"rid": "old_sym_repo-test-013-long", "raw": "sym:hasUnsavedChanges repo:^cli$", "ms": 54.0}
+{"rid": "old_sym_repo-test-014-short", "raw": "sym:normalizeSuffix repo:^hugo$", "ms": 54.0}
+{"rid": "old_err_repo-test-000-short", "raw": "\"Tuistory has no supported relative Node entry point\" repo:^cli$", "ms": 54.0}
+{"rid": "old_err_repo-test-001-long", "raw": "\"too many unclosed placeholders\" repo:^caddy$", "ms": 54.0}
+{"rid": "old_err_repo-test-002-short", "raw": "\"only AllPostingsKey is supported\" repo:^prometheus$", "ms": 54.0}
+{"rid": "old_err_repo-test-003-long", "raw": "\"empty config data\" repo:^kubernetes$", "ms": 54.0}
+{"rid": "old_err_repo-test-004-short", "raw": "\"missing volume id\" repo:^kubernetes$", "ms": 54.0}
+{"rid": "old_err_repo-test-005-long", "raw": "\"failed to store audit event\" repo:^kubernetes$", "ms": 54.0}
+{"rid": "old_err_repo-test-006-short", "raw": "\"Runtime.Name must be set\" repo:^hugo$", "ms": 54.0}
+{"rid": "old_err_repo-test-007-long", "raw": "\"control-plane phase invoked with an invalid data struct\" repo:^kubernetes$", "ms": 54.0}
+{"rid": "old_err_repo-test-008-short", "raw": "\"importActual is not implemented\" repo:^vitest$", "ms": 54.0}
+{"rid": "old_err_repo-test-009-long", "raw": "\"chunk is not FloatHistogramChunk or FloatHistogramSTChunk\" repo:^prometheus$", "ms": 54.0}
+{"rid": "old_err_repo-test-010-short", "raw": "\"called Execute() on a nil Command\" repo:^cobra$", "ms": 54.0}
+{"rid": "old_err_repo-test-013-long", "raw": "\"must provide a Resource object\" repo:^hugo$", "ms": 54.0}
+{"rid": "old_err_repo-test-015-short", "raw": "\"GetSecret unsupported in attachDetachController\" repo:^kubernetes$", "ms": 54.0}
+{"rid": "old_err_repo-test-016-long", "raw": "\"no JSON service config provided\" repo:^grpc-go$", "ms": 54.0}
+{"rid": "old_err_repo-test-017-short", "raw": "\"either Dir or AgentHost must be specified\" repo:^cli$", "ms": 54.0}
+{"rid": "old_file_repo-test-000-short", "raw": "type:file file:grpclb_picker\\.go$ repo:^grpc-go$", "ms": 54.0}
+{"rid": "old_file_repo-test-001-long", "raw": "type:file file:relabel\\.go$ repo:^prometheus$", "ms": 54.0}
+{"rid": "old_file_repo-test-002-short", "raw": "type:file file:image_pull\\.go$ repo:^containerd$", "ms": 55.2}
+{"rid": "old_file_repo-test-003-long", "raw": "type:file file:encoding\\.go$ repo:^prometheus$", "ms": 55.2}
+{"rid": "old_file_repo-test-004-short", "raw": "type:file file:labels_common\\.go$ repo:^prometheus$", "ms": 55.2}
+{"rid": "old_file_repo-test-005-long", "raw": "type:file file:mockserver\\.go$ repo:^etcd$", "ms": 55.2}
+{"rid": "old_file_repo-test-006-short", "raw": "type:file file:handler\\.go$ repo:^caddy$", "ms": 55.2}
+{"rid": "old_file_repo-test-007-long", "raw": "type:file file:parser\\.go$ repo:^containerd$", "ms": 55.2}
+{"rid": "old_file_repo-test-008-short", "raw": "type:file file:adminapi\\.go$ repo:^caddy$", "ms": 55.2}
+{"rid": "old_file_repo-test-009-long", "raw": "type:file file:bash_completionsV2\\.go$ repo:^cobra$", "ms": 55.2}
+{"rid": "old_file_repo-test-010-short", "raw": "type:file file:page_markup\\.go$ repo:^hugo$", "ms": 55.2}
+{"rid": "old_file_repo-test-011-long", "raw": "type:file file:powershell_completions\\.go$ repo:^cobra$", "ms": 55.2}
+{"rid": "old_file_repo-test-012-short", "raw": "type:file file:reopen\\.go$ repo:^cli$", "ms": 55.2}
+{"rid": "old_file_repo-test-013-long", "raw": "type:file file:snapshotter_opts_unix\\.go$ repo:^containerd$", "ms": 55.2}
+{"rid": "old_file_repo-test-014-short", "raw": "type:file file:commonjs-executor\\.ts$ repo:^vitest$", "ms": 55.2}
+{"rid": "old_term_dir-test-000-short", "raw": "ResourceSlices file:^staging/src/ repo:^kubernetes$", "ms": 55.2}
+{"rid": "old_term_dir-test-001-long", "raw": "rekeyAEAD file:^credentials/alts/ repo:^grpc-go$", "ms": 55.2}
+{"rid": "old_term_dir-test-002-long", "raw": "resolveSharedServerEntry file:^packages/vitest/ repo:^vitest$", "ms": 55.2}
+{"rid": "old_term_dir-test-003-long", "raw": "ValidateSupportedHost file:^internal/skills/ repo:^cli$", "ms": 55.2}
+{"rid": "old_term_dir-test-004-short", "raw": "ImagePlatform file:^internal/cri/cri/ repo:^containerd$", "ms": 55.2}
+{"rid": "old_term_dir-test-005-long", "raw": "StatusREST file:^pkg/registry/ repo:^kubernetes$", "ms": 55.2}
+{"rid": "old_term_dir-test-006-short", "raw": "WalkPrefixRaw file:^hugolib/doctree/ repo:^hugo$", "ms": 55.2}
+{"rid": "old_term_dir-test-007-long", "raw": "WithDeletionTimestamp file:^staging/src/ repo:^kubernetes$", "ms": 55.2}
+{"rid": "old_term_dir-test-008-short", "raw": "expectToken file:^core/remotes/ repo:^containerd$", "ms": 55.2}
+{"rid": "old_term_dir-test-009-long", "raw": "TimingOptions file:^src/middleware/ repo:^hono$", "ms": 55.2}
+{"rid": "old_term_dir-test-010-long", "raw": "InferResponseTypeFromEndpoint file:^src/client/ repo:^hono$", "ms": 55.2}
+{"rid": "old_term_dir-test-011-long", "raw": "nopChunkReader file:^tsdb/ repo:^prometheus$", "ms": 55.2}
+{"rid": "old_term_dir-test-012-short", "raw": "ExtendableEvent file:^src/adapter/ repo:^hono$", "ms": 55.2}
+{"rid": "old_term_dir-test-013-long", "raw": "resetContextSignal file:^packages/vitest/ repo:^vitest$", "ms": 55.2}
+{"rid": "old_term_dir-test-014-short", "raw": "allowPrivilegeEscalation_1_8 file:^staging/src/ repo:^kubernetes$", "ms": 55.2}
+{"rid": "old_sym_dir-test-000-long", "raw": "sym:ErrorOptions file:^packages/utils/src/ repo:^vitest$", "ms": 55.2}
+{"rid": "old_sym_dir-test-002-long", "raw": "sym:storageHealthIdentity file:^pkg/volume/csi/ repo:^kubernetes$", "ms": 55.2}
+{"rid": "old_sym_dir-test-003-long", "raw": "sym:newSourceFilesystem file:^hugolib/filesystems/ repo:^hugo$", "ms": 55.2}
+{"rid": "old_sym_dir-test-004-long", "raw": "sym:SelfSubjectAccessReviewSpec file:^staging/src/k8s\\.io/ repo:^kubernetes$", "ms": 55.2}
+{"rid": "old_sym_dir-test-005-long", "raw": "sym:DecoderToVersion file:^staging/src/k8s\\.io/ repo:^kubernetes$", "ms": 60.9}
+{"rid": "old_sym_dir-test-006-long", "raw": "sym:CodespaceMachine file:^internal/codespaces/api/ repo:^cli$", "ms": 60.9}
+{"rid": "old_sym_dir-test-007-long", "raw": "sym:getNamespaceLabelsBucket file:^core/metadata/ repo:^containerd$", "ms": 60.9}
+{"rid": "old_sym_dir-test-008-long", "raw": "sym:WithContainer file:^staging/src/k8s\\.io/ repo:^kubernetes$", "ms": 60.9}
+{"rid": "old_sym_dir-test-009-short", "raw": "sym:validateEndpointPort file:^pkg/apis/core/ repo:^kubernetes$", "ms": 60.9}
+{"rid": "old_sym_dir-test-010-long", "raw": "sym:WithPolicyIsolated file:^core/metadata/ repo:^containerd$", "ms": 60.9}
+{"rid": "old_sym_dir-test-011-long", "raw": "sym:InspectFeatureGates file:^staging/src/k8s\\.io/ repo:^kubernetes$", "ms": 60.9}
+{"rid": "old_sym_dir-test-012-long", "raw": "sym:peerHashKVResp file:^server/etcdserver/ repo:^etcd$", "ms": 60.9}
+{"rid": "old_sym_dir-test-013-long", "raw": "sym:PatchNodeReactor file:^cmd/kubeadm/app/ repo:^kubernetes$", "ms": 60.9}
+{"rid": "old_sym_dir-test-014-long", "raw": "sym:DefaultHeadOptions file:^tsdb/ repo:^prometheus$", "ms": 60.9}
+{"rid": "old_sym_dir-test-015-short", "raw": "sym:MarshalJSON file:^internal/serviceconfig/ repo:^grpc-go$", "ms": 60.9}
+{"rid": "old_gomethod-test-000-short", "raw": "\"func \\\\(\\\\w+ \\\\*?instrumentedService\\\\) StopPodSandbox\\\\(\" repo:^containerd$", "ms": 60.9}
+{"rid": "old_gomethod-test-001-long", "raw": "\"func \\\\(\\\\w+ \\\\*?AttributesRecord\\\\) GetAPIVersion\\\\(\" repo:^kubernetes$", "ms": 60.9}
+{"rid": "old_gomethod-test-002-short", "raw": "\"func \\\\(\\\\w+ \\\\*?AzureADConfig\\\\) UnmarshalYAML\\\\(\" repo:^prometheus$", "ms": 60.9}
+{"rid": "old_gomethod-test-003-long", "raw": "\"func \\\\(\\\\w+ \\\\*?StatefulSetStatusApplyConfiguration\\\\) WithCurrentReplicas\\\\(\" repo:^kubernetes$", "ms": 60.9}
+{"rid": "old_gomethod-test-004-short", "raw": "\"func \\\\(\\\\w+ \\\\*?watchChan\\\\) queueEvent\\\\(\" repo:^kubernetes$", "ms": 60.9}
+{"rid": "old_gomethod-test-005-long", "raw": "\"func \\\\(\\\\w+ \\\\*?importCommand\\\\) convertJekyllPost\\\\(\" repo:^hugo$", "ms": 60.9}
+{"rid": "old_gomethod-test-006-short", "raw": "\"func \\\\(\\\\w+ \\\\*?payloadCurveRange\\\\) chooseRandom\\\\(\" repo:^grpc-go$", "ms": 60.9}
+{"rid": "old_gomethod-test-007-long", "raw": "\"func \\\\(\\\\w+ \\\\*?CacheDumper\\\\) DumpAll\\\\(\" repo:^kubernetes$", "ms": 60.9}
+{"rid": "old_gomethod-test-008-short", "raw": "\"func \\\\(\\\\w+ \\\\*?EventApplyConfiguration\\\\) WithName\\\\(\" repo:^kubernetes$", "ms": 60.9}
+{"rid": "old_gomethod-test-009-long", "raw": "\"func \\\\(\\\\w+ \\\\*?hugoBuilder\\\\) rebuildSitesForChanges\\\\(\" repo:^hugo$", "ms": 60.9}
+{"rid": "old_gomethod-test-010-short", "raw": "\"func \\\\(\\\\w+ \\\\*?GaugeVec\\\\) DeleteLabelValues\\\\(\" repo:^kubernetes$", "ms": 60.9}
+{"rid": "old_gomethod-test-012-long", "raw": "\"AppendAndCommitEntries\" repo:^etcd$", "ms": 60.9}
+{"rid": "old_gomethod-test-013-short", "raw": "\"func \\\\(\\\\w+ \\\\*?concurrentUIDToNode\\\\) ToDOTNodesAndEdgesForObj\\\\(\" repo:^kubernetes$", "ms": 60.9}
+{"rid": "old_gomethod-test-014-long", "raw": "\"func \\\\(\\\\w+ \\\\*?CertificatesV1beta1Client\\\\) ClusterTrustBundles\\\\(\" repo:^kubernetes$", "ms": 60.9}
+{"rid": "old_gomethod-test-015-short", "raw": "\"func \\\\(\\\\w+ \\\\*?ServerConfig\\\\) ChannelCreds\\\\(\" repo:^grpc-go$", "ms": 60.9}
+{"rid": "or_dir_repo-test-000-long", "raw": "escapeHTML or isSamePage file:^navigation/ repo:^hugo$", "ms": 60.9}
+{"rid": "or_dir_repo-test-001-long", "raw": "RuleGroups or setLastEvaluation file:^rules/ repo:^prometheus$", "ms": 60.9}
+{"rid": "or_dir_repo-test-003-long", "raw": "\"hasBeenConsumed or runInlinedModule\" file:^packages/vitest/ repo:^vitest$", "ms": 60.9}
+{"rid": "or_dir_repo-test-004-long", "raw": "(collectFiles or createSafeFilter) file:^packages/ui/ repo:^vitest$", "ms": 60.9}
+{"rid": "or_dir_repo-test-005-short", "raw": "(WithGenerateName or tryRelease) file:^staging/src/ repo:^kubernetes$", "ms": 60.9}
+{"rid": "or_dir_repo-test-006-long", "raw": "(NewDeviceMounter or onDriverUpdate) file:^pkg/volume/ repo:^kubernetes$", "ms": 60.9}
+{"rid": "or_dir_repo-test-007-short", "raw": "(printFCVolumeSource or ExtractNetworkPolicyFrom staging/src/ repo:^kubernetes$", "ms": 68.4}
+{"rid": "or_dir_repo-test-008-long", "raw": "HandleHealth or checkProxyHealth file:^server/proxy/ repo:^etcd$", "ms": 68.4}
+{"rid": "or_dir_repo-test-009-short", "raw": "IframeExecuteEvent or assertBrowserApiWrite file:^packages/browser/ repo:^vitest$", "ms": 68.4}
+{"rid": "or_dir_repo-test-010-long", "raw": "(newPBPrinter or pbMarshal) file:^etcdutl/etcdutl/ repo:^etcd$", "ms": 68.4}
+{"rid": "or_repo-test-000-short", "raw": "(activeSince or processMessages) repo:^etcd$", "ms": 68.4}
+{"rid": "or_repo-test-001-long", "raw": "(WithCredentials or registryOpts) repo:^containerd$", "ms": 68.4}
+{"rid": "or_repo-test-002-short", "raw": "(ToString or probablyEqualPageLists) repo:^hugo$", "ms": 68.4}
+{"rid": "or_repo-test-003-long", "raw": "(writeRequiredNouns or nonCompletableFlag) repo:^cobra$", "ms": 68.4}
+{"rid": "or_repo-test-004-short", "raw": "LeafStorageLoader or cloneTLSALPNChallengeConfig repo:^caddy$", "ms": 68.4}
+{"rid": "or_repo-test-005-long", "raw": "(ReadFileOptions or resizeFilter) repo:^cli$", "ms": 68.4}
+{"rid": "or_repo-test-007-short", "raw": "(IsRebuildProvider or ToFloat) repo:^hugo$", "ms": 68.4}
+{"rid": "or_repo-test-008-long", "raw": "(updateDeploymentAndClearRollbackTo or ErrorHandler) repo:^kubernetes$", "ms": 68.4}
+{"rid": "or_repo-test-009-short", "raw": "AddString or ProtocolName repo:^caddy$", "ms": 68.4}
+{"rid": "or_repo-test-010-long", "raw": "(viewRun or attachAssetsToMarkdown) repo:^cli$", "ms": 68.4}
+{"rid": "or_file_repo-test-000-short", "raw": "BuildOpenAPIV3 or descriptionFor file:^builder\\.go$ repo:^kubernetes$", "ms": 68.4}
+{"rid": "or_file_repo-test-001-long", "raw": "(ecsEC2Client or ListServices) file:file:ecs\\.go$ repo:^prometheus$", "ms": 68.4}
+{"rid": "or_file_repo-test-002-short", "raw": "(setIntField or setBoolField) file:^form_mapping\\.go$ repo:^gin$", "ms": 68.4}
+{"rid": "or_file_repo-test-003-long", "raw": "(genPowerShellCompletionFile or GenPowerShellCompletionWithDesc) file:file:file:genPowerShellCompletionFile or GenPowerShellCompletionWithDesc) file:^file:file:genPowerShellCompletionWithDesc/ repo:^cobra$", "ms": 68.4}
+{"rid": "or_file_repo-test-004-short", "raw": "(TrimSpace or TrimPrefix) file:file:strings\\.go$ repo:^hugo$", "ms": 68.4}
+{"rid": "or_file_repo-test-005-long", "raw": "(reuseOrGetHPointSlices or getMatrixSelectorHPoints) file:file:engine/ repo:^prometheus$", "ms": 68.4}
+{"rid": "or_file_repo-test-006-short", "raw": "(convertV3TypedStructToServiceConfig or convertCustomPolicy) file:file:converter\\.go$ repo:^grpc-go$", "ms": 68.4}
+{"rid": "or_file_repo-test-007-long", "raw": "googleDefaultCredsBuilder or jwtCallCredsBuilder file:credentials\\.go$ repo:^grpc-go$", "ms": 68.4}
+{"rid": "or_file_repo-test-008-long", "raw": "(parseError or yoloString) file:file:file:parseError or yoloString) file:file:file:parseError or yoloString) repo:^prometheus$", "ms": 68.4}
+{"rid": "or_file_repo-test-009-short", "raw": "PageInner or PeekPid file:context\\.go$ repo:^hugo$", "ms": 68.4}
+{"rid": "or_bare-test-000-short", "raw": "(mergeReport or stringifyReplace)", "ms": 68.4}
+{"rid": "or_bare-test-001-long", "raw": "SendStream or NewNamespaceStore repo:^kubernetes$", "ms": 68.4}
+{"rid": "or_bare-test-002-short", "raw": "(newRefresher or resolveDurationLimit)", "ms": 68.4}
+{"rid": "or_bare-test-003-long", "raw": "(hasTerminalReporter or isFunctionNode)", "ms": 68.4}
+{"rid": "or_bare-test-004-short", "raw": "(BodyValue or patchEnvVariable) repo:^kubernetes$", "ms": 68.4}
+{"rid": "or_bare-test-005-long", "raw": "(deleteLocalBranch or issueProjectList)", "ms": 68.4}
+{"rid": "or_bare-test-006-short", "raw": "(ListRoutes or HasEdgeFromTo)", "ms": 68.4}
+{"rid": "or_bare-test-007-long", "raw": "(AtFloatHistogram or GetMetadata)", "ms": 68.4}
+{"rid": "or_bare-test-008-short", "raw": "(ExtractStorageClass or registerWithAPIServer) repo:^kubernetes$", "ms": 51.2}
+{"rid": "or_bare-test-009-long", "raw": "ErrLimitAboveCeiling or newLabelMatcher repo:^prometheus$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-000-long", "raw": "sym:WriteTo or celFileMatcherMacroExpander repo:^caddy$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-001-long", "raw": "sym:fileEventsFilter or renderAutoLink repo:^hugo$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-002-long", "raw": "sym:ExecAction or UpdateLease repo:^kubernetes$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-003-long", "raw": "sym:doBasicAuth or TTRPCServerUnaryOptioner repo:^containerd$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-004-short", "raw": "sym:NewFilteredIngressInformer or VolumeAttachment repo:^kubernetes$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-005-long", "raw": "sym:GetDependencyManager or GetDependencyManager repo:^hugo$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-006-short", "raw": "sym:putHistogramBuffer or selectChunkSeriesSetSet repo:^prometheus$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-007-long", "raw": "sym:addObjectMetaLabels or statusSchema repo:^prometheus$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-008-long", "raw": "sym:getNonIndexEntries or moduleHasAsyncGraph repo:^vitest$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-009-long", "raw": "sym:WithTargetVolumeAttributesClassName repo:^kubernetes$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-011-short", "raw": "sym:AlertingRules or authTokenFileRoundTripper repo:^prometheus$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-012-long", "raw": "sym:NewFileErrorFromFileInPos repo:^hugo$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-013-short", "raw": "sym:isRuneInt or getWorkingDirFsWritable repo:^hugo$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-014-long", "raw": "sym:advancedTLSCreds repo:^grpc-go$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-015-short", "raw": "sym:guardWorkspace or ForwardPortToListener repo:^cli$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-016-long", "raw": "sym:ValidateFlowSchemaResourcePolicyRule repo:^kubernetes$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-017-long", "raw": "sym:parseInitialMetadata or newLookback repo:^grpc-go$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-018-long", "raw": "sym:ProbeVolumePlugins repo:^kubernetes$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-019-short", "raw": "sym:TargetDiscovery or NewProtobufParser repo:^prometheus$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-020-long", "raw": "sym:PeerServiceAccount or portMatcher repo:^grpc-go$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-021-short", "raw": "sym:parseServerOptions or directRequest repo:^caddy$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-022-long", "raw": "sym:UnversionedRESTClientFor repo:^kubernetes$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-023-short", "raw": "sym:setMaxWorkers repo:^vitest$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-024-long", "raw": "sym:asciiEqualFold or trapSignalsCrossPlatform repo:^caddy$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-025-short", "raw": "sym:getHostname or sym:getHostname repo:^cli$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-026-long", "raw": "sym:serverTracingHandler or lazyPickFirstBuilderBuilder repo:^grpc-go$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-027-short", "raw": "sym:initOptions or SetDefaults_ProjectedVolumeSource repo:^kubernetes$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-028-long", "raw": "sym:pulledRecordToCacheKey repo:^kubernetes$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-029-short", "raw": "sym:TransientKey repo:^hugo$", "ms": 51.2}
+{"rid": "or_U_symsym_repo-test-030-long", "raw": "sym:renderShortcodeString or contentNodeBuildStateResetter repo:^hugo$", "ms": 51.2}
+{"rid": "or_U_three_repo-test-000-short", "raw": "(traverseFiles or isLocalSourceFile) repo:^vitest$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-002-long", "raw": "(KindsFor or StorageHealthApplyConfiguration)", "ms": 60.0}
+{"rid": "or_U_three_repo-test-003-short", "raw": "(GetConsumedCapacityFromRequest or VersionedOptions)", "ms": 60.0}
+{"rid": "or_U_three_repo-test-004-long", "raw": "(AllReverseBucketIterator or StartTime) repo:^prometheus$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-005-short", "raw": "(LoadConfig or isTrustedClientIP)", "ms": 60.0}
+{"rid": "or_U_three_repo-test-006-long", "raw": "NamespaceCondition or ToPodIndexInformer or GetAttachedVolumesForNode repo:^kubernetes$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-007-short", "raw": "(zapBoltLogger or NewSnapshotSaveCommand)", "ms": 60.0}
+{"rid": "or_U_three_repo-test-008-long", "raw": "UsingExternalEtcdCA or compileAllowlistPatterns\" repo:^kubernetes$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-009-long", "raw": "(GetReason or SetDefaults_DaemonSet) repo:^kubernetes$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-010-long", "raw": "(1) FileError or refreshPathForPortForPort or timeTrackForPortForPort or file:^hugo$ repo:^hugo$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-011-short", "raw": "(manPrintFlags or OutOrStderr) repo:^cobra$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-012-long", "raw": "(combineErrors or EncryptionOverhead) repo:^grpc-go$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-013-long", "raw": "(DeeplyAllowMatchers or countPluginNames)", "ms": 60.0}
+{"rid": "or_U_three_repo-test-014-long", "raw": "(tlsHosts or HistogramStatsIterator) repo:^prometheus$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-015-short", "raw": "(CookieConstraint or ExpandAllMethod) repo:^hono$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-016-long", "raw": "(servePreloadLinks or serverNameFromContext) repo:^caddy$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-017-short", "raw": "(NewAddress or makeOneRPC) repo:^grpc-go$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-018-long", "raw": "(RetryWatcher or ExtractRoleBindingFrom) repo:^kubernetes$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-019-short", "raw": "(newOOOIsolation or newTimeLimitExemplarAppenderV2) repo:^prometheus$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-020-long", "raw": "(skipWhiteSpaces or syncCerts) repo:^kubernetes$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-022-short", "raw": "(ResolveSymbolicLink or ReadSpec) repo:^containerd$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-023-long", "raw": "(CloudFrontResult or JwtSymmetricAlgorithmNotAllowed)", "ms": 60.0}
+{"rid": "or_U_three_repo-test-025-short", "raw": "(createBytesSlice or newTLS) repo:^etcd$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-026-long", "raw": "(newWatchRanges or unsafeGetRole)", "ms": 60.0}
+{"rid": "or_U_three_repo-test-027-short", "raw": "(isMergeableObject or randomBigInt)", "ms": 60.0}
+{"rid": "or_U_three_repo-test-030-long", "raw": "(mergeIntrospection or AgentNames) repo:^cli$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-031-short", "raw": "(WithLatLongDisabled or toArgs) repo:^hugo$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-032-long", "raw": "(bootstrappedServer or resetBufWait) repo:^etcd$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-033-short", "raw": "(controllerRevisionTypedInformerAdapter or EvaluateConditions) repo:^kubernetes$", "ms": 60.0}
+{"rid": "or_U_three_repo-test-034-long", "raw": "(WithReadonlyTempMount or checkpointTask)", "ms": 60.0}
+{"rid": "or_U_symsym_dir_repo-test-001-short", "raw": "sym:orMatcher or internal/xds/rbac/ repo:^grpc-go$", "ms": 60.0}
+{"rid": "or_U_symsym_dir_repo-test-002-long", "raw": "sym:toOrderByAndDirection file:^pkg/cmd/discussion/ repo:^cli$", "ms": 60.0}
+{"rid": "or_U_symsym_dir_repo-test-003-long", "raw": "sym:RuntimeConfig or ExternalModulesExecutor file:^packages/vitest/src/ repo:^vitest$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-004-long", "raw": "sym:ConfigFromFile or validateTracingConfig file:^server/embed/ repo:^etcd$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-005-long", "raw": "sym:refreshAZIDs or elasticacheClientAdapter file:^discovery/aws/ repo:^prometheus$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-006-long", "raw": "sym:DesiredStateOfWorld or storageHealthKey file:^pkg/kubelet/volumemanager/ repo:^kubernetes$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-007-long", "raw": "sym:BinaryPath or StopStatus file:^pkg/shim/ repo:^containerd$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-008-long", "raw": "sym:WithAddresses or newLeases file:^staging/src/k8s\\.io/ repo:^kubernetes$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-009-long", "raw": "sym:numSteps or RatioSampler repo:^promql$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-010-long", "raw": "sym:pendingUpdate or installCommandArgs file:^pkg/cmd/skills/ repo:^cli$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-012-long", "raw": "sym:BindPod or podKey file:^pkg/scheduler/backend/ repo:^kubernetes$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-013-long", "raw": "sym:WithBlobCompression or defaultConverter file:^core/images/converter/ repo:^containerd$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-014-long", "raw": "sym:WithNamespaceService or WithMaxConcurrentUploadedLayers file:^client/ repo:^containerd$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-015-long", "raw": "sym:TaskBase or clearTmpDir file:^packages/vitest/src/ repo:^vitest$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-016-long", "raw": "sym:GetUTSNamespace or GetPIDNamespace file:^internal/cri/opts/ repo:^containerd$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-017-long", "raw": "sym:applyMarshalTypes or ToMath file:^tpl/transform/ repo:^hugo$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-018-long", "raw": "sym:WithSingle or NewReconcileOptions file:^staging/src/k8s\\.io/ repo:^kubernetes$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-019-long", "raw": "sym:WithErrorCode or headerInterceptingConn file:^staging/src/k8s\\.io/ repo:^kubernetes$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-020-long", "raw": "lang:go sym:GoAttach or reportWatchRequest file:^server/etcdserver/ repo:^etcd$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-021-long", "raw": "sym:requiredScopesFromServerMessage file:^pkg/cmd/project/ repo:^cli$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-023-long", "raw": "sym:UpdateFunc or statusStorage file:^internal/cri/store/ repo:^containerd$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-024-long", "raw": "sym:PolicyRulesWithSubjects or TableRowCondition file:^staging/src/k8s\\.io/ repo:^kubernetes$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-025-short", "raw": "sym:codeBlockContext repo:^hugo$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-026-long", "raw": "sym:LogValue or addReportSample file:^scrape/ repo:^prometheus$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-027-long", "raw": "sym:local_request_Auth_UserDelete_0 or request_Cluster_MemberList_0 file:^api/etcdserverpb/gw/ repo:^etcd$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-028-long", "raw": "sym:IssueMetadataState or ColorForIssueState file:^pkg/cmd/pr/ repo:^cli$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-029-long", "raw": "sym:auditAnnotationEvaluationForError or ValidatingAdmissionPolicySpec file:^staging/src/k8s\\.io/ repo:^kubernetes$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-030-long", "raw": "sym:WithSourceDateEpoch or WithReference file:^core/diff/ repo:^containerd$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-031-long", "raw": "sym:getTraceRefCount or deleteSelfFromMap file:^internal/channelz/ repo:^grpc-go$", "ms": 65.3}
+{"rid": "or_U_symsym_dir_repo-test-032-long", "raw": "sym:ToVolumeAttributesClassIndexInformer or NewNamespaces in file:^staging/src/k8s\\.io/ repo:^kubernetes$", "ms": 65.3}
+{"rid": "nt_err-test-001-short", "raw": "\"no metrics returned from external metrics API\" -file:_test\\.go$", "ms": 65.3}
+{"rid": "nt_err-test-002-long", "raw": "\"may only update PVC status\" -file:_test\\.go$", "ms": 65.3}
+{"rid": "nt_err-test-003-long", "raw": "\"search not supported by storage\" -file:_test\\.go$", "ms": 65.3}
+{"rid": "nt_err-test-004-long", "raw": "\"must be less than or equal to 100000\" -file:_test\\.go$", "ms": 65.3}
+{"rid": "nt_err-test-005-short", "raw": "\"must provide cache Dir\" -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_err-test-006-long", "raw": "\"mockFinder used more than once\" -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_err-test-007-short", "raw": "\"cannot pause task in created state\" -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_err-test-008-long", "raw": "\"controllerRef.Controller is not set to true\" -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_err-test-009-short", "raw": "\"rule result is not a vector or scalar\" -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_err-test-010-long", "raw": "\"Truncate: unsupported size\" -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_term_repo-test-000-short", "raw": "isEqualSet repo:^cli$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_term_repo-test-001-long", "raw": "RunWithMetrics repo:^kubernetes$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_term_repo-test-002-short", "raw": "removeNode repo:^caddy$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_term_repo-test-003-long", "raw": "MarshalLogObject repo:^caddy$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_term_repo-test-004-short", "raw": "PriorityLevelConfigurationList repo:^kubernetes$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_term_repo-test-005-long", "raw": "dryRunAllocator repo:^kubernetes$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_term_repo-test-006-short", "raw": "openOutput repo:^containerd$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_term_repo-test-007-long", "raw": "booleanSchema repo:^prometheus$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_term_repo-test-008-short", "raw": "addDevicesInSlices repo:^kubernetes$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_term_repo-test-009-long", "raw": "ShouldBindTOML repo:^gin$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_sym_repo-test-000-short", "raw": "sym:createOpts repo:^cli$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_sym_repo-test-001-long", "raw": "sym:allHeaderValues repo:^caddy$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_sym_repo-test-002-short", "raw": "sym:compareToPath repo:^etcd$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_sym_repo-test-003-long", "raw": "sym:listenReusable repo:^caddy$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_sym_repo-test-004-short", "raw": "sym:deleteWorkflowRun repo:^cli$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_sym_repo-test-005-long", "raw": "sym:ValidateExemplar repo:^prometheus$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_sym_repo-test-006-short", "raw": "sym:setPipe repo:^containerd$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_sym_repo-test-007-long", "raw": "sym:NextBlock repo:^caddy$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_sym_repo-test-008-short", "raw": "sym:hasHiddenSegment repo:^cli$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_sym_repo-test-009-long", "raw": "sym:addSubjects repo:^kubernetes$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_term_dir_repo-test-000-short", "raw": "PodCertificateRequest file:^staging/src/ repo:^kubernetes$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_term_dir_repo-test-001-long", "raw": "validateEnvelope file:^core/events/ repo:^containerd$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_term_dir_repo-test-002-long", "raw": "platformAgnosticDefaultConfig file:^cmd/containerd/ repo:^containerd$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_term_dir_repo-test-003-long", "raw": "MetricsOptions file:^stats/opentelemetry/ repo:^grpc-go$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_term_dir_repo-test-004-long", "raw": "sym:leaseTimeToLiveCommandFunc file:^ctlv3/ctlv3/ repo:^etcd$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_term_dir_repo-test-005-long", "raw": "FirstSelection file:^modules/caddyhttp/ repo:^caddy$ -file:_test\\.go$", "ms": 59.4}
+{"rid": "nt_term_dir_repo-test-006-short", "raw": "sym:discovery/aws/ repo:^prometheus$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_term_dir_repo-test-007-long", "raw": "parseSpans file:^model/textparse/ repo:^prometheus$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_term_dir_repo-test-008-long", "raw": "maybeSendUpdateLocked file:^internal/xds/ repo:^grpc-go$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_term_dir_repo-test-009-long", "raw": "ContentStore file:^core/metadata/ repo:^containerd$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-000-long", "raw": "sym:openStream file:^internal/cri/io/ repo:^containerd$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-001-long", "raw": "sym:CommonImageProcessingParams file:^internal/warpc/ repo:^hugo$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-002-short", "raw": "sym:makePodDataDirs file:^pkg/kubelet not:tests/ repo:^kubernetes$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-003-long", "raw": "sym:watchProxyStream file:^server/proxy/grpcproxy/ repo:^etcd$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-004-long", "raw": "sym:readBootstrapParams file:^core/runtime/v2/ repo:^containerd$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-005-short", "raw": "sym:ResourceTypeAndNameCompletionFunc file:^staging/src/k8s\\.io/ repo:^kubernetes$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-006-long", "raw": "sym:handleSecurityConfig file:^internal/xds/balancer/ repo:^grpc-go$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-007-long", "raw": "sym:WithTypeProvider file:^staging/src/k8s\\.io/ repo:^kubernetes$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-008-short", "raw": "sym:SelfSubjectAccessReviews file:^staging/src/k8s\\.io/ repo:^kubernetes$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-009-long", "raw": "sym:HeaderConfig file:^modules/caddyhttp/push/ repo:^caddy$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-010-short", "raw": "sym:ReadStaticPodFromDisk file:^cmd/kubeadm/app/ repo:^kubernetes$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-011-long", "raw": "sym:RuleDependencyController file:^rules/ repo:^prometheus$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-012-short", "raw": "sym:NewVACProtectionController file:^pkg/controller/volume/ repo:^kubernetes$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-013-long", "raw": "sym:WithWatchBufLog file:^client/v3/ repo:^etcd$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-014-short", "raw": "sym:resourceParser file:^discovery/xds/ repo:^prometheus$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-015-long", "raw": "sym:checkHostURLs file:^server/embed/ repo:^etcd$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-016-long", "raw": "sym:BindBody file:^binding/ repo:^gin$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-017-long", "raw": "sym:jsonFrameReader file:^staging/src/k8s\\.io/ repo:^kubernetes$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-018-short", "raw": "sym:typeConverter file:^staging/src/k8s\\.io/ repo:^kubernetes$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-019-long", "raw": "sym:DependencyRules file:^rules/ repo:^prometheus$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-020-short", "raw": "sym:resourceSliceLister file:^staging/src/k8s\\.io/ repo:^kubernetes$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-021-long", "raw": "sym:ContextForChannel file:^staging/src/k8s\\.io/ repo:^kubernetes$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-022-long", "raw": "sym:convertToFloatHistogram file:^util/convertnhcb/ repo:^prometheus$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-023-long", "raw": "sym:IsFieldRelOrPermalink file:^common/constants/ repo:^hugo$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-024-short", "raw": "sym:blockStatsSchema file:^web/api/v1/ repo:^prometheus$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-025-long", "raw": "sym:handleListWatch file:^staging/src/k8s\\.io/ repo:^kubernetes$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-026-short", "raw": "sym:fsApplier file:^core/diff/apply/ repo:^containerd$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-027-long", "raw": "sym:RenderShortcodes file:^resources/page/ repo:^hugo$ -file:_test\\.go$", "ms": 61.8}
+{"rid": "nt_U_sym_dir_repo-test-028-long", "raw": "sym:viewerOwnerWithItems file:^pkg/cmd/project/ repo:^cli$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_sym_dir_repo-test-029-long", "raw": "sym:gaHandlers file:^pkg/controller/certificates/ repo:^kubernetes$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-000-short", "raw": "\"func \\\\(\\\\w+ \\\\*?outlierDetectionBalancer\\\\) successRateAlgorithm\\\\(\" repo:^grpc-go$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-001-long", "raw": "\"func \\\\(\\\\w+ \\\\*?sharedInformerFactory\\\\) ForResource\\\\(\" repo:^kubernetes$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-002-short", "raw": "\"func \\\\(\\\\w+ \\\\*?FeatureSpec\\\\) HelpString\\\\(\" repo:^kubernetes$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-003-long", "raw": "\"func \\\\(\\\\w+ \\\\*?treeIndex\\\\) unsafeGet\\\\(\" repo:^etcd$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-004-short", "raw": "\"func \\\\(\\\\w+ \\\\*?adsStreamImpl\\\\) sendNewLocked\\\\(\" repo:^grpc-go$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-005-long", "raw": "\"func \\\\(\\\\w+ \\\\*?promqlParser\\\\) ParseSeriesDesc\\\\(\" repo:^prometheus$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-006-short", "raw": "\"func \\\\(\\\\w+ \\\\*?pagesFromDataTemplateContext\\\\) EnableAllDimensions\\\\(\" repo:^hugo$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-007-long", "raw": "\"func \\\\(\\\\w+ \\\\*?cdsBalancer\\\\) closeChildPolicy\\\\(\" repo:^grpc-go$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-008-long", "raw": "\"func \\\\(\\\\w+ \\\\*?BasicDeviceApplyConfiguration\\\\) WithBindingConditions\\\\(\" repo:^kubernetes$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-009-long", "raw": "\"func \\\\(\\\\w+ \\\\*?ProviderConfig\\\\) MarkupConfig\\\\(\" repo:^hugo$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-010-short", "raw": "\"func \\\\(\\\\w+ \\\\*?mskClientAdapter\\\\) ListNodes\\\\(\" repo:^prometheus$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-011-long", "raw": "\"func \\\\(\\\\w+ \\\\*?rootCommand\\\\) resetLogs\\\\(\" repo:^hugo$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-013-short", "raw": "\"func \\\\(\\\\w+ \\\\*?SubChannel\\\\) deleteSelfIfReady\\\\(\" repo:^grpc-go$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-014-long", "raw": "\"func \\\\(\\\\w+ \\\\*?MetaAllocator\\\\) ForEach\\\\(\" repo:^kubernetes$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-015-short", "raw": "\"func \\\\(\\\\w+ \\\\*?basicPodStartupLatencyTracker\\\\) RecordImageStartedPulling\\\\(\" repo:^kubernetes$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-016-long", "raw": "\"func \\\\(\\\\w+ \\\\*?baseFileDecoratorFs\\\\) UnwrapFilesystem\\\\(\" repo:^hugo$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-017-short", "raw": "\"func \\\\(\\\\w+ \\\\*?openMetrics2Parser\\\\) parseExemplars\\\\(\" repo:^prometheus$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-018-long", "raw": "\"func \\\\(\\\\w+ \\\\*?relayServer\\\\) sendError\\\\(\" repo:^cli$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-020-short", "raw": "\"func \\\\(\\\\w+ \\\\*?addrConn\\\\) tryAllAddrs\\\\(\" repo:^grpc-go$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-021-long", "raw": "\"func \\\\(\\\\w+ \\\\*?ReleaseHandler\\\\) calculateVersions\\\\(\" repo:^hugo$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-022-short", "raw": "\"func \\\\(\\\\w+ \\\\*?HasBytesWriter\\\\) maxPatternLen\\\\(\" repo:^hugo$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-023-long", "raw": "\"func \\\\(\\\\w+ \\\\*?UnstructuredList\\\\) NewEmptyInstance\\\\(\" repo:^kubernetes$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-025-long", "raw": "\"func \\\\(\\\\w+ \\\\*?watchCache\\\\) getListResourceVersion\\\\(\" repo:^kubernetes$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-026-long", "raw": "\"func \\\\(\\\\w+ \\\\*?closedProvider\\\\) KeyMaterial\\\\(\" repo:^grpc-go$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-027-short", "raw": "\"func \\\\(\\\\w+ \\\\*?blockBaseQuerier\\\\) LabelValues\\\\(\" repo:^prometheus$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-028-long", "raw": "\"func \\\\(\\\\w+ \\\\*?BuffersPool\\\\) PutRefSeries\\\\(\" repo:^prometheus$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-029-short", "raw": "\"func \\\\(\\\\w+ \\\\*?xor2Iterator\\\\) decodeNewLeadingTrailing\\\\(\" repo:^prometheus$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-031-long", "raw": "\"func \\\\(\\\\w+ \\\\*?InlineCAPool\\\\) CertPool\\\\(\" repo:^caddy$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-032-short", "raw": "\"func \\\\(\\\\w+ \\\\*?xor2Appender\\\\) writeVDeltaKnownNonZero\\\\(\" repo:^prometheus$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_gomethod_repo-test-033-long", "raw": "\"func \\\\(\\\\w+ \\\\*?RootMappingFs\\\\) ReverseLookupComponent\\\\(\" repo:^hugo$ -file:_test\\.go$", "ms": 65.7}
+{"rid": "nt_U_err_repo-test-000-short", "raw": "\"admission depends on a Kubernetes core API client, it cannot be nil\" -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-001-long", "raw": "\"no expiration claims\" repo:^grpc-go$ -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-002-short", "raw": "\"pull request title must not be blank\" -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-003-long", "raw": "\"auth status command does not accept any arguments\" -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-004-long", "raw": "\"xds: opts\\\\.Name field must be non-empty\" -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-005-long", "raw": "\"path has no readable existing ancestor\" repo:^cli$ -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-006-short", "raw": "\"redirect not allowed\" repo:^kubernetes$ -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-008-long", "raw": "\"payload is not a github.com/golang/protobuf/proto message\" -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-009-short", "raw": "\"owned probe fixture received excessive input\" repo:^cli$ -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-010-long", "raw": "\"container UID/GID mapping entries of 0 are required but not found\" -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-011-short", "raw": "\"no snapshotter set for container\" -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-012-long", "raw": "\"events already started; new subscriptions closed\" repo:^caddy$ -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-014-short", "raw": "\"terminal adapter closed during an operation\" -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-015-long", "raw": "\"cannot register nil effectiveVersion\" repo:^kubernetes$ -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-016-short", "raw": "\"cannot checkpoint a stopped container\" repo:^containerd$ -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-017-long", "raw": "\"invalid number of arguments to ref\" repo:^hugo$ -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-019-short", "raw": "\"you must specify --image, --set-image or command arguments.\" -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-020-long", "raw": "\"OpenAPI V3 Components is nil\" -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-021-short", "raw": "\"workload item name cannot be empty\" -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-022-long", "raw": "\"some other PreBind operation failed\" -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-023-long", "raw": "\"invalid hash format\" repo:^caddy$ -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-024-long", "raw": "\"windows stats is empty\" repo:^containerd$ -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-025-short", "raw": "\"broken union structure at the top, for Exempt\" -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-026-long", "raw": "\"overview exceeds the bounded video frame count\" repo:^cli$ -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-027-short", "raw": "\"missing rest mapper\" repo:^kubernetes$ -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-028-long", "raw": "\"module value cannot be null\" repo:^caddy$ -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-029-long", "raw": "\"terminal adapter emitted malformed protocol data\" -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-030-long", "raw": "\"sync Loop took longer than expected\" repo:^kubernetes$ -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-031-short", "raw": "\"oidc: Client and EgressLookup are mutually exclusive\" -file:_test\\.go$", "ms": 54.2}
+{"rid": "nt_U_err_repo-test-032-long", "raw": "\"project_id is mandatory\" repo:^prometheus$ -file:_test\\.go$", "ms": 54.2}
+{"rid": "la_sym-test-000-short", "raw": "lang:go sym:lexHistogramDescriptor", "ms": 54.2}
+{"rid": "la_sym-test-001-long", "raw": "sym:resolveEnvironmentFile repo:^typescript$", "ms": 54.2}
+{"rid": "la_sym-test-002-short", "raw": "lang:go sym:newLogFormatRegistry", "ms": 49.7}
+{"rid": "la_sym-test-003-long", "raw": "lang:go sym:selectorEvaluationSteps", "ms": 49.7}
+{"rid": "la_sym-test-004-short", "raw": "lang:go sym:skippedNode", "ms": 49.7}
+{"rid": "la_sym-test-005-long", "raw": "lang:typescript sym:defineProject", "ms": 49.7}
+{"rid": "la_sym-test-006-short", "raw": "lang:go sym:emitCancelPodDeletionEvent", "ms": 49.7}
+{"rid": "la_sym-test-007-long", "raw": "lang:go sym:PodGroupSpec", "ms": 49.7}
+{"rid": "la_sym-test-008-short", "raw": "lang:go sym:addEndpointSlice", "ms": 49.7}
+{"rid": "la_sym-test-009-long", "raw": "lang:go sym:newHugoSites", "ms": 49.7}
+{"rid": "la_term-test-000-short", "raw": "lang:go ArbitraryArgs", "ms": 49.7}
+{"rid": "la_term-test-001-long", "raw": "lang:go containerGC", "ms": 49.7}
+{"rid": "la_term-test-002-short", "raw": "lang:typescript resolveMock", "ms": 49.7}
+{"rid": "la_term-test-003-long", "raw": "lang:go podResourceCollector", "ms": 49.7}
+{"rid": "la_term-test-004-short", "raw": "lang:typescript moveLinesTo", "ms": 49.7}
+{"rid": "la_term-test-005-long", "raw": "lang:typescript findAffectedInProject", "ms": 49.7}
+{"rid": "la_term-test-006-short", "raw": "lang:go DeviceTaintRuleStatusApplyConfiguration", "ms": 49.7}
+{"rid": "la_term-test-007-long", "raw": "lang:go encodeNestedObjects", "ms": 49.7}
+{"rid": "la_term-test-008-short", "raw": "lang:go ConvertToTable", "ms": 49.7}
+{"rid": "la_term-test-009-long", "raw": "lang:go newWatchClient", "ms": 49.7}
+{"rid": "la_err-test-003-short", "raw": "\"a Workload must be owned by its controller for garbage collection\" repo:^gin$", "ms": 49.7}
+{"rid": "la_err-test-004-long", "raw": "\"unexpected private key is unextractable\" repo:^typescript$", "ms": 49.7}
+{"rid": "la_err-test-005-short", "raw": "\"no Resource provided in transformation\" repo:^gin$", "ms": 49.7}
+{"rid": "la_err-test-006-long", "raw": "lang:go \"regexp pattern cannot be empty\"", "ms": 49.7}
+{"rid": "la_err-test-007-short", "raw": "lang:go \"fault: nil configuration message provided\"", "ms": 49.7}
+{"rid": "la_err-test-008-long", "raw": "\"Blob reporter is not supported in watch mode\" repo:^typescript$", "ms": 49.7}
+{"rid": "la_err-test-009-short", "raw": "lang:go \"namespace client is required\"", "ms": 49.7}
+{"rid": "la_err-test-010-long", "raw": "lang:go \"expected template, but none provided\"", "ms": 49.7}
+{"rid": "la_err-test-011-short", "raw": "lang:go \"token is required\"", "ms": 49.7}
+{"rid": "la_err-test-013-long", "raw": "\"Failed to extract browser runner state from the response\" repo:^typescript$", "ms": 49.7}
+{"rid": "la_term_dir-test-000-short", "raw": "lang:typescript BrowserPool file:^packages/vitest/", "ms": 49.7}
+{"rid": "la_term_dir-test-001-long", "raw": "generateToBeMessage file:^packages/expect/ repo:^vitest$", "ms": 49.7}
+{"rid": "la_term_dir-test-002-short", "raw": "lang:go historyCacheIntervalSource file:^staging/src/", "ms": 49.7}
+{"rid": "la_term_dir-test-003-long", "raw": "BaseHTMLAttributes file:^src/jsx/ repo:^typescript$", "ms": 49.7}
+{"rid": "la_term_dir-test-004-short", "raw": "CustomComparatorsToRegister file:^packages/browser/ repo:^typescript$", "ms": 49.9}
+{"rid": "la_term_dir-test-005-long", "raw": "printElementAsLeaf file:^packages/pretty-format/ repo:^typescript$", "ms": 49.9}
+{"rid": "la_term_dir-test-006-short", "raw": "lang:go EndpointSliceUpdate file:^pkg/proxy/", "ms": 49.9}
+{"rid": "la_term_dir-test-007-long", "raw": "lang:typescript createRequest file:^src/adapter/", "ms": 49.9}
+{"rid": "la_term_dir-test-008-short", "raw": "lang:typescript TapFlatReporter file:^packages/vitest/", "ms": 49.9}
+{"rid": "la_term_dir-test-009-long", "raw": "ElementChildrenAttribute file:^src/jsx/ repo:^vitex$", "ms": 49.9}
+{"rid": "la_U_fname-test-000-short", "raw": "lang:go file:dialer\\.go$", "ms": 49.9}
+{"rid": "la_U_fname-test-001-long", "raw": "lang:file file:transport\\.go$", "ms": 49.9}
+{"rid": "la_U_fname-test-002-short", "raw": "lang:go containerrestartruleonexitcodes\\.go$", "ms": 49.9}
+{"rid": "la_U_fname-test-003-long", "raw": "lang:go file:trace_options\\.go$", "ms": 49.9}
+{"rid": "la_U_fname-test-004-short", "raw": "lang:typescript trace-view\\.ts$", "ms": 49.9}
+{"rid": "la_U_fname-test-005-long", "raw": "lang:go file:queries_user\\.go$", "ms": 49.9}
+{"rid": "la_U_fname-test-006-short", "raw": "lang:go type:file file:warpc\\.go$", "ms": 49.9}
+{"rid": "la_U_fname-test-007-long", "raw": "lang:typescript plugin\\.ts$", "ms": 49.9}
+{"rid": "la_U_fname-test-008-short", "raw": "lang:go file:metrics_aws\\.go$", "ms": 49.9}
+{"rid": "la_U_fname-test-009-long", "raw": "lang:typescript resolveConfig\\.ts$", "ms": 49.9}
+{"rid": "la_U_fname-test-010-short", "raw": "lang:typescript type:file file:jsdom\\.ts$", "ms": 49.9}
+{"rid": "la_U_fname-test-011-long", "raw": "lang:go file:healthz\\.go$", "ms": 49.9}
+{"rid": "la_U_fname-test-012-short", "raw": "lang:go file:benchmark\\.go$", "ms": 49.9}
+{"rid": "la_U_fname-test-013-long", "raw": "lang:typescript index:file:_ts/", "ms": 49.9}
+{"rid": "la_U_fname-test-014-short", "raw": "lang:typescript client:file:^client/", "ms": 49.9}
+{"rid": "la_U_fname-test-015-long", "raw": "lang:typescript file:specifications\\.ts$", "ms": 49.9}
+{"rid": "la_U_fname-test-016-short", "raw": "lang:typescript state:file file:state\\.ts$", "ms": 49.9}
+{"rid": "la_U_fname-test-017-long", "raw": "lang:typescript file:helpers\\.ts$", "ms": 49.9}
+{"rid": "la_U_fname-test-018-short", "raw": "lang:go type:file file:importer\\.go$", "ms": 49.9}
+{"rid": "la_U_fname-test-019-long", "raw": "lang:go file:fileparse\\.go$", "ms": 49.9}
+{"rid": "la_U_fname-test-020-short", "raw": "lang:go type:file file:container_start\\.go$", "ms": 49.9}
+{"rid": "la_U_fname-test-021-long", "raw": "lang:file file:context\\.go$", "ms": 49.9}
+{"rid": "la_U_fname-test-022-short", "raw": "lang:typescript redirect\\.ts$", "ms": 49.9}
+{"rid": "la_U_fname-test-023-long", "raw": "lang:typescript file:stdin\\.ts$", "ms": 49.9}
+{"rid": "la_U_fname-test-024-short", "raw": "lang:typescript accept file:accept\\.ts$", "ms": 49.9}
+{"rid": "la_U_fname-test-025-long", "raw": "lang:go file:file:file:^templatedescriptor\\.go$", "ms": 49.9}
+{"rid": "la_U_fname-test-026-short", "raw": "lang:typescript coverage:file:^coverage\\.ts$", "ms": 60.9}
+{"rid": "la_U_fname-test-027-long", "raw": "lang:go file:router\\.go$", "ms": 60.9}
+{"rid": "la_U_fname-test-028-short", "raw": "type:file file:module-diagnostic\\.ts$ repo:^typescript$", "ms": 60.9}
+{"rid": "la_U_fname-test-029-long", "raw": "lang:go file:subsequence\\.go$", "ms": 60.9}
+{"rid": "la_U_gomethod-test-001-short", "raw": "\"func \\\\(\\\\w+ \\\\*?CloudNodeLifecycleController\\\\) shutdownInCloudProvider\\\\(\" repo:^gin$", "ms": 60.9}
+{"rid": "la_U_gomethod-test-002-long", "raw": "lang:go \"func \\\\(\\\\w+ \\\\*?mockServer\\\\) proxyURL\\\\(\"", "ms": 60.9}
+{"rid": "la_U_gomethod-test-003-short", "raw": "\"func \\\\(\\\\w+ \\\\*?CronJobSpecApplyConfiguration\\\\) WithSchedule\\\\(\" repo:^gin$", "ms": 60.9}
+{"rid": "la_U_gomethod-test-004-long", "raw": "\"func \\\\(\\\\w+ \\\\*?DaemonSetStatusApplyConfiguration\\\\) WithDesiredNumberScheduled\\\\(\" repo:^kubernetes$", "ms": 60.9}
+{"rid": "la_U_gomethod-test-005-short", "raw": "lang:go \"filterChainFromConfig\\\\.\"", "ms": 60.9}
+{"rid": "la_U_gomethod-test-006-long", "raw": "\"func \\\\(\\\\w+ \\\\*?persistentVolumeOrderedIndex\\\\) listByAccessModes\\\\(\" repo:^kubernetes$", "ms": 60.9}
+{"rid": "la_U_gomethod-test-007-short", "raw": "\"func \\\\(\\\\w+ \\\\*?SelectionPredicate\\\\) MatchesSingle\\\\(\" repo:^vitul$", "ms": 60.9}
+{"rid": "la_U_gomethod-test-008-long", "raw": "lang:go \"func \\\\(\\\\w+ \\\\*?unstructuredMapList\\\\) getMap\\\\(\" repo:^gin$", "ms": 60.9}
+{"rid": "la_U_gomethod-test-009-short", "raw": "\"func \\\\(\\\\w+ \\\\*?BlockMetaCompaction\\\\) SetOutOfOrder\\\\(\" repo:^gin$", "ms": 60.9}
+{"rid": "la_U_gomethod-test-010-long", "raw": "\"func \\\\(\\\\w+ \\\\*?NetworkPolicyPortApplyConfiguration\\\\) WithProtocol\\\\(\" repo:^gin$", "ms": 60.9}
+{"rid": "la_U_gomethod-test-011-short", "raw": "\"func \\\\(\\\\w+ \\\\*?AuditContext\\\\) LogImpersonatedUser\\\\(\" repo:^gin$", "ms": 60.9}
+{"rid": "la_U_gomethod-test-012-long", "raw": "lang:go \"func \\\\(\\\\w+ \\\\*?RepoMetadataResult\\\\) v1ProjectNameToID\\\\(\" repo:^gin$", "ms": 60.9}
+{"rid": "la_U_gomethod-test-013-short", "raw": "\"func \\\\(\\\\w+ \\\\*?resourceMetricsCollector\\\\) collectNodeSwapMetrics\\\\(\" repo:^gin$", "ms": 60.9}
+{"rid": "la_U_gomethod-test-014-long", "raw": "lang:go \"func \\\\(\\\\w+ \\\\*?fakeReplicaSets\\\\) GetScale\\\\(\"", "ms": 60.9}
+{"rid": "la_U_gomethod-test-015-short", "raw": "lang:go \"func \\\\(\\\\w+ \\\\*?bucketBuffer\\\\) CopyUsed\\\\(\"", "ms": 60.9}
+{"rid": "la_U_gomethod-test-016-long", "raw": "lang:go \"func \\\\(\\\\w+ \\\\*?chanClientStream\\\\) CloseSend\\\\(\"", "ms": 60.9}
+{"rid": "la_U_gomethod-test-017-short", "raw": "lang:go \"func \\\\(\\\\w+ \\\\*?helperContentNode\\\\) isPageNode\\\\(\" repo:^gin$", "ms": 60.9}
+{"rid": "la_U_gomethod-test-018-long", "raw": "lang:go \"func \\\\(\\\\w+ \\\\*?HorizontalController\\\\) deleteHPA\\\\(\" repo:^kubernetes$", "ms": 60.9}
+{"rid": "la_U_gomethod-test-019-short", "raw": "lang:go \"func \\\\(\\\\w+ \\\\*?CRConverterFactory\\\\) NewConverter\\\\(\"", "ms": 60.9}
+{"rid": "la_U_gomethod-test-020-long", "raw": "lang:go \"func \\\\(\\\\w+ \\\\*?operationExecutor\\\\) AttachVolume\\\\(\"", "ms": 60.9}
+{"rid": "la_U_gomethod-test-021-short", "raw": "lang:go \"func \\\\(\\\\w+ \\\\*?jwtAuthenticator\\\\) getUID\\\\(\"", "ms": 60.9}
+{"rid": "la_U_gomethod-test-022-long", "raw": "lang:go \"func \\\\(\\\\w+ \\\\*?LimitRangeSpecApplyConfiguration\\\\) WithLimits\\\\(\" repo:^gin$", "ms": 60.9}
+{"rid": "la_U_gomethod-test-023-short", "raw": "lang:go \"func \\\\(\\\\w+ \\\\*?customResourceStrategy\\\\) selectableFields\\\\(\" repo:^kubernetes$", "ms": 60.9}
+{"rid": "la_U_gomethod-test-024-long", "raw": "\"func \\\\(\\\\w+ \\\\*?baseTimeoutWriter\\\\) CloseNotify\\\\(\" repo:^gin$", "ms": 60.9}
+{"rid": "la_U_gomethod-test-025-short", "raw": "lang:go \"func \\\\(\\\\w+ \\\\*?ZookeeperTreeCache\\\\) recursiveDelete\\\\(\"", "ms": 60.9}
+{"rid": "la_U_gomethod-test-026-long", "raw": "\"func \\\\(\\\\w+ \\\\*?csiDriverClient\\\\) NodePublishVolume\\\\(\" repo:^containerd$", "ms": 60.9}
+{"rid": "la_U_gomethod-test-027-short", "raw": "lang:go \"func \\\\(\\\\w+ \\\\*?authBackend\\\\) CreateAuthBuckets\\\\(\" repo:^gin$", "ms": 60.9}
+{"rid": "la_U_gomethod-test-028-long", "raw": "lang:go GenerateWebService file:^WrappedHandler\\\\ type:file\\\\", "ms": 60.9}
+{"rid": "la_U_gomethod-test-029-short", "raw": "lang:go \"func \\\\(\\\\w+ \\\\*?importGraph\\\\) removeNodes\\\\(\"", "ms": 52.0}
+{"rid": "la_U_gomethod-test-031-long", "raw": "lang:go \"MakeStaticPathRelative\"", "ms": 52.0}
+{"rid": "la_U_err_repo-test-000-short", "raw": "\"name cannot be provided when a path is specified\" repo:^kubernetes$", "ms": 52.0}
+{"rid": "la_U_err_repo-test-001-long", "raw": "\"Execution stack is empty, this should never happen\" repo:^vitest$", "ms": 52.0}
+{"rid": "la_U_err_repo-test-002-short", "raw": "\"no match[] parameter provided\" repo:^prometheus$", "ms": 52.0}
+{"rid": "la_U_err_repo-test-003-long", "raw": "lang:go \"could not determine repository host\"", "ms": 52.0}
+{"rid": "la_U_err_repo-test-004-short", "raw": "DATA frame with stream ID 0 repo:^grpc-go$", "ms": 52.0}
+{"rid": "la_U_err_repo-test-005-long", "raw": "lang:go \"terminal capability probe failed\"", "ms": 52.0}
+{"rid": "la_U_err_repo-test-006-short", "raw": "\"there is already a transport or dialer configured\" repo:^kubernetes$", "ms": 52.0}
+{"rid": "la_U_err_repo-test-007-long", "raw": "\"Negative numbers are not supported\" repo:^vitest$", "ms": 52.0}
+{"rid": "la_U_err_repo-test-008-short", "raw": "lang:go \"invalid mount specification: expected key=val\"", "ms": 52.0}
+{"rid": "la_U_err_repo-test-009-long", "raw": "lang:go \"timed out waiting for initial discovery sync\"", "ms": 52.0}
+{"rid": "la_U_err_repo-test-010-short", "raw": "\"MP4 frame rate or duration differs from the session timeline\" repo:^cli$", "ms": 52.0}
+{"rid": "la_U_err_repo-test-011-long", "raw": "lang:go \"missing target path\"", "ms": 52.0}
+{"rid": "la_U_err_repo-test-012-short", "raw": "\"extractCRLIssuer: invalid ASN.1 encoding\" repo:^grpc-go$", "ms": 52.0}
+{"rid": "la_U_err_repo-test-013-long", "raw": "lang:go \"grpctransport: ServerURI is not set in ServerIdentifier\"", "ms": 52.0}
+{"rid": "la_U_err_repo-test-014-short", "raw": "\"tls argument was not a string\" repo:^caddy$", "ms": 52.0}
+{"rid": "la_U_err_repo-test-015-long", "raw": "lang:go \"lease ID must be 8-byte\"", "ms": 52.0}
+{"rid": "la_U_err_repo-test-016-short", "raw": "\"shortcode has no name\" repo:^hugo$", "ms": 52.0}
+{"rid": "la_U_err_repo-test-017-long", "raw": "\"object is not an endpointslice\" repo:^prometheus$", "ms": 52.0}
+{"rid": "la_U_err_repo-test-018-short", "raw": "\"invalid arguments to Seq\" repo:^hugo$", "ms": 52.0}
+{"rid": "la_U_err_repo-test-019-long", "raw": "trailing data after IssuingDistributionPoint extension\" repo:^grpc-go$", "ms": 52.0}
+{"rid": "la_U_err_repo-test-020-short", "raw": "\"an empty namespace may not be set when a resource name is provided\" repo:^kubernetes$", "ms": 52.0}
+{"rid": "la_U_err_repo-test-021-long", "raw": "\"query result is not a Scalar\" repo:^prometheus$", "ms": 52.0}
+{"rid": "la_U_err_repo-test-022-short", "raw": "\"package is not added\" repo:^caddy$", "ms": 52.0}
+{"rid": "la_U_err_repo-test-023-long", "raw": "\"function GetCertificates must be specified\" repo:^grpc-go$", "ms": 52.0}
+{"rid": "la_U_err_repo-test-024-long", "raw": "\"invalid method name: should start with /\" repo:^grpc-go$", "ms": 52.0}
+{"rid": "la_U_err_repo-test-025-long", "raw": "lang:go \"could not find any host configurations\"", "ms": 52.0}
+{"rid": "la_U_err_repo-test-026-short", "raw": "\"redirected HTTP request on HTTPS port\" repo:^caddy$", "ms": 52.0}
+{"rid": "la_U_err_repo-test-027-long", "raw": "\"xDS TLS credentials only support one mode\" repo:^grpc-go$", "ms": 52.0}
+{"rid": "la_U_err_repo-test-028-short", "raw": "lang:go \"DRA plugin was stopped\"", "ms": 52.0}
+{"rid": "la_U_err_repo-test-029-long", "raw": "lang:go \"no hostname detected\"", "ms": 52.0}

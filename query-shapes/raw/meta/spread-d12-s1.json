@@ -1,0 +1,171 @@
+{
+ "kind": "train",
+ "name": "spread-d12-s1",
+ "started": "2026-12-30 19:32:35",
+ "mlx": "0.33.0",
+ "test_sha": "455477d3fc0c0e7204b946406ea26491ca44ac9274feca52ad2f00daa2cc8784",
+ "run": {
+  "arm": "spread",
+  "dose": 12,
+  "seed": 1,
+  "name": "spread-d12-s1"
+ },
+ "model": "mlx-community/Qwen2.5-Coder-1.5B-Instruct-bf16",
+ "load_s": 0.4670283794403076,
+ "steps": 250,
+ "batch": 8,
+ "lr": 0.0001,
+ "layers": 16,
+ "lora": {
+  "rank": 16,
+  "scale": 20.0,
+  "dropout": 0.05
+ },
+ "stream_sha": "278562cfaca89e710d6117d1fdec8fd4f68741485371892d95750b600860625a",
+ "repair_slots": {
+  "or": 15,
+  "notest": 15,
+  "lang": 15
+ },
+ "repair_examples_seen": {
+  "or": 12,
+  "notest": 12,
+  "lang": 12
+ },
+ "repair_rids": [
+  "la_err-train-093-long",
+  "la_err-train-112-short",
+  "la_err-train-132-short",
+  "la_sym-train-020-short",
+  "la_sym-train-035-long",
+  "la_sym-train-051-long",
+  "la_term-train-001-long",
+  "la_term-train-015-long",
+  "la_term-train-050-short",
+  "la_term_dir-train-002-short",
+  "la_term_dir-train-014-short",
+  "la_term_dir-train-097-long",
+  "nt_err-train-033-long",
+  "nt_err-train-034-short",
+  "nt_err-train-058-short",
+  "nt_sym_repo-train-014-long",
+  "nt_sym_repo-train-140-long",
+  "nt_sym_repo-train-145-long",
+  "nt_term_dir_repo-train-009-long",
+  "nt_term_dir_repo-train-018-short",
+  "nt_term_dir_repo-train-027-long",
+  "nt_term_repo-train-065-long",
+  "nt_term_repo-train-079-long",
+  "nt_term_repo-train-100-short",
+  "or_bare-train-003-long",
+  "or_bare-train-023-long",
+  "or_bare-train-038-short",
+  "or_dir_repo-train-016-short",
+  "or_dir_repo-train-077-long",
+  "or_dir_repo-train-079-long",
+  "or_file_repo-train-007-short",
+  "or_file_repo-train-065-long",
+  "or_file_repo-train-077-long",
+  "or_repo-train-049-long",
+  "or_repo-train-061-long",
+  "or_repo-train-080-short"
+ ],
+ "train_s": 158.61917400360107,
+ "loss": [
+  {
+   "iteration": 25.0,
+   "train_loss": 0.46997,
+   "learning_rate": 0.0001,
+   "iterations_per_second": 1.6021,
+   "tokens_per_second": 239.09688,
+   "trained_tokens": 3731.0,
+   "peak_memory": 10.96466
+  },
+  {
+   "iteration": 50.0,
+   "train_loss": 0.14239,
+   "learning_rate": 0.0001,
+   "iterations_per_second": 1.60361,
+   "tokens_per_second": 238.29653,
+   "trained_tokens": 7446.0,
+   "peak_memory": 10.96466
+  },
+  {
+   "iteration": 75.0,
+   "train_loss": 0.10905,
+   "learning_rate": 0.0001,
+   "iterations_per_second": 1.57099,
+   "tokens_per_second": 243.18849,
+   "trained_tokens": 11316.0,
+   "peak_memory": 10.96466
+  },
+  {
+   "iteration": 100.0,
+   "train_loss": 0.0582,
+   "learning_rate": 0.0001,
+   "iterations_per_second": 1.58593,
+   "tokens_per_second": 231.67288,
+   "trained_tokens": 14968.0,
+   "peak_memory": 10.96466
+  },
+  {
+   "iteration": 125.0,
+   "train_loss": 0.05322,
+   "learning_rate": 0.0001,
+   "iterations_per_second": 1.58268,
+   "tokens_per_second": 234.42691,
+   "trained_tokens": 18671.0,
+   "peak_memory": 10.96466
+  },
+  {
+   "iteration": 150.0,
+   "train_loss": 0.05277,
+   "learning_rate": 0.0001,
+   "iterations_per_second": 1.57746,
+   "tokens_per_second": 246.21046,
+   "trained_tokens": 22573.0,
+   "peak_memory": 10.96469
+  },
+  {
+   "iteration": 175.0,
+   "train_loss": 0.0487,
+   "learning_rate": 0.0001,
+   "iterations_per_second": 1.56897,
+   "tokens_per_second": 236.22426,
+   "trained_tokens": 26337.0,
+   "peak_memory": 10.96469
+  },
+  {
+   "iteration": 200.0,
+   "train_loss": 0.04588,
+   "learning_rate": 0.0001,
+   "iterations_per_second": 1.58201,
+   "tokens_per_second": 236.85872,
+   "trained_tokens": 30080.0,
+   "peak_memory": 10.96469
+  },
+  {
+   "iteration": 225.0,
+   "train_loss": 0.01389,
+   "learning_rate": 0.0001,
+   "iterations_per_second": 1.53936,
+   "tokens_per_second": 233.18214,
+   "trained_tokens": 33867.0,
+   "peak_memory": 10.96477
+  },
+  {
+   "iteration": 250.0,
+   "train_loss": 0.00819,
+   "learning_rate": 0.0001,
+   "iterations_per_second": 1.55743,
+   "tokens_per_second": 235.42057,
+   "trained_tokens": 37646.0,
+   "peak_memory": 10.96477
+  }
+ ],
+ "trainable": 10551296,
+ "adapter_sha": "1b9665cf8551eb47f3ad18c9b76e1c8540d2ebed175f7abaa6c1f8737a8f12ff",
+ "predict_s": 28.84414792060852,
+ "total_s": 188.45530009269714,
+ "peak_gb": 10.96477374
+}

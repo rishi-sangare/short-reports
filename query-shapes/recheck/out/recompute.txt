@@ -1,0 +1,145 @@
+PRIMARY: whole query right, dose 40, 270 unseen-frame items, spread minus one-frame, points
+  pooled  spread   23.7  one   12.4  diff  +11.3  [  +2.4,  +20.2]  p 0.0242
+  or      spread    3.9  one    1.2  diff   +2.6  [  -1.5,   +6.8]  p 0.1508  STUCK
+  notest  spread   60.7  one   35.8  diff  +24.9  [  -4.4,  +54.2]  p 0.0780
+  lang    spread    6.4  one    0.0  diff   +6.4  [  +1.3,  +11.4]  p 0.0247
+  outcome by the rule: spread better (the gain may be small)
+  seed differences: +16.3 +14.4 +4.8 +24.4 +11.9 -6.7 -6.7 +31.9; sign-flip p 0.0625 (beside the rule, not used)
+  parts of the variance: run 1.019e-03, item 4.801e-05, counted twice 4.423e-05
+
+SECONDARY: operator clause right, same items and interval
+  pooled  spread   47.5  one   17.2  diff  +30.3  [ +19.6,  +40.9]
+  or      spread    5.8  one    5.8  diff   +0.0  [  -4.8,   +4.8]
+  notest  spread   78.6  one   43.6  diff  +35.0  [  +3.0,  +67.0]
+  lang    spread   58.1  one    2.2  diff  +55.8  [ +36.8,  +74.8]
+  wording 'the operator carried over better' allowed: True
+  four kinds, percent of answers: all right | operator right, other clause wrong | operator wrong, rest right | both wrong
+    zero-d0      or         0.0 |    0.0 |   66.1 |   33.9
+    zero-d0      notest     0.0 |    0.0 |   91.7 |    8.3
+    zero-d0      lang       0.0 |    0.0 |   30.8 |   69.2
+    spread-d12   or         1.7 |    3.3 |   49.4 |   45.6
+    spread-d12   notest     0.0 |    0.0 |   91.7 |    8.3
+    spread-d12   lang       0.0 |    0.6 |   30.0 |   69.4
+    one-d12      or         0.6 |    0.0 |   74.4 |   25.0
+    one-d12      notest     1.1 |    0.6 |   84.4 |   13.9
+    one-d12      lang       0.0 |   12.8 |   16.1 |   71.1
+    spread-d40   or         3.9 |    1.9 |   61.1 |   33.1
+    spread-d40   notest    60.7 |   17.9 |   18.5 |    2.9
+    spread-d40   lang       6.4 |   51.7 |   13.9 |   28.1
+    one-d40      or         1.2 |    4.6 |   55.6 |   38.6
+    one-d40      notest    35.8 |    7.8 |   52.1 |    4.3
+    one-d40      lang       0.0 |    2.2 |   27.6 |   70.1
+    spread-d160  or         4.4 |    7.8 |   68.9 |   18.9
+    spread-d160  notest    73.9 |   26.1 |    0.0 |    0.0
+    spread-d160  lang      13.3 |   24.4 |   30.0 |   32.2
+    one-d160     or         1.1 |    1.7 |   47.2 |   50.0
+    one-d160     notest    91.7 |    6.7 |    0.6 |    1.1
+    one-d160     lang       0.0 |   50.6 |   14.4 |   35.0
+
+GATES
+  1: old shapes, zero seed 0:   95.6 (mark 80): pass
+  2: or      operator clause right without repair, 4 runs    0.0 (exact    0.0): pass
+  2: notest  operator clause right without repair, 4 runs    0.0 (exact    0.0): pass
+  2: lang    operator clause right without repair, 4 runs    0.0 (exact    0.0): pass
+  3: spread-d12  old shapes   91.1, change from zero -2.8: ok
+  3: one-d12     old shapes   88.9, change from zero -5.0: ok
+  3: spread-d40  old shapes   94.2, change from zero +0.3: ok
+  3: one-d40     old shapes   92.9, change from zero -1.0: ok
+  3: spread-d160 old shapes   95.6, change from zero +1.7: ok
+  3: one-d160    old shapes   93.3, change from zero -0.6: ok
+
+OVER-USE: share of answers with an operator that was not asked for (old shapes; all items)
+  zero-d0         0.0    0.0   old shapes by operator: or   0.0 notest   0.0 lang   0.0
+  spread-d12      0.0    0.4   old shapes by operator: or   0.0 notest   0.0 lang   0.0
+  one-d12         1.1    1.8   old shapes by operator: or   0.0 notest   0.0 lang   1.1
+  spread-d40      0.6    0.8   old shapes by operator: or   0.3 notest   0.1 lang   0.1
+  one-d40         0.0    0.1   old shapes by operator: or   0.0 notest   0.0 lang   0.0
+  spread-d160     0.0    0.2   old shapes by operator: or   0.0 notest   0.0 lang   0.0
+  one-d160        0.0    0.2   old shapes by operator: or   0.0 notest   0.0 lang   0.0
+
+EXPLORATORY, no tests
+Dose curve, whole query right on unseen frames; every seed; examples mixed into a fixed 250-step run
+  zero-d0      mean    0.0  (seeds 0,1:    0.0)  or   0.0 notest   0.0 lang   0.0  seeds:   0.0   0.0   0.0   0.0
+  spread-d12   mean    0.6  (seeds 0,1:    0.6)  or   1.7 notest   0.0 lang   0.0  seeds:   0.0   1.1
+  one-d12      mean    0.6  (seeds 0,1:    0.6)  or   0.6 notest   1.1 lang   0.0  seeds:   0.7   0.4
+  spread-d40   mean   23.7  (seeds 0,1:   25.6)  or   3.9 notest  60.7 lang   6.4  seeds:  26.7  24.4  34.1  24.4  20.4  23.0   4.4  31.9
+  one-d40      mean   12.4  (seeds 0,1:   10.2)  or   1.2 notest  35.8 lang   0.0  seeds:  10.4  10.0  29.3   0.0   8.5  29.6  11.1   0.0
+  spread-d160  mean   30.6  (seeds 0,1:   30.6)  or   4.4 notest  73.9 lang  13.3  seeds:  34.8  26.3
+  one-d160     mean   30.9  (seeds 0,1:   30.9)  or   1.1 notest  91.7 lang   0.0  seeds:  31.1  30.7
+Each frame alone: zero | spread d40 | one d40 (whole query; operator clause)
+  old_sym_repo             98.3 |  97.5 |  95.0
+  old_err_repo             86.7 |  90.0 |  89.2
+  old_file_repo            98.3 |  99.2 |  97.5
+  old_term_dir             95.0 |  90.8 |  90.8
+  old_sym_dir              96.7 |  98.3 |  97.5
+  old_gomethod             88.3 |  89.2 |  87.5
+  or_dir_repo               0.0 |  62.5 |  23.8  ;    0.0 |  66.2 |  30.0
+  or_repo                   0.0 |  55.0 |  26.2  ;    0.0 |  87.5 |  71.2
+  or_file_repo              0.0 |  31.2 |  15.0  ;    0.0 |  57.5 |  52.5
+  or_bare                   0.0 |  60.0 |  23.8  ;    0.0 |  81.2 |  67.5
+  or_U_symsym_repo          0.0 |   0.0 |   0.0  ;    0.0 |   0.0 |   0.0
+  or_U_three_repo           0.0 |  11.7 |   3.8  ;    0.0 |  17.5 |  17.5
+  or_U_symsym_dir_repo      0.0 |   0.0 |   0.0  ;    0.0 |   0.0 |   0.0
+  nt_err                    0.0 |  75.0 |  25.0  ;    0.0 |  82.5 |  60.0
+  nt_term_repo              0.0 |  72.5 |  46.2  ;    0.0 |  80.0 |  63.7
+  nt_sym_repo               0.0 |  81.2 |  50.0  ;    0.0 |  81.2 |  52.5
+  nt_term_dir_repo          0.0 |  73.8 |  35.0  ;    0.0 |  83.8 |  40.0
+  nt_U_sym_dir_repo         0.0 |  75.8 |  35.8  ;    0.0 |  79.2 |  37.5
+  nt_U_gomethod_repo        0.0 |  68.8 |  22.5  ;    0.0 |  77.1 |  27.5
+  nt_U_err_repo             0.0 |  37.5 |  49.2  ;    0.0 |  79.6 |  65.8
+  la_sym                    0.0 |  77.5 |  23.8  ;    0.0 |  86.2 |  25.0
+  la_term                   0.0 |  80.0 |  30.0  ;    0.0 |  96.2 |  65.0
+  la_err                    0.0 |  80.0 |  16.2  ;    0.0 |  81.2 |  16.2
+  la_term_dir               0.0 |  78.8 |  12.5  ;    0.0 |  82.5 |  43.8
+  la_U_fname                0.0 |   2.9 |   0.0  ;    0.0 |  62.5 |   4.6
+  la_U_gomethod             0.0 |  13.3 |   0.0  ;    0.0 |  60.0 |   0.0
+  la_U_err_repo             0.0 |   2.9 |   0.0  ;    0.0 |  51.7 |   2.1
+Repair frames at dose 40: one-frame arm on its own frame | on the other three | spread arm on all four
+  or        80.0 |   2.9 |  52.2
+  notest    92.5 |  21.2 |  75.6
+  lang      77.5 |   1.7 |  79.1
+  pooled    83.3 |   8.6 |  69.0
+Four frame combinations, 2 runs each, unseen frames: one-frame arm | spread arm, same seeds. No claim about a single frame
+  or_dir_repo+nt_term_repo+la_err             9.4 |  23.5   one by operator: or   3.9 notest  24.4 lang   0.0
+  or_repo+nt_sym_repo+la_term_dir            19.8 |  23.7   one by operator: or   1.1 notest  58.3 lang   0.0
+  or_file_repo+nt_term_dir_repo+la_sym       20.2 |  19.3   one by operator: or   0.0 notest  60.6 lang   0.0
+  or_bare+nt_err+la_term                      0.0 |  28.1   one by operator: or   0.0 notest   0.0 lang   0.0
+Wrong answers on unseen frames that are valid queries with the operator missing; count / wrong answers
+  zero-d0       or 335/360 =93.1%  notest 354/360 =98.3%  lang 354/360 =98.3%  pooled 1043/1080 =96.6%
+  spread-d12    or 89/177 =50.3%  notest 177/180 =98.3%  lang 176/180 =97.8%  pooled 442/537 =82.3%
+  one-d12       or 153/179 =85.5%  notest 174/178 =97.8%  lang 143/180 =79.4%  pooled 470/537 =87.5%
+  spread-d40    or 295/692 =42.6%  notest 147/283 =51.9%  lang 278/674 =41.2%  pooled 720/1649 =43.7%
+  one-d40       or 321/711 =45.1%  notest 400/462 =86.6%  lang 689/720 =95.7%  pooled 1410/1893 =74.5%
+  spread-d160   or 45/172 =26.2%  notest 0/47 =0.0%  lang 99/156 =63.5%  pooled 144/375 =38.4%
+  one-d160      or 18/178 =10.1%  notest 1/15 =6.7%  lang 86/180 =47.8%  pooled 105/373 =28.2%
+  answers without a file set entry: 0
+Same full file set as the gold query, unseen frames: share of all | share of wrong answers
+  zero-d0            41.5 |  41.5
+  spread-d12         46.3 |  46.0
+  one-d12            36.3 |  35.9
+  spread-d40         53.1 |  38.5
+  one-d40            46.2 |  38.6
+  spread-d160        57.2 |  38.4
+  one-d160           52.2 |  30.8
+  base-1.5b-8shot    33.3 |  20.7
+  base-7b-8shot      55.6 |  28.6
+File sets cannot show a dropped operator: gold query without its operator has the same files (for 'or': first name only)
+  or      8 of 90 (0 without an entry)
+  notest  81 of 90 (0 without an entry)
+  lang    90 of 90 (0 without an entry)
+Untuned baselines, one run each, 8 examples in the prompt: unseen | repair frames | old shapes; unseen by operator (operator clause)
+  base-1.5b-8shot    15.9 |  30.8 |  18.9   or  12.2 (15.6) notest  25.6 (94.4) lang  10.0 (55.6)
+  base-7b-8shot      37.8 |  66.7 |  50.0   or  45.6 (48.9) notest  38.9 (94.4) lang  28.9 (98.9)
+
+SENSITIVITY of the pooled primary difference
+  as planned                                    +11.3  [  +2.4,  +20.2]
+  without taking off the part counted twice     +11.3  [  +2.2,  +20.4]
+  item part may go below zero (no floor)        +11.3  [  +2.4,  +20.2]
+  run noise only                                +11.3  [  +2.4,  +20.2]
+  items as one group, not by frame              +11.3  [  +2.0,  +20.6]
+  older rule, all 8 seeds as noise              +11.3  [  -0.2,  +22.8]
+  strict first line                             +11.3  [  +2.4,  +20.2]
+  scored with the frozen canon.py               +11.3  [  +2.4,  +20.2]
+  answers that change with the strict first line: 0; my reader and canon.py disagree on 0 exact and 0 operator scores
+
+HAND CHECK: 50 rows in hand_check.jsonl (plan: 50). Read the count of disagreements from the reader's notes.

@@ -1,0 +1,5505 @@
+{
+ "config": {
+  "steps": 250,
+  "drop160": false,
+  "fallback": false
+ },
+ "n_test": 480,
+ "n_unseen": 270,
+ "sesoi": 0.1,
+ "runs_found": [
+  "one-d12-s0",
+  "one-d12-s1",
+  "one-d160-s0",
+  "one-d160-s1",
+  "one-d40-s0",
+  "one-d40-s1",
+  "one-d40-s2",
+  "one-d40-s3",
+  "one-d40-s4",
+  "one-d40-s5",
+  "one-d40-s6",
+  "one-d40-s7",
+  "spread-d12-s0",
+  "spread-d12-s1",
+  "spread-d160-s0",
+  "spread-d160-s1",
+  "spread-d40-s0",
+  "spread-d40-s1",
+  "spread-d40-s2",
+  "spread-d40-s3",
+  "spread-d40-s4",
+  "spread-d40-s5",
+  "spread-d40-s6",
+  "spread-d40-s7",
+  "zero-d0-s0",
+  "zero-d0-s1",
+  "zero-d0-s2",
+  "zero-d0-s3"
+ ],
+ "by_operator": {
+  "or": {
+   "spread": 0.0389,
+   "one_frame": 0.0125,
+   "difference": 0.0264,
+   "ci95": [
+    -0.0149,
+    0.0677
+   ],
+   "se": 0.0149,
+   "p": 0.15085,
+   "stuck": "floor",
+   "seed_differences": [
+    0.0222,
+    0.0,
+    0.0111,
+    0.0556,
+    0.0,
+    0.0778,
+    0.0444,
+    0.0
+   ]
+  },
+  "notest": {
+   "spread": 0.6069,
+   "one_frame": 0.3583,
+   "difference": 0.2486,
+   "ci95": [
+    -0.0444,
+    0.5417
+   ],
+   "se": 0.1055,
+   "p": 0.07805,
+   "stuck": null,
+   "seed_differences": [
+    0.3444,
+    0.4333,
+    0.0556,
+    0.6111,
+    0.3556,
+    -0.2889,
+    -0.3333,
+    0.8111
+   ]
+  },
+  "lang": {
+   "spread": 0.0639,
+   "one_frame": 0.0,
+   "difference": 0.0639,
+   "ci95": [
+    0.0133,
+    0.1145
+   ],
+   "se": 0.0182,
+   "p": 0.02473,
+   "stuck": null,
+   "seed_differences": [
+    0.1222,
+    0.0,
+    0.0778,
+    0.0667,
+    0.0,
+    0.0111,
+    0.0889,
+    0.1444
+   ]
+  }
+ },
+ "primary": {
+  "measure": "exact match after canonicalising, 9 unseen frames, 40 examples per operator",
+  "spread": 0.2366,
+  "one_frame": 0.1236,
+  "difference": 0.113,
+  "ci95": [
+   0.0242,
+   0.2018
+  ],
+  "se": 0.032,
+  "p": 0.02418,
+  "stuck": null,
+  "seed_differences": [
+   0.163,
+   0.1444,
+   0.0481,
+   0.2444,
+   0.1185,
+   -0.0667,
+   -0.0667,
+   0.3185
+  ],
+  "p_signflip_not_used": 0.0625,
+  "verdict": "spread_better",
+  "operators_at_floor_or_ceiling": {
+   "or": "floor"
+  },
+  "difference_or_only": {
+   "difference": 0.0264,
+   "ci95": [
+    -0.0149,
+    0.0677
+   ],
+   "stuck": "floor"
+  },
+  "operator_clause_moves_the_same_way": true
+ },
+ "operator_clause": {
+  "all": {
+   "spread": 0.475,
+   "one_frame": 0.1722,
+   "difference": 0.3028,
+   "ci95": [
+    0.1962,
+    0.4094
+   ],
+   "se": 0.0384,
+   "p": 0.0014,
+   "stuck": null,
+   "seed_differences": [
+    0.437,
+    0.4037,
+    0.137,
+    0.5037,
+    0.2333,
+    0.2852,
+    -0.0556,
+    0.4778
+   ]
+  },
+  "or": {
+   "spread": 0.0583,
+   "one_frame": 0.0583,
+   "difference": 0.0,
+   "ci95": [
+    -0.0479,
+    0.0479
+   ],
+   "se": 0.0172,
+   "p": 1.0,
+   "stuck": null,
+   "seed_differences": [
+    0.0556,
+    0.0111,
+    0.0333,
+    -0.1111,
+    -0.0444,
+    0.0778,
+    0.0222,
+    -0.0444
+   ]
+  },
+  "notest": {
+   "spread": 0.7861,
+   "one_frame": 0.4361,
+   "difference": 0.35,
+   "ci95": [
+    0.0298,
+    0.6702
+   ],
+   "se": 0.1153,
+   "p": 0.0386,
+   "stuck": null,
+   "seed_differences": [
+    0.6556,
+    0.6444,
+    0.0333,
+    0.7222,
+    0.3778,
+    -0.1333,
+    -0.3556,
+    0.8556
+   ]
+  },
+  "lang": {
+   "spread": 0.5806,
+   "one_frame": 0.0222,
+   "difference": 0.5583,
+   "ci95": [
+    0.3685,
+    0.7482
+   ],
+   "se": 0.0684,
+   "p": 0.00122,
+   "stuck": null,
+   "seed_differences": [
+    0.6,
+    0.5556,
+    0.3444,
+    0.9,
+    0.3667,
+    0.9111,
+    0.1667,
+    0.6222
+   ]
+  }
+ },
+ "answer_kinds": {
+  "spread:or": {
+   "all right": 28,
+   "operator right, another clause wrong": 14,
+   "operator wrong, rest right": 440,
+   "both wrong": 238
+  },
+  "spread:notest": {
+   "all right": 437,
+   "operator right, another clause wrong": 129,
+   "operator wrong, rest right": 133,
+   "both wrong": 21
+  },
+  "spread:lang": {
+   "all right": 46,
+   "operator right, another clause wrong": 372,
+   "operator wrong, rest right": 100,
+   "both wrong": 202
+  },
+  "one:or": {
+   "all right": 9,
+   "operator right, another clause wrong": 33,
+   "operator wrong, rest right": 400,
+   "both wrong": 278
+  },
+  "one:notest": {
+   "all right": 258,
+   "operator right, another clause wrong": 56,
+   "operator wrong, rest right": 375,
+   "both wrong": 31
+  },
+  "one:lang": {
+   "all right": 0,
+   "operator right, another clause wrong": 16,
+   "operator wrong, rest right": 199,
+   "both wrong": 505
+  }
+ },
+ "by_frame": {
+  "or_U_symsym_repo": {
+   "spread": 0.0,
+   "one_frame": 0.0,
+   "spread_op_right": 0.0,
+   "one_frame_op_right": 0.0
+  },
+  "or_U_three_repo": {
+   "spread": 0.1167,
+   "one_frame": 0.0375,
+   "spread_op_right": 0.175,
+   "one_frame_op_right": 0.175
+  },
+  "or_U_symsym_dir_repo": {
+   "spread": 0.0,
+   "one_frame": 0.0,
+   "spread_op_right": 0.0,
+   "one_frame_op_right": 0.0
+  },
+  "nt_U_sym_dir_repo": {
+   "spread": 0.7583,
+   "one_frame": 0.3583,
+   "spread_op_right": 0.7917,
+   "one_frame_op_right": 0.375
+  },
+  "nt_U_gomethod_repo": {
+   "spread": 0.6875,
+   "one_frame": 0.225,
+   "spread_op_right": 0.7708,
+   "one_frame_op_right": 0.275
+  },
+  "nt_U_err_repo": {
+   "spread": 0.375,
+   "one_frame": 0.4917,
+   "spread_op_right": 0.7958,
+   "one_frame_op_right": 0.6583
+  },
+  "la_U_fname": {
+   "spread": 0.0292,
+   "one_frame": 0.0,
+   "spread_op_right": 0.625,
+   "one_frame_op_right": 0.0458
+  },
+  "la_U_gomethod": {
+   "spread": 0.1333,
+   "one_frame": 0.0,
+   "spread_op_right": 0.6,
+   "one_frame_op_right": 0.0
+  },
+  "la_U_err_repo": {
+   "spread": 0.0292,
+   "one_frame": 0.0,
+   "spread_op_right": 0.5167,
+   "one_frame_op_right": 0.0208
+  }
+ },
+ "one_frame_by_combination": [
+  {
+   "frames": [
+    "or_dir_repo",
+    "nt_term_repo",
+    "la_err"
+   ],
+   "seeds": [
+    0,
+    4
+   ],
+   "unseen_exact": [
+    0.1037,
+    0.0852
+   ],
+   "or_exact": [
+    0.0,
+    0.0778
+   ],
+   "notest_exact": [
+    0.3111,
+    0.1778
+   ],
+   "lang_exact": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "frames": [
+    "or_repo",
+    "nt_sym_repo",
+    "la_term_dir"
+   ],
+   "seeds": [
+    1,
+    5
+   ],
+   "unseen_exact": [
+    0.1,
+    0.2963
+   ],
+   "or_exact": [
+    0.0222,
+    0.0
+   ],
+   "notest_exact": [
+    0.2778,
+    0.8889
+   ],
+   "lang_exact": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "frames": [
+    "or_file_repo",
+    "nt_term_dir_repo",
+    "la_sym"
+   ],
+   "seeds": [
+    2,
+    6
+   ],
+   "unseen_exact": [
+    0.2926,
+    0.1111
+   ],
+   "or_exact": [
+    0.0,
+    0.0
+   ],
+   "notest_exact": [
+    0.8778,
+    0.3333
+   ],
+   "lang_exact": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "frames": [
+    "or_bare",
+    "nt_err",
+    "la_term"
+   ],
+   "seeds": [
+    3,
+    7
+   ],
+   "unseen_exact": [
+    0.0,
+    0.0
+   ],
+   "or_exact": [
+    0.0,
+    0.0
+   ],
+   "notest_exact": [
+    0.0,
+    0.0
+   ],
+   "lang_exact": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "per_run": {
+  "base-1.5b-8shot": {
+   "arm": "base-1.5b-8shot",
+   "dose": null,
+   "seed": null,
+   "or": {
+    "unseen_exact": {
+     "k": 11,
+     "n": 90,
+     "p": 0.1222
+    },
+    "unseen_op_right": {
+     "k": 14,
+     "n": 90,
+     "p": 0.1556
+    },
+    "seen_frames_exact": {
+     "k": 2,
+     "n": 40,
+     "p": 0.05
+    },
+    "answer_kinds": {
+     "all right": 11,
+     "operator right, another clause wrong": 3,
+     "operator wrong, rest right": 40,
+     "both wrong": 36
+    },
+    "wrong": 79,
+    "wrong_but_valid_and_operator_missing": 45,
+    "overuse": {
+     "k": 1,
+     "n": 350,
+     "p": 0.0029
+    },
+    "overuse_old_shapes": {
+     "k": 1,
+     "n": 90,
+     "p": 0.0111
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 23,
+     "n": 90,
+     "p": 0.2556
+    },
+    "unseen_op_right": {
+     "k": 85,
+     "n": 90,
+     "p": 0.9444
+    },
+    "seen_frames_exact": {
+     "k": 27,
+     "n": 40,
+     "p": 0.675
+    },
+    "answer_kinds": {
+     "all right": 23,
+     "operator right, another clause wrong": 62,
+     "operator wrong, rest right": 0,
+     "both wrong": 5
+    },
+    "wrong": 67,
+    "wrong_but_valid_and_operator_missing": 5,
+    "overuse": {
+     "k": 2,
+     "n": 350,
+     "p": 0.0057
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 9,
+     "n": 90,
+     "p": 0.1
+    },
+    "unseen_op_right": {
+     "k": 50,
+     "n": 90,
+     "p": 0.5556
+    },
+    "seen_frames_exact": {
+     "k": 8,
+     "n": 40,
+     "p": 0.2
+    },
+    "answer_kinds": {
+     "all right": 9,
+     "operator right, another clause wrong": 41,
+     "operator wrong, rest right": 3,
+     "both wrong": 37
+    },
+    "wrong": 81,
+    "wrong_but_valid_and_operator_missing": 36,
+    "overuse": {
+     "k": 2,
+     "n": 350,
+     "p": 0.0057
+    },
+    "overuse_old_shapes": {
+     "k": 2,
+     "n": 90,
+     "p": 0.0222
+    }
+   },
+   "unseen_exact": {
+    "k": 43,
+    "n": 270,
+    "p": 0.1593
+   },
+   "old_exact": {
+    "k": 17,
+    "n": 90,
+    "p": 0.1889
+   },
+   "valid": {
+    "k": 473,
+    "n": 480,
+    "p": 0.9854
+   },
+   "unseen_same_files": {
+    "k": 90,
+    "n": 270,
+    "p": 0.3333
+   },
+   "unseen_same_files_but_not_exact": 47,
+   "unseen_same_files_operator_missing": 7,
+   "train_s": 0,
+   "total_s": 40.6
+  },
+  "base-7b-8shot": {
+   "arm": "base-7b-8shot",
+   "dose": null,
+   "seed": null,
+   "or": {
+    "unseen_exact": {
+     "k": 41,
+     "n": 90,
+     "p": 0.4556
+    },
+    "unseen_op_right": {
+     "k": 44,
+     "n": 90,
+     "p": 0.4889
+    },
+    "seen_frames_exact": {
+     "k": 25,
+     "n": 40,
+     "p": 0.625
+    },
+    "answer_kinds": {
+     "all right": 41,
+     "operator right, another clause wrong": 3,
+     "operator wrong, rest right": 21,
+     "both wrong": 25
+    },
+    "wrong": 49,
+    "wrong_but_valid_and_operator_missing": 6,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 35,
+     "n": 90,
+     "p": 0.3889
+    },
+    "unseen_op_right": {
+     "k": 85,
+     "n": 90,
+     "p": 0.9444
+    },
+    "seen_frames_exact": {
+     "k": 32,
+     "n": 40,
+     "p": 0.8
+    },
+    "answer_kinds": {
+     "all right": 35,
+     "operator right, another clause wrong": 50,
+     "operator wrong, rest right": 0,
+     "both wrong": 5
+    },
+    "wrong": 55,
+    "wrong_but_valid_and_operator_missing": 5,
+    "overuse": {
+     "k": 5,
+     "n": 350,
+     "p": 0.0143
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 26,
+     "n": 90,
+     "p": 0.2889
+    },
+    "unseen_op_right": {
+     "k": 89,
+     "n": 90,
+     "p": 0.9889
+    },
+    "seen_frames_exact": {
+     "k": 23,
+     "n": 40,
+     "p": 0.575
+    },
+    "answer_kinds": {
+     "all right": 26,
+     "operator right, another clause wrong": 63,
+     "operator wrong, rest right": 0,
+     "both wrong": 1
+    },
+    "wrong": 64,
+    "wrong_but_valid_and_operator_missing": 1,
+    "overuse": {
+     "k": 13,
+     "n": 350,
+     "p": 0.0371
+    },
+    "overuse_old_shapes": {
+     "k": 5,
+     "n": 90,
+     "p": 0.0556
+    }
+   },
+   "unseen_exact": {
+    "k": 102,
+    "n": 270,
+    "p": 0.3778
+   },
+   "old_exact": {
+    "k": 45,
+    "n": 90,
+    "p": 0.5
+   },
+   "valid": {
+    "k": 469,
+    "n": 480,
+    "p": 0.9771
+   },
+   "unseen_same_files": {
+    "k": 150,
+    "n": 270,
+    "p": 0.5556
+   },
+   "unseen_same_files_but_not_exact": 48,
+   "unseen_same_files_operator_missing": 0,
+   "train_s": 0,
+   "total_s": 179.4
+  },
+  "one-d12-s0": {
+   "arm": "one",
+   "dose": 12,
+   "seed": 0,
+   "or": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0
+    },
+    "trained_frame": "or_dir_repo",
+    "trained_frame_exact": {
+     "k": 0,
+     "n": 10,
+     "p": 0.0
+    },
+    "other_three_frames_exact": {
+     "k": 0,
+     "n": 30,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 75,
+     "both wrong": 15
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 79,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 2,
+     "n": 90,
+     "p": 0.0222
+    },
+    "unseen_op_right": {
+     "k": 3,
+     "n": 90,
+     "p": 0.0333
+    },
+    "seen_frames_exact": {
+     "k": 7,
+     "n": 40,
+     "p": 0.175
+    },
+    "trained_frame": "nt_term_repo",
+    "trained_frame_exact": {
+     "k": 7,
+     "n": 10,
+     "p": 0.7
+    },
+    "other_three_frames_exact": {
+     "k": 0,
+     "n": 30,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 2,
+     "operator right, another clause wrong": 1,
+     "operator wrong, rest right": 73,
+     "both wrong": 14
+    },
+    "wrong": 88,
+    "wrong_but_valid_and_operator_missing": 85,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0
+    },
+    "trained_frame": "la_err",
+    "trained_frame_exact": {
+     "k": 0,
+     "n": 10,
+     "p": 0.0
+    },
+    "other_three_frames_exact": {
+     "k": 0,
+     "n": 30,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 25,
+     "both wrong": 65
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 88,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 2,
+    "n": 270,
+    "p": 0.0074
+   },
+   "old_exact": {
+    "k": 82,
+    "n": 90,
+    "p": 0.9111
+   },
+   "valid": {
+    "k": 475,
+    "n": 480,
+    "p": 0.9896
+   },
+   "unseen_same_files": {
+    "k": 102,
+    "n": 270,
+    "p": 0.3778
+   },
+   "unseen_same_files_but_not_exact": 100,
+   "unseen_same_files_operator_missing": 98,
+   "train_s": 157.5,
+   "total_s": 189.0,
+   "repair_slots": {
+    "or": 15,
+    "notest": 14,
+    "lang": 15
+   },
+   "repair_examples_seen": {
+    "or": 12,
+    "notest": 12,
+    "lang": 12
+   },
+   "last_loss": 0.03645
+  },
+  "one-d12-s1": {
+   "arm": "one",
+   "dose": 12,
+   "seed": 1,
+   "or": {
+    "unseen_exact": {
+     "k": 1,
+     "n": 90,
+     "p": 0.0111
+    },
+    "unseen_op_right": {
+     "k": 1,
+     "n": 90,
+     "p": 0.0111
+    },
+    "seen_frames_exact": {
+     "k": 1,
+     "n": 40,
+     "p": 0.025
+    },
+    "trained_frame": "or_repo",
+    "trained_frame_exact": {
+     "k": 1,
+     "n": 10,
+     "p": 0.1
+    },
+    "other_three_frames_exact": {
+     "k": 0,
+     "n": 30,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 1,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 59,
+     "both wrong": 30
+    },
+    "wrong": 89,
+    "wrong_but_valid_and_operator_missing": 74,
+    "overuse": {
+     "k": 1,
+     "n": 350,
+     "p": 0.0029
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 4,
+     "n": 40,
+     "p": 0.1
+    },
+    "trained_frame": "nt_sym_repo",
+    "trained_frame_exact": {
+     "k": 4,
+     "n": 10,
+     "p": 0.4
+    },
+    "other_three_frames_exact": {
+     "k": 0,
+     "n": 30,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 79,
+     "both wrong": 11
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 89,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 23,
+     "n": 90,
+     "p": 0.2556
+    },
+    "seen_frames_exact": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0
+    },
+    "trained_frame": "la_term_dir",
+    "trained_frame_exact": {
+     "k": 0,
+     "n": 10,
+     "p": 0.0
+    },
+    "other_three_frames_exact": {
+     "k": 0,
+     "n": 30,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 23,
+     "operator wrong, rest right": 4,
+     "both wrong": 63
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 55,
+    "overuse": {
+     "k": 16,
+     "n": 350,
+     "p": 0.0457
+    },
+    "overuse_old_shapes": {
+     "k": 2,
+     "n": 90,
+     "p": 0.0222
+    }
+   },
+   "unseen_exact": {
+    "k": 1,
+    "n": 270,
+    "p": 0.0037
+   },
+   "old_exact": {
+    "k": 78,
+    "n": 90,
+    "p": 0.8667
+   },
+   "valid": {
+    "k": 467,
+    "n": 480,
+    "p": 0.9729
+   },
+   "unseen_same_files": {
+    "k": 94,
+    "n": 270,
+    "p": 0.3481
+   },
+   "unseen_same_files_but_not_exact": 93,
+   "unseen_same_files_operator_missing": 89,
+   "train_s": 159.2,
+   "total_s": 186.7,
+   "repair_slots": {
+    "or": 15,
+    "notest": 15,
+    "lang": 15
+   },
+   "repair_examples_seen": {
+    "or": 12,
+    "notest": 12,
+    "lang": 12
+   },
+   "last_loss": 0.01403
+  },
+  "one-d160-s0": {
+   "arm": "one",
+   "dose": 160,
+   "seed": 0,
+   "or": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 3,
+     "n": 90,
+     "p": 0.0333
+    },
+    "seen_frames_exact": {
+     "k": 9,
+     "n": 40,
+     "p": 0.225
+    },
+    "trained_frame": "or_dir_repo",
+    "trained_frame_exact": {
+     "k": 8,
+     "n": 10,
+     "p": 0.8
+    },
+    "other_three_frames_exact": {
+     "k": 1,
+     "n": 30,
+     "p": 0.0333
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 3,
+     "operator wrong, rest right": 37,
+     "both wrong": 50
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 12,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 84,
+     "n": 90,
+     "p": 0.9333
+    },
+    "unseen_op_right": {
+     "k": 90,
+     "n": 90,
+     "p": 1.0
+    },
+    "seen_frames_exact": {
+     "k": 28,
+     "n": 40,
+     "p": 0.7
+    },
+    "trained_frame": "nt_term_repo",
+    "trained_frame_exact": {
+     "k": 9,
+     "n": 10,
+     "p": 0.9
+    },
+    "other_three_frames_exact": {
+     "k": 19,
+     "n": 30,
+     "p": 0.6333
+    },
+    "answer_kinds": {
+     "all right": 84,
+     "operator right, another clause wrong": 6,
+     "operator wrong, rest right": 0,
+     "both wrong": 0
+    },
+    "wrong": 6,
+    "wrong_but_valid_and_operator_missing": 0,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 60,
+     "n": 90,
+     "p": 0.6667
+    },
+    "seen_frames_exact": {
+     "k": 17,
+     "n": 40,
+     "p": 0.425
+    },
+    "trained_frame": "la_err",
+    "trained_frame_exact": {
+     "k": 10,
+     "n": 10,
+     "p": 1.0
+    },
+    "other_three_frames_exact": {
+     "k": 7,
+     "n": 30,
+     "p": 0.2333
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 60,
+     "operator wrong, rest right": 0,
+     "both wrong": 30
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 29,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 84,
+    "n": 270,
+    "p": 0.3111
+   },
+   "old_exact": {
+    "k": 84,
+    "n": 90,
+    "p": 0.9333
+   },
+   "valid": {
+    "k": 472,
+    "n": 480,
+    "p": 0.9833
+   },
+   "unseen_same_files": {
+    "k": 124,
+    "n": 270,
+    "p": 0.4593
+   },
+   "unseen_same_files_but_not_exact": 40,
+   "unseen_same_files_operator_missing": 1,
+   "train_s": 158.5,
+   "total_s": 186.8,
+   "repair_slots": {
+    "or": 162,
+    "notest": 160,
+    "lang": 162
+   },
+   "repair_examples_seen": {
+    "or": 160,
+    "notest": 160,
+    "lang": 160
+   },
+   "last_loss": 0.00999
+  },
+  "one-d160-s1": {
+   "arm": "one",
+   "dose": 160,
+   "seed": 1,
+   "or": {
+    "unseen_exact": {
+     "k": 2,
+     "n": 90,
+     "p": 0.0222
+    },
+    "unseen_op_right": {
+     "k": 2,
+     "n": 90,
+     "p": 0.0222
+    },
+    "seen_frames_exact": {
+     "k": 9,
+     "n": 40,
+     "p": 0.225
+    },
+    "trained_frame": "or_repo",
+    "trained_frame_exact": {
+     "k": 9,
+     "n": 10,
+     "p": 0.9
+    },
+    "other_three_frames_exact": {
+     "k": 0,
+     "n": 30,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 2,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 48,
+     "both wrong": 40
+    },
+    "wrong": 88,
+    "wrong_but_valid_and_operator_missing": 6,
+    "overuse": {
+     "k": 2,
+     "n": 350,
+     "p": 0.0057
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 81,
+     "n": 90,
+     "p": 0.9
+    },
+    "unseen_op_right": {
+     "k": 87,
+     "n": 90,
+     "p": 0.9667
+    },
+    "seen_frames_exact": {
+     "k": 26,
+     "n": 40,
+     "p": 0.65
+    },
+    "trained_frame": "nt_sym_repo",
+    "trained_frame_exact": {
+     "k": 10,
+     "n": 10,
+     "p": 1.0
+    },
+    "other_three_frames_exact": {
+     "k": 16,
+     "n": 30,
+     "p": 0.5333
+    },
+    "answer_kinds": {
+     "all right": 81,
+     "operator right, another clause wrong": 6,
+     "operator wrong, rest right": 1,
+     "both wrong": 2
+    },
+    "wrong": 9,
+    "wrong_but_valid_and_operator_missing": 1,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 31,
+     "n": 90,
+     "p": 0.3444
+    },
+    "seen_frames_exact": {
+     "k": 8,
+     "n": 40,
+     "p": 0.2
+    },
+    "trained_frame": "la_term_dir",
+    "trained_frame_exact": {
+     "k": 8,
+     "n": 10,
+     "p": 0.8
+    },
+    "other_three_frames_exact": {
+     "k": 0,
+     "n": 30,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 31,
+     "operator wrong, rest right": 26,
+     "both wrong": 33
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 57,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 83,
+    "n": 270,
+    "p": 0.3074
+   },
+   "old_exact": {
+    "k": 84,
+    "n": 90,
+    "p": 0.9333
+   },
+   "valid": {
+    "k": 461,
+    "n": 480,
+    "p": 0.9604
+   },
+   "unseen_same_files": {
+    "k": 158,
+    "n": 270,
+    "p": 0.5852
+   },
+   "unseen_same_files_but_not_exact": 75,
+   "unseen_same_files_operator_missing": 38,
+   "train_s": 157.3,
+   "total_s": 186.4,
+   "repair_slots": {
+    "or": 163,
+    "notest": 161,
+    "lang": 160
+   },
+   "repair_examples_seen": {
+    "or": 160,
+    "notest": 160,
+    "lang": 160
+   },
+   "last_loss": 0.0187
+  },
+  "one-d40-s0": {
+   "arm": "one",
+   "dose": 40,
+   "seed": 0,
+   "or": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 7,
+     "n": 40,
+     "p": 0.175
+    },
+    "trained_frame": "or_dir_repo",
+    "trained_frame_exact": {
+     "k": 7,
+     "n": 10,
+     "p": 0.7
+    },
+    "other_three_frames_exact": {
+     "k": 0,
+     "n": 30,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 55,
+     "both wrong": 35
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 63,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 28,
+     "n": 90,
+     "p": 0.3111
+    },
+    "unseen_op_right": {
+     "k": 31,
+     "n": 90,
+     "p": 0.3444
+    },
+    "seen_frames_exact": {
+     "k": 18,
+     "n": 40,
+     "p": 0.45
+    },
+    "trained_frame": "nt_term_repo",
+    "trained_frame_exact": {
+     "k": 9,
+     "n": 10,
+     "p": 0.9
+    },
+    "other_three_frames_exact": {
+     "k": 9,
+     "n": 30,
+     "p": 0.3
+    },
+    "answer_kinds": {
+     "all right": 28,
+     "operator right, another clause wrong": 3,
+     "operator wrong, rest right": 58,
+     "both wrong": 1
+    },
+    "wrong": 62,
+    "wrong_but_valid_and_operator_missing": 59,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 8,
+     "n": 40,
+     "p": 0.2
+    },
+    "trained_frame": "la_err",
+    "trained_frame_exact": {
+     "k": 6,
+     "n": 10,
+     "p": 0.6
+    },
+    "other_three_frames_exact": {
+     "k": 2,
+     "n": 30,
+     "p": 0.0667
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 23,
+     "both wrong": 67
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 89,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 28,
+    "n": 270,
+    "p": 0.1037
+   },
+   "old_exact": {
+    "k": 82,
+    "n": 90,
+    "p": 0.9111
+   },
+   "valid": {
+    "k": 476,
+    "n": 480,
+    "p": 0.9917
+   },
+   "unseen_same_files": {
+    "k": 120,
+    "n": 270,
+    "p": 0.4444
+   },
+   "unseen_same_files_but_not_exact": 92,
+   "unseen_same_files_operator_missing": 91,
+   "train_s": 176.0,
+   "total_s": 206.6,
+   "repair_slots": {
+    "or": 53,
+    "notest": 41,
+    "lang": 51
+   },
+   "repair_examples_seen": {
+    "or": 40,
+    "notest": 40,
+    "lang": 40
+   },
+   "last_loss": 0.02303
+  },
+  "one-d40-s1": {
+   "arm": "one",
+   "dose": 40,
+   "seed": 1,
+   "or": {
+    "unseen_exact": {
+     "k": 2,
+     "n": 90,
+     "p": 0.0222
+    },
+    "unseen_op_right": {
+     "k": 2,
+     "n": 90,
+     "p": 0.0222
+    },
+    "seen_frames_exact": {
+     "k": 10,
+     "n": 40,
+     "p": 0.25
+    },
+    "trained_frame": "or_repo",
+    "trained_frame_exact": {
+     "k": 10,
+     "n": 10,
+     "p": 1.0
+    },
+    "other_three_frames_exact": {
+     "k": 0,
+     "n": 30,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 2,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 70,
+     "both wrong": 18
+    },
+    "wrong": 88,
+    "wrong_but_valid_and_operator_missing": 44,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 25,
+     "n": 90,
+     "p": 0.2778
+    },
+    "unseen_op_right": {
+     "k": 28,
+     "n": 90,
+     "p": 0.3111
+    },
+    "seen_frames_exact": {
+     "k": 21,
+     "n": 40,
+     "p": 0.525
+    },
+    "trained_frame": "nt_sym_repo",
+    "trained_frame_exact": {
+     "k": 10,
+     "n": 10,
+     "p": 1.0
+    },
+    "other_three_frames_exact": {
+     "k": 11,
+     "n": 30,
+     "p": 0.3667
+    },
+    "answer_kinds": {
+     "all right": 25,
+     "operator right, another clause wrong": 3,
+     "operator wrong, rest right": 58,
+     "both wrong": 4
+    },
+    "wrong": 65,
+    "wrong_but_valid_and_operator_missing": 62,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 6,
+     "n": 90,
+     "p": 0.0667
+    },
+    "seen_frames_exact": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0
+    },
+    "trained_frame": "la_term_dir",
+    "trained_frame_exact": {
+     "k": 0,
+     "n": 10,
+     "p": 0.0
+    },
+    "other_three_frames_exact": {
+     "k": 0,
+     "n": 30,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 6,
+     "operator wrong, rest right": 27,
+     "both wrong": 57
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 83,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 27,
+    "n": 270,
+    "p": 0.1
+   },
+   "old_exact": {
+    "k": 84,
+    "n": 90,
+    "p": 0.9333
+   },
+   "valid": {
+    "k": 468,
+    "n": 480,
+    "p": 0.975
+   },
+   "unseen_same_files": {
+    "k": 134,
+    "n": 270,
+    "p": 0.4963
+   },
+   "unseen_same_files_but_not_exact": 107,
+   "unseen_same_files_operator_missing": 99,
+   "train_s": 179.3,
+   "total_s": 215.6,
+   "repair_slots": {
+    "or": 46,
+    "notest": 49,
+    "lang": 45
+   },
+   "repair_examples_seen": {
+    "or": 40,
+    "notest": 40,
+    "lang": 40
+   },
+   "last_loss": 0.01908
+  },
+  "one-d40-s2": {
+   "arm": "one",
+   "dose": 40,
+   "seed": 2,
+   "or": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 7,
+     "n": 40,
+     "p": 0.175
+    },
+    "trained_frame": "or_file_repo",
+    "trained_frame_exact": {
+     "k": 7,
+     "n": 10,
+     "p": 0.7
+    },
+    "other_three_frames_exact": {
+     "k": 0,
+     "n": 30,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 44,
+     "both wrong": 46
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 48,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 79,
+     "n": 90,
+     "p": 0.8778
+    },
+    "unseen_op_right": {
+     "k": 85,
+     "n": 90,
+     "p": 0.9444
+    },
+    "seen_frames_exact": {
+     "k": 20,
+     "n": 40,
+     "p": 0.5
+    },
+    "trained_frame": "nt_term_dir_repo",
+    "trained_frame_exact": {
+     "k": 9,
+     "n": 10,
+     "p": 0.9
+    },
+    "other_three_frames_exact": {
+     "k": 11,
+     "n": 30,
+     "p": 0.3667
+    },
+    "answer_kinds": {
+     "all right": 79,
+     "operator right, another clause wrong": 6,
+     "operator wrong, rest right": 2,
+     "both wrong": 3
+    },
+    "wrong": 11,
+    "wrong_but_valid_and_operator_missing": 2,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 1,
+     "n": 90,
+     "p": 0.0111
+    },
+    "seen_frames_exact": {
+     "k": 9,
+     "n": 40,
+     "p": 0.225
+    },
+    "trained_frame": "la_sym",
+    "trained_frame_exact": {
+     "k": 9,
+     "n": 10,
+     "p": 0.9
+    },
+    "other_three_frames_exact": {
+     "k": 0,
+     "n": 30,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 1,
+     "operator wrong, rest right": 25,
+     "both wrong": 64
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 85,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 79,
+    "n": 270,
+    "p": 0.2926
+   },
+   "old_exact": {
+    "k": 84,
+    "n": 90,
+    "p": 0.9333
+   },
+   "valid": {
+    "k": 468,
+    "n": 480,
+    "p": 0.975
+   },
+   "unseen_same_files": {
+    "k": 127,
+    "n": 270,
+    "p": 0.4704
+   },
+   "unseen_same_files_but_not_exact": 48,
+   "unseen_same_files_operator_missing": 33,
+   "train_s": 205.2,
+   "total_s": 237.3,
+   "repair_slots": {
+    "or": 50,
+    "notest": 52,
+    "lang": 49
+   },
+   "repair_examples_seen": {
+    "or": 40,
+    "notest": 40,
+    "lang": 40
+   },
+   "last_loss": 0.00409
+  },
+  "one-d40-s3": {
+   "arm": "one",
+   "dose": 40,
+   "seed": 3,
+   "or": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 18,
+     "n": 90,
+     "p": 0.2
+    },
+    "seen_frames_exact": {
+     "k": 12,
+     "n": 40,
+     "p": 0.3
+    },
+    "trained_frame": "or_bare",
+    "trained_frame_exact": {
+     "k": 10,
+     "n": 10,
+     "p": 1.0
+    },
+    "other_three_frames_exact": {
+     "k": 2,
+     "n": 30,
+     "p": 0.0667
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 18,
+     "operator wrong, rest right": 32,
+     "both wrong": 40
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 32,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 24,
+     "n": 90,
+     "p": 0.2667
+    },
+    "seen_frames_exact": {
+     "k": 10,
+     "n": 40,
+     "p": 0.25
+    },
+    "trained_frame": "nt_err",
+    "trained_frame_exact": {
+     "k": 10,
+     "n": 10,
+     "p": 1.0
+    },
+    "other_three_frames_exact": {
+     "k": 0,
+     "n": 30,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 24,
+     "operator wrong, rest right": 61,
+     "both wrong": 5
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 65,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 4,
+     "n": 90,
+     "p": 0.0444
+    },
+    "seen_frames_exact": {
+     "k": 10,
+     "n": 40,
+     "p": 0.25
+    },
+    "trained_frame": "la_term",
+    "trained_frame_exact": {
+     "k": 10,
+     "n": 10,
+     "p": 1.0
+    },
+    "other_three_frames_exact": {
+     "k": 0,
+     "n": 30,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 4,
+     "operator wrong, rest right": 27,
+     "both wrong": 59
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 85,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 0,
+    "n": 270,
+    "p": 0.0
+   },
+   "old_exact": {
+    "k": 86,
+    "n": 90,
+    "p": 0.9556
+   },
+   "valid": {
+    "k": 473,
+    "n": 480,
+    "p": 0.9854
+   },
+   "unseen_same_files": {
+    "k": 137,
+    "n": 270,
+    "p": 0.5074
+   },
+   "unseen_same_files_but_not_exact": 137,
+   "unseen_same_files_operator_missing": 92,
+   "train_s": 167.5,
+   "total_s": 195.7,
+   "repair_slots": {
+    "or": 47,
+    "notest": 46,
+    "lang": 46
+   },
+   "repair_examples_seen": {
+    "or": 40,
+    "notest": 40,
+    "lang": 40
+   },
+   "last_loss": 0.01521
+  },
+  "one-d40-s4": {
+   "arm": "one",
+   "dose": 40,
+   "seed": 4,
+   "or": {
+    "unseen_exact": {
+     "k": 7,
+     "n": 90,
+     "p": 0.0778
+    },
+    "unseen_op_right": {
+     "k": 16,
+     "n": 90,
+     "p": 0.1778
+    },
+    "seen_frames_exact": {
+     "k": 9,
+     "n": 40,
+     "p": 0.225
+    },
+    "trained_frame": "or_dir_repo",
+    "trained_frame_exact": {
+     "k": 7,
+     "n": 10,
+     "p": 0.7
+    },
+    "other_three_frames_exact": {
+     "k": 2,
+     "n": 30,
+     "p": 0.0667
+    },
+    "answer_kinds": {
+     "all right": 7,
+     "operator right, another clause wrong": 9,
+     "operator wrong, rest right": 40,
+     "both wrong": 34
+    },
+    "wrong": 83,
+    "wrong_but_valid_and_operator_missing": 30,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 16,
+     "n": 90,
+     "p": 0.1778
+    },
+    "unseen_op_right": {
+     "k": 17,
+     "n": 90,
+     "p": 0.1889
+    },
+    "seen_frames_exact": {
+     "k": 14,
+     "n": 40,
+     "p": 0.35
+    },
+    "trained_frame": "nt_term_repo",
+    "trained_frame_exact": {
+     "k": 10,
+     "n": 10,
+     "p": 1.0
+    },
+    "other_three_frames_exact": {
+     "k": 4,
+     "n": 30,
+     "p": 0.1333
+    },
+    "answer_kinds": {
+     "all right": 16,
+     "operator right, another clause wrong": 1,
+     "operator wrong, rest right": 69,
+     "both wrong": 4
+    },
+    "wrong": 74,
+    "wrong_but_valid_and_operator_missing": 73,
+    "overuse": {
+     "k": 2,
+     "n": 350,
+     "p": 0.0057
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 5,
+     "n": 90,
+     "p": 0.0556
+    },
+    "seen_frames_exact": {
+     "k": 8,
+     "n": 40,
+     "p": 0.2
+    },
+    "trained_frame": "la_err",
+    "trained_frame_exact": {
+     "k": 7,
+     "n": 10,
+     "p": 0.7
+    },
+    "other_three_frames_exact": {
+     "k": 1,
+     "n": 30,
+     "p": 0.0333
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 5,
+     "operator wrong, rest right": 18,
+     "both wrong": 67
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 84,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 23,
+    "n": 270,
+    "p": 0.0852
+   },
+   "old_exact": {
+    "k": 84,
+    "n": 90,
+    "p": 0.9333
+   },
+   "valid": {
+    "k": 471,
+    "n": 480,
+    "p": 0.9812
+   },
+   "unseen_same_files": {
+    "k": 118,
+    "n": 270,
+    "p": 0.437
+   },
+   "unseen_same_files_but_not_exact": 95,
+   "unseen_same_files_operator_missing": 84,
+   "train_s": 168.6,
+   "total_s": 200.6,
+   "repair_slots": {
+    "or": 49,
+    "notest": 52,
+    "lang": 53
+   },
+   "repair_examples_seen": {
+    "or": 40,
+    "notest": 40,
+    "lang": 40
+   },
+   "last_loss": 0.0082
+  },
+  "one-d40-s5": {
+   "arm": "one",
+   "dose": 40,
+   "seed": 5,
+   "or": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 10,
+     "n": 40,
+     "p": 0.25
+    },
+    "trained_frame": "or_repo",
+    "trained_frame_exact": {
+     "k": 9,
+     "n": 10,
+     "p": 0.9
+    },
+    "other_three_frames_exact": {
+     "k": 1,
+     "n": 30,
+     "p": 0.0333
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 86,
+     "both wrong": 4
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 43,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 80,
+     "n": 90,
+     "p": 0.8889
+    },
+    "unseen_op_right": {
+     "k": 85,
+     "n": 90,
+     "p": 0.9444
+    },
+    "seen_frames_exact": {
+     "k": 22,
+     "n": 40,
+     "p": 0.55
+    },
+    "trained_frame": "nt_sym_repo",
+    "trained_frame_exact": {
+     "k": 10,
+     "n": 10,
+     "p": 1.0
+    },
+    "other_three_frames_exact": {
+     "k": 12,
+     "n": 30,
+     "p": 0.4
+    },
+    "answer_kinds": {
+     "all right": 80,
+     "operator right, another clause wrong": 5,
+     "operator wrong, rest right": 4,
+     "both wrong": 1
+    },
+    "wrong": 10,
+    "wrong_but_valid_and_operator_missing": 5,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 11,
+     "n": 40,
+     "p": 0.275
+    },
+    "trained_frame": "la_term_dir",
+    "trained_frame_exact": {
+     "k": 10,
+     "n": 10,
+     "p": 1.0
+    },
+    "other_three_frames_exact": {
+     "k": 1,
+     "n": 30,
+     "p": 0.0333
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 24,
+     "both wrong": 66
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 89,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 80,
+    "n": 270,
+    "p": 0.2963
+   },
+   "old_exact": {
+    "k": 84,
+    "n": 90,
+    "p": 0.9333
+   },
+   "valid": {
+    "k": 471,
+    "n": 480,
+    "p": 0.9812
+   },
+   "unseen_same_files": {
+    "k": 125,
+    "n": 270,
+    "p": 0.463
+   },
+   "unseen_same_files_but_not_exact": 45,
+   "unseen_same_files_operator_missing": 37,
+   "train_s": 166.0,
+   "total_s": 194.8,
+   "repair_slots": {
+    "or": 50,
+    "notest": 48,
+    "lang": 55
+   },
+   "repair_examples_seen": {
+    "or": 40,
+    "notest": 40,
+    "lang": 40
+   },
+   "last_loss": 0.01039
+  },
+  "one-d40-s6": {
+   "arm": "one",
+   "dose": 40,
+   "seed": 6,
+   "or": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 2,
+     "n": 90,
+     "p": 0.0222
+    },
+    "seen_frames_exact": {
+     "k": 5,
+     "n": 40,
+     "p": 0.125
+    },
+    "trained_frame": "or_file_repo",
+    "trained_frame_exact": {
+     "k": 5,
+     "n": 10,
+     "p": 0.5
+    },
+    "other_three_frames_exact": {
+     "k": 0,
+     "n": 30,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 2,
+     "operator wrong, rest right": 13,
+     "both wrong": 75
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 4,
+    "overuse": {
+     "k": 2,
+     "n": 350,
+     "p": 0.0057
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 30,
+     "n": 90,
+     "p": 0.3333
+    },
+    "unseen_op_right": {
+     "k": 32,
+     "n": 90,
+     "p": 0.3556
+    },
+    "seen_frames_exact": {
+     "k": 10,
+     "n": 40,
+     "p": 0.25
+    },
+    "trained_frame": "nt_term_dir_repo",
+    "trained_frame_exact": {
+     "k": 6,
+     "n": 10,
+     "p": 0.6
+    },
+    "other_three_frames_exact": {
+     "k": 4,
+     "n": 30,
+     "p": 0.1333
+    },
+    "answer_kinds": {
+     "all right": 30,
+     "operator right, another clause wrong": 2,
+     "operator wrong, rest right": 54,
+     "both wrong": 4
+    },
+    "wrong": 60,
+    "wrong_but_valid_and_operator_missing": 58,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 10,
+     "n": 40,
+     "p": 0.25
+    },
+    "trained_frame": "la_sym",
+    "trained_frame_exact": {
+     "k": 10,
+     "n": 10,
+     "p": 1.0
+    },
+    "other_three_frames_exact": {
+     "k": 0,
+     "n": 30,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 27,
+     "both wrong": 63
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 85,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 30,
+    "n": 270,
+    "p": 0.1111
+   },
+   "old_exact": {
+    "k": 82,
+    "n": 90,
+    "p": 0.9111
+   },
+   "valid": {
+    "k": 404,
+    "n": 480,
+    "p": 0.8417
+   },
+   "unseen_same_files": {
+    "k": 123,
+    "n": 270,
+    "p": 0.4556
+   },
+   "unseen_same_files_but_not_exact": 93,
+   "unseen_same_files_operator_missing": 84,
+   "train_s": 172.8,
+   "total_s": 204.1,
+   "repair_slots": {
+    "or": 49,
+    "notest": 46,
+    "lang": 45
+   },
+   "repair_examples_seen": {
+    "or": 40,
+    "notest": 40,
+    "lang": 40
+   },
+   "last_loss": 0.01095
+  },
+  "one-d40-s7": {
+   "arm": "one",
+   "dose": 40,
+   "seed": 7,
+   "or": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 4,
+     "n": 90,
+     "p": 0.0444
+    },
+    "seen_frames_exact": {
+     "k": 11,
+     "n": 40,
+     "p": 0.275
+    },
+    "trained_frame": "or_bare",
+    "trained_frame_exact": {
+     "k": 9,
+     "n": 10,
+     "p": 0.9
+    },
+    "other_three_frames_exact": {
+     "k": 2,
+     "n": 30,
+     "p": 0.0667
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 4,
+     "operator wrong, rest right": 60,
+     "both wrong": 26
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 57,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 12,
+     "n": 90,
+     "p": 0.1333
+    },
+    "seen_frames_exact": {
+     "k": 10,
+     "n": 40,
+     "p": 0.25
+    },
+    "trained_frame": "nt_err",
+    "trained_frame_exact": {
+     "k": 10,
+     "n": 10,
+     "p": 1.0
+    },
+    "other_three_frames_exact": {
+     "k": 0,
+     "n": 30,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 12,
+     "operator wrong, rest right": 69,
+     "both wrong": 9
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 76,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 10,
+     "n": 40,
+     "p": 0.25
+    },
+    "trained_frame": "la_term",
+    "trained_frame_exact": {
+     "k": 10,
+     "n": 10,
+     "p": 1.0
+    },
+    "other_three_frames_exact": {
+     "k": 0,
+     "n": 30,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 28,
+     "both wrong": 62
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 89,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 0,
+    "n": 270,
+    "p": 0.0
+   },
+   "old_exact": {
+    "k": 83,
+    "n": 90,
+    "p": 0.9222
+   },
+   "valid": {
+    "k": 473,
+    "n": 480,
+    "p": 0.9854
+   },
+   "unseen_same_files": {
+    "k": 114,
+    "n": 270,
+    "p": 0.4222
+   },
+   "unseen_same_files_but_not_exact": 114,
+   "unseen_same_files_operator_missing": 102,
+   "train_s": 166.4,
+   "total_s": 194.3,
+   "repair_slots": {
+    "or": 47,
+    "notest": 49,
+    "lang": 47
+   },
+   "repair_examples_seen": {
+    "or": 40,
+    "notest": 40,
+    "lang": 40
+   },
+   "last_loss": 0.02082
+  },
+  "spread-d12-s0": {
+   "arm": "spread",
+   "dose": 12,
+   "seed": 0,
+   "or": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 65,
+     "both wrong": 25
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 65,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 82,
+     "both wrong": 8
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 89,
+    "overuse": {
+     "k": 1,
+     "n": 350,
+     "p": 0.0029
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 1,
+     "n": 90,
+     "p": 0.0111
+    },
+    "seen_frames_exact": {
+     "k": 6,
+     "n": 40,
+     "p": 0.15
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 1,
+     "operator wrong, rest right": 26,
+     "both wrong": 63
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 87,
+    "overuse": {
+     "k": 1,
+     "n": 350,
+     "p": 0.0029
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 0,
+    "n": 270,
+    "p": 0.0
+   },
+   "old_exact": {
+    "k": 81,
+    "n": 90,
+    "p": 0.9
+   },
+   "valid": {
+    "k": 476,
+    "n": 480,
+    "p": 0.9917
+   },
+   "unseen_same_files": {
+    "k": 115,
+    "n": 270,
+    "p": 0.4259
+   },
+   "unseen_same_files_but_not_exact": 115,
+   "unseen_same_files_operator_missing": 113,
+   "train_s": 159.8,
+   "total_s": 186.7,
+   "repair_slots": {
+    "or": 15,
+    "notest": 14,
+    "lang": 15
+   },
+   "repair_examples_seen": {
+    "or": 12,
+    "notest": 12,
+    "lang": 12
+   },
+   "last_loss": 0.02202
+  },
+  "spread-d12-s1": {
+   "arm": "spread",
+   "dose": 12,
+   "seed": 1,
+   "or": {
+    "unseen_exact": {
+     "k": 3,
+     "n": 90,
+     "p": 0.0333
+    },
+    "unseen_op_right": {
+     "k": 9,
+     "n": 90,
+     "p": 0.1
+    },
+    "seen_frames_exact": {
+     "k": 4,
+     "n": 40,
+     "p": 0.1
+    },
+    "answer_kinds": {
+     "all right": 3,
+     "operator right, another clause wrong": 6,
+     "operator wrong, rest right": 24,
+     "both wrong": 57
+    },
+    "wrong": 87,
+    "wrong_but_valid_and_operator_missing": 24,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 1,
+     "n": 40,
+     "p": 0.025
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 83,
+     "both wrong": 7
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 88,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 5,
+     "n": 40,
+     "p": 0.125
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 28,
+     "both wrong": 62
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 89,
+    "overuse": {
+     "k": 2,
+     "n": 350,
+     "p": 0.0057
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 3,
+    "n": 270,
+    "p": 0.0111
+   },
+   "old_exact": {
+    "k": 83,
+    "n": 90,
+    "p": 0.9222
+   },
+   "valid": {
+    "k": 476,
+    "n": 480,
+    "p": 0.9917
+   },
+   "unseen_same_files": {
+    "k": 135,
+    "n": 270,
+    "p": 0.5
+   },
+   "unseen_same_files_but_not_exact": 132,
+   "unseen_same_files_operator_missing": 106,
+   "train_s": 158.6,
+   "total_s": 188.5,
+   "repair_slots": {
+    "or": 15,
+    "notest": 15,
+    "lang": 15
+   },
+   "repair_examples_seen": {
+    "or": 12,
+    "notest": 12,
+    "lang": 12
+   },
+   "last_loss": 0.00819
+  },
+  "spread-d160-s0": {
+   "arm": "spread",
+   "dose": 160,
+   "seed": 0,
+   "or": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 31,
+     "n": 40,
+     "p": 0.775
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 72,
+     "both wrong": 18
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 28,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 70,
+     "n": 90,
+     "p": 0.7778
+    },
+    "unseen_op_right": {
+     "k": 90,
+     "n": 90,
+     "p": 1.0
+    },
+    "seen_frames_exact": {
+     "k": 39,
+     "n": 40,
+     "p": 0.975
+    },
+    "answer_kinds": {
+     "all right": 70,
+     "operator right, another clause wrong": 20,
+     "operator wrong, rest right": 0,
+     "both wrong": 0
+    },
+    "wrong": 20,
+    "wrong_but_valid_and_operator_missing": 0,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 24,
+     "n": 90,
+     "p": 0.2667
+    },
+    "unseen_op_right": {
+     "k": 43,
+     "n": 90,
+     "p": 0.4778
+    },
+    "seen_frames_exact": {
+     "k": 40,
+     "n": 40,
+     "p": 1.0
+    },
+    "answer_kinds": {
+     "all right": 24,
+     "operator right, another clause wrong": 19,
+     "operator wrong, rest right": 21,
+     "both wrong": 26
+    },
+    "wrong": 66,
+    "wrong_but_valid_and_operator_missing": 43,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 94,
+    "n": 270,
+    "p": 0.3481
+   },
+   "old_exact": {
+    "k": 87,
+    "n": 90,
+    "p": 0.9667
+   },
+   "valid": {
+    "k": 468,
+    "n": 480,
+    "p": 0.975
+   },
+   "unseen_same_files": {
+    "k": 153,
+    "n": 270,
+    "p": 0.5667
+   },
+   "unseen_same_files_but_not_exact": 59,
+   "unseen_same_files_operator_missing": 24,
+   "train_s": 157.8,
+   "total_s": 185.6,
+   "repair_slots": {
+    "or": 162,
+    "notest": 160,
+    "lang": 162
+   },
+   "repair_examples_seen": {
+    "or": 160,
+    "notest": 160,
+    "lang": 160
+   },
+   "last_loss": 0.01824
+  },
+  "spread-d160-s1": {
+   "arm": "spread",
+   "dose": 160,
+   "seed": 1,
+   "or": {
+    "unseen_exact": {
+     "k": 8,
+     "n": 90,
+     "p": 0.0889
+    },
+    "unseen_op_right": {
+     "k": 22,
+     "n": 90,
+     "p": 0.2444
+    },
+    "seen_frames_exact": {
+     "k": 33,
+     "n": 40,
+     "p": 0.825
+    },
+    "answer_kinds": {
+     "all right": 8,
+     "operator right, another clause wrong": 14,
+     "operator wrong, rest right": 52,
+     "both wrong": 16
+    },
+    "wrong": 82,
+    "wrong_but_valid_and_operator_missing": 17,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 63,
+     "n": 90,
+     "p": 0.7
+    },
+    "unseen_op_right": {
+     "k": 90,
+     "n": 90,
+     "p": 1.0
+    },
+    "seen_frames_exact": {
+     "k": 35,
+     "n": 40,
+     "p": 0.875
+    },
+    "answer_kinds": {
+     "all right": 63,
+     "operator right, another clause wrong": 27,
+     "operator wrong, rest right": 0,
+     "both wrong": 0
+    },
+    "wrong": 27,
+    "wrong_but_valid_and_operator_missing": 0,
+    "overuse": {
+     "k": 1,
+     "n": 350,
+     "p": 0.0029
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 25,
+     "n": 90,
+     "p": 0.2778
+    },
+    "seen_frames_exact": {
+     "k": 40,
+     "n": 40,
+     "p": 1.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 25,
+     "operator wrong, rest right": 33,
+     "both wrong": 32
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 61,
+    "overuse": {
+     "k": 1,
+     "n": 350,
+     "p": 0.0029
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 71,
+    "n": 270,
+    "p": 0.263
+   },
+   "old_exact": {
+    "k": 85,
+    "n": 90,
+    "p": 0.9444
+   },
+   "valid": {
+    "k": 474,
+    "n": 480,
+    "p": 0.9875
+   },
+   "unseen_same_files": {
+    "k": 156,
+    "n": 270,
+    "p": 0.5778
+   },
+   "unseen_same_files_but_not_exact": 85,
+   "unseen_same_files_operator_missing": 36,
+   "train_s": 157.8,
+   "total_s": 185.6,
+   "repair_slots": {
+    "or": 163,
+    "notest": 161,
+    "lang": 160
+   },
+   "repair_examples_seen": {
+    "or": 160,
+    "notest": 160,
+    "lang": 160
+   },
+   "last_loss": 0.02222
+  },
+  "spread-d40-s0": {
+   "arm": "spread",
+   "dose": 40,
+   "seed": 0,
+   "or": {
+    "unseen_exact": {
+     "k": 2,
+     "n": 90,
+     "p": 0.0222
+    },
+    "unseen_op_right": {
+     "k": 5,
+     "n": 90,
+     "p": 0.0556
+    },
+    "seen_frames_exact": {
+     "k": 29,
+     "n": 40,
+     "p": 0.725
+    },
+    "answer_kinds": {
+     "all right": 2,
+     "operator right, another clause wrong": 3,
+     "operator wrong, rest right": 35,
+     "both wrong": 50
+    },
+    "wrong": 88,
+    "wrong_but_valid_and_operator_missing": 18,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 59,
+     "n": 90,
+     "p": 0.6556
+    },
+    "unseen_op_right": {
+     "k": 90,
+     "n": 90,
+     "p": 1.0
+    },
+    "seen_frames_exact": {
+     "k": 36,
+     "n": 40,
+     "p": 0.9
+    },
+    "answer_kinds": {
+     "all right": 59,
+     "operator right, another clause wrong": 31,
+     "operator wrong, rest right": 0,
+     "both wrong": 0
+    },
+    "wrong": 31,
+    "wrong_but_valid_and_operator_missing": 0,
+    "overuse": {
+     "k": 1,
+     "n": 350,
+     "p": 0.0029
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 11,
+     "n": 90,
+     "p": 0.1222
+    },
+    "unseen_op_right": {
+     "k": 54,
+     "n": 90,
+     "p": 0.6
+    },
+    "seen_frames_exact": {
+     "k": 31,
+     "n": 40,
+     "p": 0.775
+    },
+    "answer_kinds": {
+     "all right": 11,
+     "operator right, another clause wrong": 43,
+     "operator wrong, rest right": 22,
+     "both wrong": 14
+    },
+    "wrong": 79,
+    "wrong_but_valid_and_operator_missing": 34,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 72,
+    "n": 270,
+    "p": 0.2667
+   },
+   "old_exact": {
+    "k": 88,
+    "n": 90,
+    "p": 0.9778
+   },
+   "valid": {
+    "k": 475,
+    "n": 480,
+    "p": 0.9896
+   },
+   "unseen_same_files": {
+    "k": 169,
+    "n": 270,
+    "p": 0.6259
+   },
+   "unseen_same_files_but_not_exact": 97,
+   "unseen_same_files_operator_missing": 27,
+   "train_s": 176.9,
+   "total_s": 206.2,
+   "repair_slots": {
+    "or": 53,
+    "notest": 41,
+    "lang": 51
+   },
+   "repair_examples_seen": {
+    "or": 40,
+    "notest": 40,
+    "lang": 40
+   },
+   "last_loss": 0.01362
+  },
+  "spread-d40-s1": {
+   "arm": "spread",
+   "dose": 40,
+   "seed": 1,
+   "or": {
+    "unseen_exact": {
+     "k": 2,
+     "n": 90,
+     "p": 0.0222
+    },
+    "unseen_op_right": {
+     "k": 3,
+     "n": 90,
+     "p": 0.0333
+    },
+    "seen_frames_exact": {
+     "k": 23,
+     "n": 40,
+     "p": 0.575
+    },
+    "answer_kinds": {
+     "all right": 2,
+     "operator right, another clause wrong": 1,
+     "operator wrong, rest right": 64,
+     "both wrong": 23
+    },
+    "wrong": 88,
+    "wrong_but_valid_and_operator_missing": 47,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 64,
+     "n": 90,
+     "p": 0.7111
+    },
+    "unseen_op_right": {
+     "k": 86,
+     "n": 90,
+     "p": 0.9556
+    },
+    "seen_frames_exact": {
+     "k": 30,
+     "n": 40,
+     "p": 0.75
+    },
+    "answer_kinds": {
+     "all right": 64,
+     "operator right, another clause wrong": 22,
+     "operator wrong, rest right": 0,
+     "both wrong": 4
+    },
+    "wrong": 26,
+    "wrong_but_valid_and_operator_missing": 0,
+    "overuse": {
+     "k": 3,
+     "n": 350,
+     "p": 0.0086
+    },
+    "overuse_old_shapes": {
+     "k": 1,
+     "n": 90,
+     "p": 0.0111
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 56,
+     "n": 90,
+     "p": 0.6222
+    },
+    "seen_frames_exact": {
+     "k": 38,
+     "n": 40,
+     "p": 0.95
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 56,
+     "operator wrong, rest right": 5,
+     "both wrong": 29
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 32,
+    "overuse": {
+     "k": 1,
+     "n": 350,
+     "p": 0.0029
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 66,
+    "n": 270,
+    "p": 0.2444
+   },
+   "old_exact": {
+    "k": 84,
+    "n": 90,
+    "p": 0.9333
+   },
+   "valid": {
+    "k": 468,
+    "n": 480,
+    "p": 0.975
+   },
+   "unseen_same_files": {
+    "k": 141,
+    "n": 270,
+    "p": 0.5222
+   },
+   "unseen_same_files_but_not_exact": 75,
+   "unseen_same_files_operator_missing": 13,
+   "train_s": 195.7,
+   "total_s": 242.7,
+   "repair_slots": {
+    "or": 46,
+    "notest": 49,
+    "lang": 45
+   },
+   "repair_examples_seen": {
+    "or": 40,
+    "notest": 40,
+    "lang": 40
+   },
+   "last_loss": 0.02834
+  },
+  "spread-d40-s2": {
+   "arm": "spread",
+   "dose": 40,
+   "seed": 2,
+   "or": {
+    "unseen_exact": {
+     "k": 1,
+     "n": 90,
+     "p": 0.0111
+    },
+    "unseen_op_right": {
+     "k": 3,
+     "n": 90,
+     "p": 0.0333
+    },
+    "seen_frames_exact": {
+     "k": 20,
+     "n": 40,
+     "p": 0.5
+    },
+    "answer_kinds": {
+     "all right": 1,
+     "operator right, another clause wrong": 2,
+     "operator wrong, rest right": 33,
+     "both wrong": 54
+    },
+    "wrong": 89,
+    "wrong_but_valid_and_operator_missing": 11,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 84,
+     "n": 90,
+     "p": 0.9333
+    },
+    "unseen_op_right": {
+     "k": 88,
+     "n": 90,
+     "p": 0.9778
+    },
+    "seen_frames_exact": {
+     "k": 40,
+     "n": 40,
+     "p": 1.0
+    },
+    "answer_kinds": {
+     "all right": 84,
+     "operator right, another clause wrong": 4,
+     "operator wrong, rest right": 0,
+     "both wrong": 2
+    },
+    "wrong": 6,
+    "wrong_but_valid_and_operator_missing": 1,
+    "overuse": {
+     "k": 3,
+     "n": 350,
+     "p": 0.0086
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 7,
+     "n": 90,
+     "p": 0.0778
+    },
+    "unseen_op_right": {
+     "k": 32,
+     "n": 90,
+     "p": 0.3556
+    },
+    "seen_frames_exact": {
+     "k": 36,
+     "n": 40,
+     "p": 0.9
+    },
+    "answer_kinds": {
+     "all right": 7,
+     "operator right, another clause wrong": 25,
+     "operator wrong, rest right": 21,
+     "both wrong": 37
+    },
+    "wrong": 83,
+    "wrong_but_valid_and_operator_missing": 54,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 92,
+    "n": 270,
+    "p": 0.3407
+   },
+   "old_exact": {
+    "k": 86,
+    "n": 90,
+    "p": 0.9556
+   },
+   "valid": {
+    "k": 471,
+    "n": 480,
+    "p": 0.9812
+   },
+   "unseen_same_files": {
+    "k": 139,
+    "n": 270,
+    "p": 0.5148
+   },
+   "unseen_same_files_but_not_exact": 47,
+   "unseen_same_files_operator_missing": 25,
+   "train_s": 212.7,
+   "total_s": 252.4,
+   "repair_slots": {
+    "or": 50,
+    "notest": 52,
+    "lang": 49
+   },
+   "repair_examples_seen": {
+    "or": 40,
+    "notest": 40,
+    "lang": 40
+   },
+   "last_loss": 0.00248
+  },
+  "spread-d40-s3": {
+   "arm": "spread",
+   "dose": 40,
+   "seed": 3,
+   "or": {
+    "unseen_exact": {
+     "k": 5,
+     "n": 90,
+     "p": 0.0556
+    },
+    "unseen_op_right": {
+     "k": 8,
+     "n": 90,
+     "p": 0.0889
+    },
+    "seen_frames_exact": {
+     "k": 23,
+     "n": 40,
+     "p": 0.575
+    },
+    "answer_kinds": {
+     "all right": 5,
+     "operator right, another clause wrong": 3,
+     "operator wrong, rest right": 72,
+     "both wrong": 10
+    },
+    "wrong": 85,
+    "wrong_but_valid_and_operator_missing": 59,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 55,
+     "n": 90,
+     "p": 0.6111
+    },
+    "unseen_op_right": {
+     "k": 89,
+     "n": 90,
+     "p": 0.9889
+    },
+    "seen_frames_exact": {
+     "k": 37,
+     "n": 40,
+     "p": 0.925
+    },
+    "answer_kinds": {
+     "all right": 55,
+     "operator right, another clause wrong": 34,
+     "operator wrong, rest right": 1,
+     "both wrong": 0
+    },
+    "wrong": 35,
+    "wrong_but_valid_and_operator_missing": 1,
+    "overuse": {
+     "k": 1,
+     "n": 350,
+     "p": 0.0029
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 6,
+     "n": 90,
+     "p": 0.0667
+    },
+    "unseen_op_right": {
+     "k": 85,
+     "n": 90,
+     "p": 0.9444
+    },
+    "seen_frames_exact": {
+     "k": 34,
+     "n": 40,
+     "p": 0.85
+    },
+    "answer_kinds": {
+     "all right": 6,
+     "operator right, another clause wrong": 79,
+     "operator wrong, rest right": 0,
+     "both wrong": 5
+    },
+    "wrong": 84,
+    "wrong_but_valid_and_operator_missing": 1,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 66,
+    "n": 270,
+    "p": 0.2444
+   },
+   "old_exact": {
+    "k": 88,
+    "n": 90,
+    "p": 0.9778
+   },
+   "valid": {
+    "k": 472,
+    "n": 480,
+    "p": 0.9833
+   },
+   "unseen_same_files": {
+    "k": 137,
+    "n": 270,
+    "p": 0.5074
+   },
+   "unseen_same_files_but_not_exact": 71,
+   "unseen_same_files_operator_missing": 8,
+   "train_s": 163.8,
+   "total_s": 192.0,
+   "repair_slots": {
+    "or": 47,
+    "notest": 46,
+    "lang": 46
+   },
+   "repair_examples_seen": {
+    "or": 40,
+    "notest": 40,
+    "lang": 40
+   },
+   "last_loss": 0.01444
+  },
+  "spread-d40-s4": {
+   "arm": "spread",
+   "dose": 40,
+   "seed": 4,
+   "or": {
+    "unseen_exact": {
+     "k": 7,
+     "n": 90,
+     "p": 0.0778
+    },
+    "unseen_op_right": {
+     "k": 12,
+     "n": 90,
+     "p": 0.1333
+    },
+    "seen_frames_exact": {
+     "k": 10,
+     "n": 40,
+     "p": 0.25
+    },
+    "answer_kinds": {
+     "all right": 7,
+     "operator right, another clause wrong": 5,
+     "operator wrong, rest right": 57,
+     "both wrong": 21
+    },
+    "wrong": 83,
+    "wrong_but_valid_and_operator_missing": 47,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 48,
+     "n": 90,
+     "p": 0.5333
+    },
+    "unseen_op_right": {
+     "k": 51,
+     "n": 90,
+     "p": 0.5667
+    },
+    "seen_frames_exact": {
+     "k": 32,
+     "n": 40,
+     "p": 0.8
+    },
+    "answer_kinds": {
+     "all right": 48,
+     "operator right, another clause wrong": 3,
+     "operator wrong, rest right": 37,
+     "both wrong": 2
+    },
+    "wrong": 42,
+    "wrong_but_valid_and_operator_missing": 38,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 38,
+     "n": 90,
+     "p": 0.4222
+    },
+    "seen_frames_exact": {
+     "k": 33,
+     "n": 40,
+     "p": 0.825
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 38,
+     "operator wrong, rest right": 10,
+     "both wrong": 42
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 50,
+    "overuse": {
+     "k": 1,
+     "n": 350,
+     "p": 0.0029
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 55,
+    "n": 270,
+    "p": 0.2037
+   },
+   "old_exact": {
+    "k": 84,
+    "n": 90,
+    "p": 0.9333
+   },
+   "valid": {
+    "k": 462,
+    "n": 480,
+    "p": 0.9625
+   },
+   "unseen_same_files": {
+    "k": 136,
+    "n": 270,
+    "p": 0.5037
+   },
+   "unseen_same_files_but_not_exact": 81,
+   "unseen_same_files_operator_missing": 55,
+   "train_s": 165.0,
+   "total_s": 194.8,
+   "repair_slots": {
+    "or": 49,
+    "notest": 52,
+    "lang": 53
+   },
+   "repair_examples_seen": {
+    "or": 40,
+    "notest": 40,
+    "lang": 40
+   },
+   "last_loss": 0.01189
+  },
+  "spread-d40-s5": {
+   "arm": "spread",
+   "dose": 40,
+   "seed": 5,
+   "or": {
+    "unseen_exact": {
+     "k": 7,
+     "n": 90,
+     "p": 0.0778
+    },
+    "unseen_op_right": {
+     "k": 7,
+     "n": 90,
+     "p": 0.0778
+    },
+    "seen_frames_exact": {
+     "k": 17,
+     "n": 40,
+     "p": 0.425
+    },
+    "answer_kinds": {
+     "all right": 7,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 68,
+     "both wrong": 15
+    },
+    "wrong": 83,
+    "wrong_but_valid_and_operator_missing": 63,
+    "overuse": {
+     "k": 1,
+     "n": 350,
+     "p": 0.0029
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 54,
+     "n": 90,
+     "p": 0.6
+    },
+    "unseen_op_right": {
+     "k": 73,
+     "n": 90,
+     "p": 0.8111
+    },
+    "seen_frames_exact": {
+     "k": 30,
+     "n": 40,
+     "p": 0.75
+    },
+    "answer_kinds": {
+     "all right": 54,
+     "operator right, another clause wrong": 19,
+     "operator wrong, rest right": 11,
+     "both wrong": 6
+    },
+    "wrong": 36,
+    "wrong_but_valid_and_operator_missing": 16,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 1,
+     "n": 90,
+     "p": 0.0111
+    },
+    "unseen_op_right": {
+     "k": 82,
+     "n": 90,
+     "p": 0.9111
+    },
+    "seen_frames_exact": {
+     "k": 24,
+     "n": 40,
+     "p": 0.6
+    },
+    "answer_kinds": {
+     "all right": 1,
+     "operator right, another clause wrong": 81,
+     "operator wrong, rest right": 0,
+     "both wrong": 8
+    },
+    "wrong": 89,
+    "wrong_but_valid_and_operator_missing": 4,
+    "overuse": {
+     "k": 12,
+     "n": 350,
+     "p": 0.0343
+    },
+    "overuse_old_shapes": {
+     "k": 1,
+     "n": 90,
+     "p": 0.0111
+    }
+   },
+   "unseen_exact": {
+    "k": 62,
+    "n": 270,
+    "p": 0.2296
+   },
+   "old_exact": {
+    "k": 78,
+    "n": 90,
+    "p": 0.8667
+   },
+   "valid": {
+    "k": 466,
+    "n": 480,
+    "p": 0.9708
+   },
+   "unseen_same_files": {
+    "k": 130,
+    "n": 270,
+    "p": 0.4815
+   },
+   "unseen_same_files_but_not_exact": 68,
+   "unseen_same_files_operator_missing": 17,
+   "train_s": 165.4,
+   "total_s": 194.6,
+   "repair_slots": {
+    "or": 50,
+    "notest": 48,
+    "lang": 55
+   },
+   "repair_examples_seen": {
+    "or": 40,
+    "notest": 40,
+    "lang": 40
+   },
+   "last_loss": 0.02579
+  },
+  "spread-d40-s6": {
+   "arm": "spread",
+   "dose": 40,
+   "seed": 6,
+   "or": {
+    "unseen_exact": {
+     "k": 4,
+     "n": 90,
+     "p": 0.0444
+    },
+    "unseen_op_right": {
+     "k": 4,
+     "n": 90,
+     "p": 0.0444
+    },
+    "seen_frames_exact": {
+     "k": 28,
+     "n": 40,
+     "p": 0.7
+    },
+    "answer_kinds": {
+     "all right": 4,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 82,
+     "both wrong": 4
+    },
+    "wrong": 86,
+    "wrong_but_valid_and_operator_missing": 38,
+    "overuse": {
+     "k": 4,
+     "n": 350,
+     "p": 0.0114
+    },
+    "overuse_old_shapes": {
+     "k": 2,
+     "n": 90,
+     "p": 0.0222
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 84,
+     "both wrong": 6
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 90,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 8,
+     "n": 90,
+     "p": 0.0889
+    },
+    "unseen_op_right": {
+     "k": 15,
+     "n": 90,
+     "p": 0.1667
+    },
+    "seen_frames_exact": {
+     "k": 28,
+     "n": 40,
+     "p": 0.7
+    },
+    "answer_kinds": {
+     "all right": 8,
+     "operator right, another clause wrong": 7,
+     "operator wrong, rest right": 26,
+     "both wrong": 49
+    },
+    "wrong": 82,
+    "wrong_but_valid_and_operator_missing": 74,
+    "overuse": {
+     "k": 2,
+     "n": 350,
+     "p": 0.0057
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 12,
+    "n": 270,
+    "p": 0.0444
+   },
+   "old_exact": {
+    "k": 84,
+    "n": 90,
+    "p": 0.9333
+   },
+   "valid": {
+    "k": 472,
+    "n": 480,
+    "p": 0.9833
+   },
+   "unseen_same_files": {
+    "k": 133,
+    "n": 270,
+    "p": 0.4926
+   },
+   "unseen_same_files_but_not_exact": 121,
+   "unseen_same_files_operator_missing": 110,
+   "train_s": 161.5,
+   "total_s": 190.6,
+   "repair_slots": {
+    "or": 49,
+    "notest": 46,
+    "lang": 45
+   },
+   "repair_examples_seen": {
+    "or": 40,
+    "notest": 40,
+    "lang": 40
+   },
+   "last_loss": 0.03528
+  },
+  "spread-d40-s7": {
+   "arm": "spread",
+   "dose": 40,
+   "seed": 7,
+   "or": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 17,
+     "n": 40,
+     "p": 0.425
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 29,
+     "both wrong": 61
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 12,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 73,
+     "n": 90,
+     "p": 0.8111
+    },
+    "unseen_op_right": {
+     "k": 89,
+     "n": 90,
+     "p": 0.9889
+    },
+    "seen_frames_exact": {
+     "k": 37,
+     "n": 40,
+     "p": 0.925
+    },
+    "answer_kinds": {
+     "all right": 73,
+     "operator right, another clause wrong": 16,
+     "operator wrong, rest right": 0,
+     "both wrong": 1
+    },
+    "wrong": 17,
+    "wrong_but_valid_and_operator_missing": 1,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 13,
+     "n": 90,
+     "p": 0.1444
+    },
+    "unseen_op_right": {
+     "k": 56,
+     "n": 90,
+     "p": 0.6222
+    },
+    "seen_frames_exact": {
+     "k": 29,
+     "n": 40,
+     "p": 0.725
+    },
+    "answer_kinds": {
+     "all right": 13,
+     "operator right, another clause wrong": 43,
+     "operator wrong, rest right": 16,
+     "both wrong": 18
+    },
+    "wrong": 77,
+    "wrong_but_valid_and_operator_missing": 30,
+    "overuse": {
+     "k": 1,
+     "n": 350,
+     "p": 0.0029
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 86,
+    "n": 270,
+    "p": 0.3185
+   },
+   "old_exact": {
+    "k": 86,
+    "n": 90,
+    "p": 0.9556
+   },
+   "valid": {
+    "k": 473,
+    "n": 480,
+    "p": 0.9854
+   },
+   "unseen_same_files": {
+    "k": 161,
+    "n": 270,
+    "p": 0.5963
+   },
+   "unseen_same_files_but_not_exact": 75,
+   "unseen_same_files_operator_missing": 20,
+   "train_s": 162.9,
+   "total_s": 191.8,
+   "repair_slots": {
+    "or": 47,
+    "notest": 49,
+    "lang": 47
+   },
+   "repair_examples_seen": {
+    "or": 40,
+    "notest": 40,
+    "lang": 40
+   },
+   "last_loss": 0.01656
+  },
+  "zero-d0-s0": {
+   "arm": "zero",
+   "dose": 0,
+   "seed": 0,
+   "or": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 63,
+     "both wrong": 27
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 87,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 84,
+     "both wrong": 6
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 88,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 28,
+     "both wrong": 62
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 89,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 0,
+    "n": 270,
+    "p": 0.0
+   },
+   "old_exact": {
+    "k": 86,
+    "n": 90,
+    "p": 0.9556
+   },
+   "valid": {
+    "k": 471,
+    "n": 480,
+    "p": 0.9812
+   },
+   "unseen_same_files": {
+    "k": 110,
+    "n": 270,
+    "p": 0.4074
+   },
+   "unseen_same_files_but_not_exact": 110,
+   "unseen_same_files_operator_missing": 110,
+   "train_s": 186.2,
+   "total_s": 219.7,
+   "repair_slots": {
+    "or": 0,
+    "notest": 0,
+    "lang": 0
+   },
+   "repair_examples_seen": {
+    "or": 0,
+    "notest": 0,
+    "lang": 0
+   },
+   "last_loss": 0.01558
+  },
+  "zero-d0-s1": {
+   "arm": "zero",
+   "dose": 0,
+   "seed": 1,
+   "or": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 44,
+     "both wrong": 46
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 77,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 82,
+     "both wrong": 8
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 87,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 27,
+     "both wrong": 63
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 87,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 0,
+    "n": 270,
+    "p": 0.0
+   },
+   "old_exact": {
+    "k": 82,
+    "n": 90,
+    "p": 0.9111
+   },
+   "valid": {
+    "k": 459,
+    "n": 480,
+    "p": 0.9563
+   },
+   "unseen_same_files": {
+    "k": 108,
+    "n": 270,
+    "p": 0.4
+   },
+   "unseen_same_files_but_not_exact": 108,
+   "unseen_same_files_operator_missing": 108,
+   "train_s": 159.1,
+   "total_s": 190.0,
+   "repair_slots": {
+    "or": 0,
+    "notest": 0,
+    "lang": 0
+   },
+   "repair_examples_seen": {
+    "or": 0,
+    "notest": 0,
+    "lang": 0
+   },
+   "last_loss": 0.01745
+  },
+  "zero-d0-s2": {
+   "arm": "zero",
+   "dose": 0,
+   "seed": 2,
+   "or": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 55,
+     "both wrong": 35
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 89,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 84,
+     "both wrong": 6
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 90,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 28,
+     "both wrong": 62
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 89,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 0,
+    "n": 270,
+    "p": 0.0
+   },
+   "old_exact": {
+    "k": 85,
+    "n": 90,
+    "p": 0.9444
+   },
+   "valid": {
+    "k": 479,
+    "n": 480,
+    "p": 0.9979
+   },
+   "unseen_same_files": {
+    "k": 116,
+    "n": 270,
+    "p": 0.4296
+   },
+   "unseen_same_files_but_not_exact": 116,
+   "unseen_same_files_operator_missing": 116,
+   "train_s": 158.0,
+   "total_s": 184.8,
+   "repair_slots": {
+    "or": 0,
+    "notest": 0,
+    "lang": 0
+   },
+   "repair_examples_seen": {
+    "or": 0,
+    "notest": 0,
+    "lang": 0
+   },
+   "last_loss": 0.00184
+  },
+  "zero-d0-s3": {
+   "arm": "zero",
+   "dose": 0,
+   "seed": 3,
+   "or": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 76,
+     "both wrong": 14
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 82,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "notest": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 80,
+     "both wrong": 10
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 89,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "lang": {
+    "unseen_exact": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "unseen_op_right": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    },
+    "seen_frames_exact": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0
+    },
+    "answer_kinds": {
+     "all right": 0,
+     "operator right, another clause wrong": 0,
+     "operator wrong, rest right": 28,
+     "both wrong": 62
+    },
+    "wrong": 90,
+    "wrong_but_valid_and_operator_missing": 89,
+    "overuse": {
+     "k": 0,
+     "n": 350,
+     "p": 0.0
+    },
+    "overuse_old_shapes": {
+     "k": 0,
+     "n": 90,
+     "p": 0.0
+    }
+   },
+   "unseen_exact": {
+    "k": 0,
+    "n": 270,
+    "p": 0.0
+   },
+   "old_exact": {
+    "k": 85,
+    "n": 90,
+    "p": 0.9444
+   },
+   "valid": {
+    "k": 476,
+    "n": 480,
+    "p": 0.9917
+   },
+   "unseen_same_files": {
+    "k": 114,
+    "n": 270,
+    "p": 0.4222
+   },
+   "unseen_same_files_but_not_exact": 114,
+   "unseen_same_files_operator_missing": 112,
+   "train_s": 158.6,
+   "total_s": 187.7,
+   "repair_slots": {
+    "or": 0,
+    "notest": 0,
+    "lang": 0
+   },
+   "repair_examples_seen": {
+    "or": 0,
+    "notest": 0,
+    "lang": 0
+   },
+   "last_loss": 0.01159
+  }
+ },
+ "dose_curve": {
+  "zero-0": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "unseen": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "old": [
+    0.9556,
+    0.9111,
+    0.9444,
+    0.9444
+   ],
+   "or": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "notest": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lang": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "one-12": {
+   "seeds": [
+    0,
+    1
+   ],
+   "unseen": [
+    0.0074,
+    0.0037
+   ],
+   "old": [
+    0.9111,
+    0.8667
+   ],
+   "or": [
+    0.0,
+    0.0111
+   ],
+   "notest": [
+    0.0222,
+    0.0
+   ],
+   "lang": [
+    0.0,
+    0.0
+   ]
+  },
+  "spread-12": {
+   "seeds": [
+    0,
+    1
+   ],
+   "unseen": [
+    0.0,
+    0.0111
+   ],
+   "old": [
+    0.9,
+    0.9222
+   ],
+   "or": [
+    0.0,
+    0.0333
+   ],
+   "notest": [
+    0.0,
+    0.0
+   ],
+   "lang": [
+    0.0,
+    0.0
+   ]
+  },
+  "one-40": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "unseen": [
+    0.1037,
+    0.1,
+    0.2926,
+    0.0,
+    0.0852,
+    0.2963,
+    0.1111,
+    0.0
+   ],
+   "old": [
+    0.9111,
+    0.9333,
+    0.9333,
+    0.9556,
+    0.9333,
+    0.9333,
+    0.9111,
+    0.9222
+   ],
+   "or": [
+    0.0,
+    0.0222,
+    0.0,
+    0.0,
+    0.0778,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "notest": [
+    0.3111,
+    0.2778,
+    0.8778,
+    0.0,
+    0.1778,
+    0.8889,
+    0.3333,
+    0.0
+   ],
+   "lang": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "spread-40": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "unseen": [
+    0.2667,
+    0.2444,
+    0.3407,
+    0.2444,
+    0.2037,
+    0.2296,
+    0.0444,
+    0.3185
+   ],
+   "old": [
+    0.9778,
+    0.9333,
+    0.9556,
+    0.9778,
+    0.9333,
+    0.8667,
+    0.9333,
+    0.9556
+   ],
+   "or": [
+    0.0222,
+    0.0222,
+    0.0111,
+    0.0556,
+    0.0778,
+    0.0778,
+    0.0444,
+    0.0
+   ],
+   "notest": [
+    0.6556,
+    0.7111,
+    0.9333,
+    0.6111,
+    0.5333,
+    0.6,
+    0.0,
+    0.8111
+   ],
+   "lang": [
+    0.1222,
+    0.0,
+    0.0778,
+    0.0667,
+    0.0,
+    0.0111,
+    0.0889,
+    0.1444
+   ]
+  },
+  "one-160": {
+   "seeds": [
+    0,
+    1
+   ],
+   "unseen": [
+    0.3111,
+    0.3074
+   ],
+   "old": [
+    0.9333,
+    0.9333
+   ],
+   "or": [
+    0.0,
+    0.0222
+   ],
+   "notest": [
+    0.9333,
+    0.9
+   ],
+   "lang": [
+    0.0,
+    0.0
+   ]
+  },
+  "spread-160": {
+   "seeds": [
+    0,
+    1
+   ],
+   "unseen": [
+    0.3481,
+    0.263
+   ],
+   "old": [
+    0.9667,
+    0.9444
+   ],
+   "or": [
+    0.0,
+    0.0889
+   ],
+   "notest": [
+    0.7778,
+    0.7
+   ],
+   "lang": [
+    0.2667,
+    0.0
+   ]
+  }
+ },
+ "gates": {
+  "gate1_old_shapes": {
+   "k": 86,
+   "n": 90,
+   "p": 0.9556,
+   "pass_mark": 0.8,
+   "passed": true
+  },
+  "gate2_operator_unknown": {
+   "or": {
+    "operator_clause_right": 0.0,
+    "exact": 0.0,
+    "pass_mark": 0.3,
+    "passed": true
+   },
+   "notest": {
+    "operator_clause_right": 0.0,
+    "exact": 0.0,
+    "pass_mark": 0.3,
+    "passed": true
+   },
+   "lang": {
+    "operator_clause_right": 0.0,
+    "exact": 0.0,
+    "pass_mark": 0.3,
+    "passed": true
+   }
+  },
+  "gate3_old_shapes_kept": {
+   "one-12": {
+    "change": -0.05,
+    "passed": true
+   },
+   "spread-12": {
+    "change": -0.0278,
+    "passed": true
+   },
+   "one-40": {
+    "change": -0.0097,
+    "passed": true
+   },
+   "spread-40": {
+    "change": 0.0028,
+    "passed": true
+   },
+   "one-160": {
+    "change": -0.0056,
+    "passed": true
+   },
+   "spread-160": {
+    "change": 0.0167,
+    "passed": true
+   }
+  }
+ },
+ "blind_to_dropped_operator": {
+  "or": {
+   "k": 8,
+   "n": 90,
+   "p": 0.0889
+  },
+  "notest": {
+   "k": 81,
+   "n": 90,
+   "p": 0.9
+  },
+  "lang": {
+   "k": 90,
+   "n": 90,
+   "p": 1.0
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "at": "2026-12-30T07:28:56+00:00",
+ "passed": 30,
+ "of": 30,
+ "raw_outputs_equal_to_saved_run": 79,
+ "raw_outputs": 79,
+ "ms_per_call_mean": 479.3,
+ "ms_per_call_median": 564.5
+}

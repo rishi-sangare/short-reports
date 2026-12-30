@@ -1,0 +1,43 @@
+results.json leaves 641 {'exact match': 610, 'resampled value': 31}
+mine not in results []
+differences:
+resampled, study / mine / gap:
+   A/primary/added_interval95/0 0.00014 0.00014 0.0
+   A/primary/added_interval95/1 0.02597 0.02672 0.00075
+   A/primary/rerun_interval95/0 0.02717 0.027 0.00017
+   A/primary/rerun_interval95/1 0.08942 0.09067 0.00125
+   A/primary/added_minus_rerun_interval95/0 -0.07836 -0.07856 0.00019
+   A/primary/added_minus_rerun_interval95/1 -0.01694 -0.01711 0.00017
+   A/primary/ratio_interval95/0 0.00229 0.00234 5e-05
+   A/primary/ratio_interval95/1 0.49883 0.4889 0.00993
+   A/primary/p_one_sided 0.00215 0.00215 0.0
+   A/primary/added_interval95_single_conversations/0 -0.00106 -0.00125 0.00019
+   A/primary/added_interval95_single_conversations/1 0.02664 0.02689 0.00025
+   A/exploratory/variance/edit_var_interval95/0 0.0 0.0 0.0
+   A/exploratory/variance/edit_var_interval95/1 0.00126 0.00126 0.0
+   A/exploratory/variance/mean_shift_interval95/0 -0.02 -0.02167 0.00167
+   A/exploratory/variance/mean_shift_interval95/1 0.02667 0.02792 0.00125
+   A/exploratory/margin_with_edits_k5_interval95/0 0.00184 0.00166 0.00017
+   A/exploratory/margin_with_edits_k5_interval95/1 0.06785 0.06992 0.00208
+   A/exploratory/gates_harmless_minus_reruns/any_drop/interval95/0 -0.30556 -0.30556 0.0
+   A/exploratory/gates_harmless_minus_reruns/any_drop/interval95/1 0.25 0.25053 0.00053
+   A/exploratory/gates_harmless_minus_reruns/paired_test/interval95/0 -0.36742 -0.36742 0.0
+   A/exploratory/gates_harmless_minus_reruns/paired_test/interval95/1 0.08333 0.08333 0.0
+   A/exploratory/gates_harmless_minus_reruns/new_critical/interval95/0 -0.34659 -0.34659 0.0
+   A/exploratory/gates_harmless_minus_reruns/new_critical/interval95/1 0.29167 0.29167 0.0
+   A/exploratory/regressions/bad-rule-1/drop_interval95/0 -0.02667 -0.02667 0.0
+   A/exploratory/regressions/bad-rule-1/drop_interval95/1 0.035 0.035 0.0
+   A/exploratory/regressions/bad-merge-1/drop_interval95/0 0.00167 0.00333 0.00167
+   A/exploratory/regressions/bad-merge-1/drop_interval95/1 0.13667 0.13833 0.00167
+   A/exploratory/regressions/bad-examples-1/drop_interval95/0 -0.01333 -0.01167 0.00167
+   A/exploratory/regressions/bad-examples-1/drop_interval95/1 0.10667 0.10833 0.00167
+   A/exploratory/regressions/bad-catalog-1/drop_interval95/0 -0.075 -0.07333 0.00167
+   A/exploratory/regressions/bad-catalog-1/drop_interval95/1 0.06167 0.06 0.00167
+tables.md cells 386 {'match': 379, 'resampled, last digit differs': 7}
+   | 95% interval, scenarios drawn again | 0.01 to 2.60 | 0.01 to 2.67
+   | 95% interval, single conversations drawn again | -0.11 to 2.66 | -0.12 to 2.69
+   | reruns (Y) | 5.59 (2.72 to 8.94) | 5.59 (2.70 to 9.07)
+   | X minus Y | -4.45 (-7.84 to -1.69) | -4.45 (-7.86 to -1.71)
+   | bad-merge-1 | 0.002 to 0.137 | 0.003 to 0.138
+   | bad-examples-1 | -0.013 to 0.107 | -0.012 to 0.108
+   | bad-catalog-1 | -0.075 to 0.062 | -0.073 to 0.060

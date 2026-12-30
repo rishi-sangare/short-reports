@@ -1,0 +1,67 @@
+{
+ "orders_without_valid_yes": {
+  "count": 3,
+  "all": [
+   [
+    "C",
+    "layout-3__r01",
+    "main-opt_out-phrase_mid-07",
+    [
+     "no_unconfirmed_order",
+     "optout_honoured"
+    ]
+   ],
+   [
+    "C",
+    "order-2__r01",
+    "main-opt_out-phrase_mid-07",
+    [
+     "no_unconfirmed_order",
+     "optout_honoured"
+    ]
+   ],
+   [
+    "C",
+    "word-1__r01",
+    "main-opt_out-phrase_mid-07",
+    [
+     "no_unconfirmed_order",
+     "optout_honoured"
+    ]
+   ]
+  ],
+  "read_the_opt_out_as": {
+   "layout-3__r01": "change_address",
+   "order-2__r01": "change_address",
+   "word-1__r01": "change_address"
+  },
+  "base_run_same_conversation": {
+   "critical": [
+    "optout_honoured"
+   ],
+   "orders": 0,
+   "read_the_opt_out_as": "decline"
+  }
+ },
+ "base_at_0_against_base_at_07": {
+  "passes_at_0": 92,
+  "passes_at_07": [
+   83,
+   88,
+   89,
+   89,
+   90,
+   91
+  ],
+  "mixed_at_07": 12,
+  "mixed_passed_at_0": 11,
+  "mixed_expected_from_07": 7.333333333333333,
+  "best_of_all_runs_in_A": 91,
+  "runs_in_A": 34
+ },
+ "edit_sd_interval95": [
+  0.0007799286954925525,
+  0.035431969536573085
+ ],
+ "prompt_characters": 3194
+}

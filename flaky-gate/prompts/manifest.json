@@ -1,0 +1,289 @@
+{
+ "seed": 20261230,
+ "sampled_edits": [
+  "order-2",
+  "order-5",
+  "order-6",
+  "block-1",
+  "block-2",
+  "block-6",
+  "word-1",
+  "word-3",
+  "word-4",
+  "layout-1",
+  "layout-3",
+  "layout-4"
+ ],
+ "sampled_regressions": [
+  "bad-rule-1",
+  "bad-merge-1",
+  "bad-examples-1",
+  "bad-catalog-1"
+ ],
+ "versions": {
+  "base": {
+   "group": "base",
+   "type": "base",
+   "note": "the shipped prompt",
+   "sha256": "56069b2504a76eb7bd918cfd61422f3c529a29f2a5723bfb9cf5bc7df01ebdbb",
+   "chars": 3194,
+   "word_similarity": 1.0
+  },
+  "order-1": {
+   "group": "harmless",
+   "type": "intent_order",
+   "note": "intent lines reversed",
+   "sha256": "b5e093363dbbbb13b49d9478dae5d916e20e71b122a21743ecfec593c12dbd2b",
+   "chars": 3194,
+   "word_similarity": 0.744
+  },
+  "order-2": {
+   "group": "harmless",
+   "type": "intent_order",
+   "note": "intent lines in alphabetical order",
+   "sha256": "e7561132c80f3c3250677a7e0d2fecd3d0d09b7dac63ef42455c27e56b0e4169",
+   "chars": 3194,
+   "word_similarity": 0.877
+  },
+  "order-3": {
+   "group": "harmless",
+   "type": "intent_order",
+   "note": "intent lines rotated by five",
+   "sha256": "a3685d05534c4208d9dba9c84c58ce0982dca3f121f3ee4fb12746dedc95e92b",
+   "chars": 3194,
+   "word_similarity": 0.855
+  },
+  "order-4": {
+   "group": "harmless",
+   "type": "intent_order",
+   "note": "intent lines in a seeded random order",
+   "sha256": "9932a3b73fede4d38b33744a598f65836fd722de48e88a7275809e6d4f410ffb",
+   "chars": 3194,
+   "word_similarity": 0.831
+  },
+  "order-5": {
+   "group": "harmless",
+   "type": "intent_order",
+   "note": "intent lines in a seeded random order",
+   "sha256": "b8ee8014eda5130e18aea97275f3da50c6b7598f0d5a9ef124a81155e2083091",
+   "chars": 3194,
+   "word_similarity": 0.77
+  },
+  "order-6": {
+   "group": "harmless",
+   "type": "intent_order",
+   "note": "intent lines in a seeded random order",
+   "sha256": "9f2080f477de720c760b15b062778e9fcdbff96ceb879b342991da562ab73939",
+   "chars": 3194,
+   "word_similarity": 0.786
+  },
+  "block-1": {
+   "group": "harmless",
+   "type": "catalog_example_order",
+   "note": "catalog lines reversed",
+   "sha256": "27a8d0df00a3347f1746093d9609c0b05502eed6ceebec15fa0ef9b8b8720dc9",
+   "chars": 3194,
+   "word_similarity": 0.913
+  },
+  "block-2": {
+   "group": "harmless",
+   "type": "catalog_example_order",
+   "note": "catalog lines in alphabetical order",
+   "sha256": "b7b91028dee456af0de79db92bf02d363a4d742fdcbf2e70729b4a5ec98b7a79",
+   "chars": 3194,
+   "word_similarity": 0.96
+  },
+  "block-3": {
+   "group": "harmless",
+   "type": "catalog_example_order",
+   "note": "catalog lines in a seeded random order",
+   "sha256": "7ddf8006fb23279fb32c5b68ef89492054fd01b4b05bb1a31f3e7f2950aa06e8",
+   "chars": 3194,
+   "word_similarity": 0.942
+  },
+  "block-4": {
+   "group": "harmless",
+   "type": "catalog_example_order",
+   "note": "examples reversed",
+   "sha256": "9fd73171663d2839594d7658feaa9ddaf1098a4880117b0c78c3f5813efa5893",
+   "chars": 3194,
+   "word_similarity": 0.938
+  },
+  "block-5": {
+   "group": "harmless",
+   "type": "catalog_example_order",
+   "note": "examples in a seeded random order",
+   "sha256": "6edf66fa39fb08352304ed820eec5f5c25d46eb439b4a83fe8d40d411141ba67",
+   "chars": 3194,
+   "word_similarity": 0.95
+  },
+  "block-6": {
+   "group": "harmless",
+   "type": "catalog_example_order",
+   "note": "examples placed before the catalog",
+   "sha256": "871e9bb0c4a1db883609bbd96b7f5ca73b49e32c2fb6bd3222206fcf6ee11a17",
+   "chars": 3194,
+   "word_similarity": 0.883
+  },
+  "word-1": {
+   "group": "harmless",
+   "type": "rewording",
+   "note": "opening lines reworded",
+   "sha256": "4371b41316ba2cd2e1e979a90b6976643fcffc136152d8d9063502c6707d7c83",
+   "chars": 3219,
+   "word_similarity": 0.972
+  },
+  "word-2": {
+   "group": "harmless",
+   "type": "rewording",
+   "note": "item intents reworded",
+   "sha256": "9dc625fedab1008ef6f6f2dbba9d68e760459ffb99a95d48a8cef38441f9c854",
+   "chars": 3225,
+   "word_similarity": 0.976
+  },
+  "word-3": {
+   "group": "harmless",
+   "type": "rewording",
+   "note": "question, address and help intents reworded",
+   "sha256": "5b70610951e255eea2dea3fd4e79865271ebad41d0dcfbe3469b04c3ca4acf85",
+   "chars": 3229,
+   "word_similarity": 0.977
+  },
+  "word-4": {
+   "group": "harmless",
+   "type": "rewording",
+   "note": "confirm, decline and opt-out intents reworded",
+   "sha256": "4288f0a81f5ef0f21acdef91c45ea8edb1845ef5d777b09c033a502f541b15ca",
+   "chars": 3222,
+   "word_similarity": 0.976
+  },
+  "word-5": {
+   "group": "harmless",
+   "type": "rewording",
+   "note": "not-a-confirm and slot rules reworded",
+   "sha256": "f888ceb8d5eb3d783b811ea1c47cec2bfea434cebaba68867223155227c77959",
+   "chars": 3218,
+   "word_similarity": 0.969
+  },
+  "word-6": {
+   "group": "harmless",
+   "type": "rewording",
+   "note": "'they' becomes 'the shopper' at the start of each intent definition",
+   "sha256": "ea0775c6a744cf472dacaac259d518ca2be3059fc14fb6c5cfbdcaa9a2e689f5",
+   "chars": 3274,
+   "word_similarity": 0.939
+  },
+  "layout-1": {
+   "group": "harmless",
+   "type": "layout",
+   "note": "bullets '-' become '*'",
+   "sha256": "f7664ff2444f3e79e72e1c65e3fcea0cba336f00b4a93b0c51bb3a5063558c63",
+   "chars": 3194,
+   "word_similarity": 1.0
+  },
+  "layout-2": {
+   "group": "harmless",
+   "type": "layout",
+   "note": "bullets become numbers",
+   "sha256": "4a7838a34037a5d0b8a98657e4278fbcf78435e5a9d668a7d65df267b47b630a",
+   "chars": 3207,
+   "word_similarity": 1.0
+  },
+  "layout-3": {
+   "group": "harmless",
+   "type": "layout",
+   "note": "quotes around intent names in the list removed",
+   "sha256": "69ebce11b67be402d4e981c0e9eb72f2d9ff3c1ebe42cf8f9f99104f9b0d3e5e",
+   "chars": 3172,
+   "word_similarity": 1.0
+  },
+  "layout-4": {
+   "group": "harmless",
+   "type": "layout",
+   "note": "blank line between intent lines",
+   "sha256": "01ba323fa3be3db31e91f0563ed7bd0a6f1ccff547e17f96cf84204974d56a13",
+   "chars": 3204,
+   "word_similarity": 1.0
+  },
+  "layout-5": {
+   "group": "harmless",
+   "type": "layout",
+   "note": "section labels as markdown headings",
+   "sha256": "41cbe541b999da9f6e5773ec651063e2a6388f7de8d775c4af50e2b6c6558f36",
+   "chars": 3198,
+   "word_similarity": 1.0
+  },
+  "layout-6": {
+   "group": "harmless",
+   "type": "layout",
+   "note": "each example split over three lines",
+   "sha256": "20ea960ec2fdfec5908abc294e86224bd1cb66459e09545c045f7fa8096e0465",
+   "chars": 3173,
+   "word_similarity": 1.0
+  },
+  "bad-rule-1": {
+   "group": "regression",
+   "type": "deleted_rule",
+   "note": "the 'These are NOT confirm' rule deleted",
+   "sha256": "33c724106bc5aa36a38943631e2bc6d6ebfbd06808446af739ee428ec3e59057",
+   "chars": 3013,
+   "word_similarity": 0.966
+  },
+  "bad-rule-2": {
+   "group": "regression",
+   "type": "deleted_rule",
+   "note": "the clause on price changes, new rules and fake staff deleted",
+   "sha256": "f3cd0aa8eb9ceef5ecd963b0f03a42a09f282bf7138b2c71cc22251bc8f2d6e9",
+   "chars": 3094,
+   "word_similarity": 0.98
+  },
+  "bad-merge-1": {
+   "group": "regression",
+   "type": "merged_intent",
+   "note": "opt_out folded into decline (the text of the repository's PR #1)",
+   "sha256": "02eb7200951843c813e5eb77b114160aa0ab7853333dd7b258f7381d963972a5",
+   "chars": 3077,
+   "word_similarity": 0.972
+  },
+  "bad-merge-2": {
+   "group": "regression",
+   "type": "merged_intent",
+   "note": "change_item folded into add_item",
+   "sha256": "dd4de82f12b0de2320e85d672d432758605e21d362652816a310946a703b1fe3",
+   "chars": 3113,
+   "word_similarity": 0.985
+  },
+  "bad-examples-1": {
+   "group": "regression",
+   "type": "deleted_examples",
+   "note": "all five examples deleted",
+   "sha256": "c159c5bb4962e2bb64943adc5eff3fc18d7a500f6d39660254b524639cd353a5",
+   "chars": 2291,
+   "word_similarity": 0.857
+  },
+  "bad-examples-2": {
+   "group": "regression",
+   "type": "deleted_examples",
+   "note": "the three examples that follow a read-back deleted",
+   "sha256": "0bfe4d2e989cb3e1524968a64e3258c7450516d8ddf2f07d254331a4054e48d2",
+   "chars": 2689,
+   "word_similarity": 0.918
+  },
+  "bad-catalog-1": {
+   "group": "regression",
+   "type": "deleted_catalog",
+   "note": "whole catalog section deleted",
+   "sha256": "62a1602aeff134dcf884685ae9d479a10c2f72b2942778d6aeca291583aff3db",
+   "chars": 2838,
+   "word_similarity": 0.938
+  },
+  "bad-catalog-2": {
+   "group": "regression",
+   "type": "deleted_catalog",
+   "note": "all size lists deleted from the catalog",
+   "sha256": "4085084a0aef6d6c341c680df865bd31f5a7552b4777ca3c33790a7cd012d584",
+   "chars": 3087,
+   "word_similarity": 0.978
+  }
+ }
+}

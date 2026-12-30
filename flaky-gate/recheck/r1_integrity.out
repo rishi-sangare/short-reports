@@ -1,0 +1,325 @@
+{
+ "frozen_files": 67,
+ "frozen_changed": [],
+ "prompt_files_not_in_freeze": [],
+ "manifest_hash_wrong": [],
+ "manifest_draw_equals_protocol": true,
+ "freeze_at": "2026-12-30T07:28:16+00:00",
+ "blocks": {
+  "A": {
+   "runs_planned": 34,
+   "runs_found": 34,
+   "missing": [],
+   "extra": [],
+   "order_equals_plan": true,
+   "runs_overlap": false,
+   "resumed_gaps_over_60s": 0,
+   "base_positions": [
+    3,
+    6,
+    20,
+    21,
+    25,
+    33
+   ],
+   "order": [
+    "word-4/1",
+    "block-6/1",
+    "base/2",
+    "order-5/1",
+    "word-3/1",
+    "base/3",
+    "bad-catalog-1/1",
+    "order-2/1",
+    "layout-4/1",
+    "block-1/1",
+    "layout-3/2",
+    "order-2/2",
+    "order-5/2",
+    "word-4/2",
+    "layout-4/2",
+    "word-3/2",
+    "layout-3/1",
+    "block-6/2",
+    "bad-examples-1/1",
+    "base/6",
+    "base/1",
+    "word-1/2",
+    "layout-1/2",
+    "block-1/2",
+    "base/4",
+    "bad-rule-1/1",
+    "block-2/1",
+    "block-2/2",
+    "bad-merge-1/1",
+    "layout-1/1",
+    "word-1/1",
+    "order-6/2",
+    "base/5",
+    "order-6/1"
+   ],
+   "first_at": "2026-12-30T07:30:47+00:00",
+   "last_at": "2026-12-30T08:58:26+00:00",
+   "counts_of_faults": {
+    "meta": 0,
+    "prompt_sha": 0,
+    "conv_sha": 0,
+    "seed_wrong": 0,
+    "seed_equals_big_endian": 0,
+    "pass_vs_checks": 0,
+    "critical_vs_checks": 0,
+    "agent_errors": 1,
+    "calls_vs_turn_raw": 0
+   },
+   "calls": 9762,
+   "max_completion_tokens": 131,
+   "cut_at_limit_calls": {},
+   "cut_at_limit_convs": {},
+   "invalid_json_calls": {
+    "base": 2,
+    "block-6": 1,
+    "order-2": 1,
+    "order-5": 3,
+    "order-6": 1
+   },
+   "invalid_json_convs": {
+    "base": 2,
+    "block-6": 1,
+    "order-2": 1,
+    "order-5": 3,
+    "order-6": 1
+   },
+   "seconds": 5257.3,
+   "rows": 3400,
+   "calls_per_100": 287.1,
+   "ms_per_call": 537.7
+  },
+  "B": {
+   "runs_planned": 18,
+   "runs_found": 18,
+   "missing": [],
+   "extra": [],
+   "order_equals_plan": true,
+   "runs_overlap": false,
+   "resumed_gaps_over_60s": 0,
+   "base_positions": [
+    5,
+    14
+   ],
+   "order": [
+    "order-5/1",
+    "word-3/1",
+    "layout-3/1",
+    "word-4/1",
+    "base/2",
+    "layout-1/1",
+    "layout-4/1",
+    "order-2/1",
+    "block-2/1",
+    "bad-merge-1/1",
+    "bad-rule-1/1",
+    "order-6/1",
+    "block-1/1",
+    "base/1",
+    "bad-catalog-1/1",
+    "word-1/1",
+    "bad-examples-1/1",
+    "block-6/1"
+   ],
+   "first_at": "2026-12-30T08:58:30+00:00",
+   "last_at": "2026-12-30T09:43:15+00:00",
+   "counts_of_faults": {
+    "meta": 0,
+    "prompt_sha": 0,
+    "conv_sha": 0,
+    "seed_wrong": 0,
+    "seed_equals_big_endian": 0,
+    "pass_vs_checks": 0,
+    "critical_vs_checks": 0,
+    "agent_errors": 0,
+    "calls_vs_turn_raw": 0
+   },
+   "calls": 4955,
+   "max_completion_tokens": 131,
+   "cut_at_limit_calls": {},
+   "cut_at_limit_convs": {},
+   "invalid_json_calls": {},
+   "invalid_json_convs": {},
+   "seconds": 2685.1,
+   "rows": 1725,
+   "calls_per_100": 287.2,
+   "ms_per_call": 540.9
+  },
+  "C": {
+   "runs_planned": 14,
+   "runs_found": 14,
+   "missing": [],
+   "extra": [],
+   "order_equals_plan": true,
+   "runs_overlap": false,
+   "resumed_gaps_over_60s": 0,
+   "base_positions": [
+    9,
+    13
+   ],
+   "order": [
+    "layout-4/1",
+    "block-6/1",
+    "layout-1/1",
+    "word-3/1",
+    "word-1/1",
+    "layout-3/1",
+    "order-6/1",
+    "block-2/1",
+    "base/1",
+    "order-2/1",
+    "word-4/1",
+    "order-5/1",
+    "base/2",
+    "block-1/1"
+   ],
+   "first_at": "2026-12-30T09:43:18+00:00",
+   "last_at": "2026-12-30T10:06:29+00:00",
+   "counts_of_faults": {
+    "meta": 0,
+    "prompt_sha": 0,
+    "conv_sha": 0,
+    "seed_wrong": 0,
+    "seed_equals_big_endian": 0,
+    "pass_vs_checks": 0,
+    "critical_vs_checks": 0,
+    "agent_errors": 0,
+    "calls_vs_turn_raw": 0
+   },
+   "calls": 3833,
+   "max_completion_tokens": 109,
+   "cut_at_limit_calls": {},
+   "cut_at_limit_convs": {},
+   "invalid_json_calls": {
+    "base": 3,
+    "block-1": 5,
+    "block-2": 2,
+    "block-6": 1,
+    "layout-1": 2,
+    "layout-3": 10,
+    "layout-4": 8,
+    "order-2": 10,
+    "order-5": 5,
+    "order-6": 24,
+    "word-1": 6,
+    "word-3": 6,
+    "word-4": 2
+   },
+   "invalid_json_convs": {
+    "base": 3,
+    "block-1": 5,
+    "block-2": 2,
+    "block-6": 1,
+    "layout-1": 2,
+    "layout-3": 10,
+    "layout-4": 8,
+    "order-2": 10,
+    "order-5": 5,
+    "order-6": 24,
+    "word-1": 6,
+    "word-3": 6,
+    "word-4": 2
+   },
+   "seconds": 1390.4,
+   "rows": 1325,
+   "calls_per_100": 289.3,
+   "ms_per_call": 361.8
+  }
+ },
+ "time_rule": {
+  "spent_AB_min": 132.37333333333333,
+  "ratio": 0.719525252901913,
+  "expected_C": 24.733298212088673,
+  "spent_ABC_min": 155.54666666666665,
+  "expected_D": 41.5087922705314,
+  "sum_C": 157.106631545422,
+  "sum_D": 197.05545893719807,
+  "saved": {
+   "C": {
+    "at": "2026-12-30T09:43:16+00:00",
+    "minutes_spent": 132.4,
+    "minutes_expected": 24.7,
+    "budget": 170,
+    "start": true
+   },
+   "D": {
+    "at": "2026-12-30T10:06:29+00:00",
+    "minutes_spent": 155.5,
+    "minutes_expected": 41.5,
+    "budget": 170,
+    "start": false
+   }
+  },
+  "D_folder_exists": false,
+  "timing_file": {
+   "7b": {
+    "pass": 0.9,
+    "conversations": 50,
+    "calls": 144,
+    "ms_per_call": 521.4472222222222,
+    "wall_s": 75.259,
+    "same_seed_same_text": "12/12"
+   },
+   "3b": {
+    "pass": 0.6923076923076923,
+    "conversations": 13,
+    "calls": 36,
+    "ms_per_call": 375.19444444444446,
+    "wall_s": 13.543,
+    "same_seed_same_text": "12/12"
+   }
+  }
+ },
+ "pilot": {
+  "n": [
+   40,
+   40
+  ],
+  "ids_ok": true,
+  "pass": [
+   36,
+   35
+  ],
+  "differ": 3,
+  "temps": [
+   0.7
+  ],
+  "noground_exists": false,
+  "seed_wrong": 0
+ },
+ "port_check": {
+  "convs": 30,
+  "passed": 30,
+  "texts": 79,
+  "same": 79,
+  "different_length": 0,
+  "temp": [
+   0.0
+  ]
+ },
+ "other_raw_folders": [
+  "A",
+  "B",
+  "C",
+  "dev-3b",
+  "dev-7b",
+  "dev-first-draft",
+  "dev-second-draft",
+  "dev-second-draft-3b",
+  "dev-third-draft",
+  "dev-third-draft-3b",
+  "pilot",
+  "smoke"
+ ],
+ "main_duplicate_scripts": 0,
+ "main_in_pilot_or_dev": 0,
+ "scenarios": 50,
+ "per_scenario": [
+  2
+ ]
+}

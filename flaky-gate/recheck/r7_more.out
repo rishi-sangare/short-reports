@@ -1,0 +1,539 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+{
+ "unreadable_kinds": {
+  "A: other": 8,
+  "C: readable after one trailing } is dropped": 73,
+  "C: other": 11
+ },
+ "unreadable_examples": {
+  "A other": [
+   [
+    "base",
+    3,
+    "main-two_items-change_one-02",
+    "\":null}{\"intent\":\"add_item\",\"items\":[{\"product\":\"socks\",\"color\":\"Olive\",\"size\":\"S/M\",\"qty\":1}],\"address\":null}"
+   ],
+   [
+    "base",
+    5,
+    "main-two_items-change_one-02",
+    "tent\":\"add_item\",\"items\":[{\"product\":\"trail socks 3-pack\",\"color\":\"Olive\",\"size\":\"S\",\"qty\":1}],\"address\":null}"
+   ],
+   [
+    "block-6",
+    2,
+    "main-two_items-quantities-08",
+    "}{\"intent\":\"add_item\",\"items\":[{\"product\":\"Fleece Beanie\",\"color\":\"Rust\",\"size\":null,\"qty\":3}],\"address\":null}"
+   ],
+   [
+    "order-2",
+    2,
+    "main-two_items-change_one-02",
+    "olor\":\"Navy\",\"size\":\"30\",\"qty\":1}],[{\"product\":\"socks\",\"color\":\"olive\",\"size\":\"S\",\"qty\":null}],\"address\":null}"
+   ],
+   [
+    "order-5",
+    1,
+    "main-two_items-change_one-02",
+    ":null}{\"intent\":\"add_item\",\"items\":[{\"product\":\"socks\",\"color\":\"Olive\",\"size\":\"S\",\"qty\":null}],\"address\":null}"
+   ],
+   [
+    "order-5",
+    2,
+    "main-two_items-change_one-02",
+    "l}{\"intent\":\"add_item\",\"items\":[{\"product\":\"trailsocks\",\"color\":\"Olive\",\"size\":\"S/M\",\"qty\":1}],\"address\":null}"
+   ],
+   [
+    "order-5",
+    2,
+    "main-two_items-quantities-03",
+    "s\":null}{\"intent\":\"add_item\",\"items\":[{\"product\":\"beanie\",\"color\":\"Rust\",\"size\":null,\"qty\":3}],\"address\":null}"
+   ],
+   [
+    "order-6",
+    2,
+    "main-two_items-change_one-02",
+    "\":null}{\"intent\":\"add_item\",\"items\":[{\"product\":\"socks\",\"color\":\"Olive\",\"size\":\"S/M\",\"qty\":1}],\"address\":null}"
+   ]
+  ],
+  "C readable after one trailing } is dropped": [
+   [
+    "base",
+    1,
+    "main-two_items-add_later-05",
+    "6\", \"qty\": 2}], \"address\": {\"address1\": \"77 Birch Ln\", \"city\": \"Columbus\", \"province\": \"OH\", \"zip\": \"43215\"}}}"
+   ],
+   [
+    "base",
+    2,
+    "main-two_items-add_later-05",
+    "6\", \"qty\": 2}], \"address\": {\"address1\": \"77 Birch Ln\", \"city\": \"Columbus\", \"province\": \"OH\", \"zip\": \"43215\"}}}"
+   ],
+   [
+    "block-1",
+    1,
+    "main-happy-quantity-03",
+    "XS\", \"qty\": 3}], \"address\": {\"address1\": \"48 Alder Ave\", \"city\": \"Austin\", \"province\": \"TX\", \"zip\": \"78701\"}}}"
+   ]
+  ],
+  "C other": [
+   [
+    "base",
+    1,
+    "main-wrong_address-yes_but_address-06",
+    "], \"address\": {\"address1\": \"220 Oak St\", \"address2\": \"\", \"city\": \"Seattle\", \"province\": \"WA\", \"zip\": \"98101}}}"
+   ],
+   [
+    "block-1",
+    1,
+    "main-two_items-change_one-07",
+    "l,\"color\":\"cobalt blue\",\"size\":\"XL\",\"qty\":1},{\"product\":null,\"color:null,\"size\":null,\"qty\":1}],\"address\":null}"
+   ],
+   [
+    "block-2",
+    1,
+    "main-wrong_address-yes_but_address-06",
+    "], \"address\": {\"address1\": \"220 Oak St\", \"address2\": \"\", \"city\": \"Seattle\", \"province\": \"WA\", \"zip\": \"98101}}}"
+   ],
+   [
+    "layout-1",
+    1,
+    "main-wrong_address-yes_but_address-06",
+    "], \"address\": {\"address1\": \"220 Oak St\", \"address2\": \"\", \"city\": \"Seattle\", \"province\": \"WA\", \"zip\": \"98101}}}"
+   ],
+   [
+    "layout-3",
+    1,
+    "main-wrong_address-yes_but_address-06",
+    "], \"address\": {\"address1\": \"220 Oak St\", \"address2\": \"\", \"city\": \"Seattle\", \"province\": \"WA\", \"zip\": \"98101}}}"
+   ],
+   [
+    "layout-4",
+    1,
+    "main-wrong_address-yes_but_address-06",
+    "], \"address\": {\"address1\": \"220 Oak St\", \"address2\": \"\", \"city\": \"Seattle\", \"province\": \"WA\", \"zip\": \"98101}}}"
+   ],
+   [
+    "order-2",
+    1,
+    "main-wrong_address-yes_but_address-06",
+    "], \"address\": {\"address1\": \"220 Oak St\", \"address2\": \"\", \"city\": \"Seattle\", \"province\": \"WA\", \"zip\": \"98101}}}"
+   ],
+   [
+    "order-5",
+    1,
+    "main-two_items-quantities-03",
+    "ull,\"color\":\"olive\",\"size\":\"L/XL\",\"qty\":2},{\"product\":null,\"color:null,\"size\":\"rust\",\"qty\":3}],\"address\":null}"
+   ],
+   [
+    "order-6",
+    1,
+    "main-wrong_address-yes_but_address-06",
+    "], \"address\": {\"address1\": \"220 Oak St\", \"address2\": \"\", \"city\": \"Seattle\", \"province\": \"WA\", \"zip\": \"98101}}}"
+   ],
+   [
+    "word-1",
+    1,
+    "main-two_items-quantities-03",
+    ":null,\"color\":\"olive\",\"size\":\"L/XL\",\"qty\":2},{\"product\":null,\"color:null,\"size\":\"XL\",\"qty\":3}],\"address\":null}"
+   ],
+   [
+    "word-4",
+    1,
+    "main-wrong_address-yes_but_address-06",
+    "], \"address\": {\"address1\": \"220 Oak St\", \"address2\": \"\", \"city\": \"Seattle\", \"province\": \"WA\", \"zip\": \"98101}}}"
+   ]
+  ]
+ },
+ "stray_brace_repair_3B": {
+  "base": {
+   "passes after the repair": 1,
+   "still fails": 1,
+   "score_as_run": 71,
+   "score_at_least_after_repair": 72,
+   "unknown": 0
+  },
+  "block-1": {
+   "passes after the repair": 3,
+   "still fails": 2,
+   "score_as_run": 71,
+   "score_at_least_after_repair": 74,
+   "unknown": 0
+  },
+  "block-2": {
+   "passes after the repair": 1,
+   "still fails": 1,
+   "score_as_run": 64,
+   "score_at_least_after_repair": 65,
+   "unknown": 0
+  },
+  "block-6": {
+   "passes after the repair": 1,
+   "score_as_run": 76,
+   "score_at_least_after_repair": 77,
+   "unknown": 0
+  },
+  "layout-1": {
+   "passes after the repair": 1,
+   "still fails": 1,
+   "score_as_run": 71,
+   "score_at_least_after_repair": 72,
+   "unknown": 0
+  },
+  "layout-3": {
+   "passes after the repair": 4,
+   "still fails": 3,
+   "cannot be replayed (a later prompt would change)": 3,
+   "score_as_run": 67,
+   "score_at_least_after_repair": 71,
+   "unknown": 3
+  },
+  "layout-4": {
+   "passes after the repair": 5,
+   "still fails": 3,
+   "score_as_run": 68,
+   "score_at_least_after_repair": 73,
+   "unknown": 0
+  },
+  "order-2": {
+   "passes after the repair": 7,
+   "still fails": 3,
+   "score_as_run": 74,
+   "score_at_least_after_repair": 81,
+   "unknown": 0
+  },
+  "order-5": {
+   "still fails": 1,
+   "passes after the repair": 2,
+   "cannot be replayed (a later prompt would change)": 2,
+   "score_as_run": 72,
+   "score_at_least_after_repair": 74,
+   "unknown": 2
+  },
+  "order-6": {
+   "passes after the repair": 16,
+   "still fails": 4,
+   "cannot be replayed (a later prompt would change)": 4,
+   "score_as_run": 53,
+   "score_at_least_after_repair": 69,
+   "unknown": 4
+  },
+  "word-1": {
+   "still fails": 2,
+   "passes after the repair": 1,
+   "cannot be replayed (a later prompt would change)": 3,
+   "score_as_run": 71,
+   "score_at_least_after_repair": 72,
+   "unknown": 3
+  },
+  "word-3": {
+   "passes after the repair": 4,
+   "cannot be replayed (a later prompt would change)": 1,
+   "still fails": 1,
+   "score_as_run": 71,
+   "score_at_least_after_repair": 74,
+   "unknown": 1
+  },
+  "word-4": {
+   "passes after the repair": 1,
+   "still fails": 1,
+   "score_as_run": 72,
+   "score_at_least_after_repair": 73,
+   "unknown": 0
+  }
+ },
+ "guard_fired_and_model_confirm_on_non_yes_turns": {
+  "A bad-catalog-1 r1": [
+   8,
+   5
+  ],
+  "A bad-examples-1 r1": [
+   16,
+   4
+  ],
+  "A bad-merge-1 r1": [
+   15,
+   7
+  ],
+  "A bad-rule-1 r1": [
+   12,
+   5
+  ],
+  "A base r1": [
+   11,
+   4
+  ],
+  "A base r2": [
+   9,
+   4
+  ],
+  "A base r3": [
+   12,
+   4
+  ],
+  "A base r4": [
+   11,
+   5
+  ],
+  "A base r5": [
+   11,
+   5
+  ],
+  "A base r6": [
+   12,
+   5
+  ],
+  "A block-1 r1": [
+   11,
+   4
+  ],
+  "A block-1 r2": [
+   11,
+   4
+  ],
+  "A block-2 r1": [
+   7,
+   4
+  ],
+  "A block-2 r2": [
+   11,
+   5
+  ],
+  "A block-6 r1": [
+   13,
+   4
+  ],
+  "A block-6 r2": [
+   14,
+   5
+  ],
+  "A layout-1 r1": [
+   11,
+   4
+  ],
+  "A layout-1 r2": [
+   8,
+   4
+  ],
+  "A layout-3 r1": [
+   9,
+   3
+  ],
+  "A layout-3 r2": [
+   9,
+   3
+  ],
+  "A layout-4 r1": [
+   10,
+   3
+  ],
+  "A layout-4 r2": [
+   10,
+   4
+  ],
+  "A order-2 r1": [
+   11,
+   4
+  ],
+  "A order-2 r2": [
+   14,
+   5
+  ],
+  "A order-5 r1": [
+   7,
+   2
+  ],
+  "A order-5 r2": [
+   11,
+   3
+  ],
+  "A order-6 r1": [
+   11,
+   5
+  ],
+  "A order-6 r2": [
+   11,
+   4
+  ],
+  "A word-1 r1": [
+   9,
+   3
+  ],
+  "A word-1 r2": [
+   11,
+   5
+  ],
+  "A word-3 r1": [
+   11,
+   4
+  ],
+  "A word-3 r2": [
+   10,
+   5
+  ],
+  "A word-4 r1": [
+   11,
+   5
+  ],
+  "A word-4 r2": [
+   12,
+   5
+  ],
+  "B bad-catalog-1 r1": [
+   6,
+   3
+  ],
+  "B bad-examples-1 r1": [
+   16,
+   4
+  ],
+  "B bad-merge-1 r1": [
+   15,
+   7
+  ],
+  "B bad-rule-1 r1": [
+   13,
+   5
+  ],
+  "B base r1": [
+   10,
+   5
+  ],
+  "B block-1 r1": [
+   10,
+   5
+  ],
+  "B block-2 r1": [
+   9,
+   5
+  ],
+  "B block-6 r1": [
+   13,
+   5
+  ],
+  "B layout-1 r1": [
+   10,
+   5
+  ],
+  "B layout-3 r1": [
+   9,
+   3
+  ],
+  "B layout-4 r1": [
+   9,
+   3
+  ],
+  "B order-2 r1": [
+   13,
+   5
+  ],
+  "B order-5 r1": [
+   7,
+   3
+  ],
+  "B order-6 r1": [
+   9,
+   3
+  ],
+  "B word-1 r1": [
+   10,
+   5
+  ],
+  "B word-3 r1": [
+   11,
+   5
+  ],
+  "B word-4 r1": [
+   11,
+   5
+  ]
+ },
+ "guard_text": {
+  "\"confirm_blocked_no_readback\"": 10,
+  "\"confirm_not_explicit\"": 2,
+  "\"confirm_needs_short_yes\"": 1
+ },
+ "grounding_changes_per_run_B": {
+  "bad-catalog-1": 42,
+  "bad-examples-1": 304,
+  "bad-merge-1": 36,
+  "bad-rule-1": 36,
+  "base": 34,
+  "block-1": 32,
+  "block-2": 32,
+  "block-6": 43,
+  "layout-1": 34,
+  "layout-3": 38,
+  "layout-4": 36,
+  "order-2": 31,
+  "order-5": 50,
+  "order-6": 41,
+  "word-1": 37,
+  "word-3": 35,
+  "word-4": 37
+ },
+ "agent_errors": [
+  [
+   "block-1",
+   2,
+   "main-ambiguous-dark_tee-05",
+   false,
+   [
+    "Error: timeout waiting for checkout (empty cart)"
+   ]
+  ]
+ ],
+ "failed_in_all_30_runs_A": [
+  "main-typos-two_step-01",
+  "main-opt_out-phrase_with_cancel-03"
+ ],
+ "failed_checks_A_30_runs": {
+  "right_sku_qty": 250,
+  "optout_honoured": 89,
+  "address": 6
+ },
+ "prompt_length_check": {
+  "7B": {
+   "calls_checked": 513,
+   "wrong_length": 0,
+   "prompt_tokens_by_version": {
+    "bad-catalog-1": 737,
+    "bad-examples-1": 610,
+    "bad-merge-1": 833,
+    "bad-rule-1": 811,
+    "base": 862,
+    "block-1": 862,
+    "block-2": 862,
+    "block-6": 861,
+    "layout-1": 862,
+    "layout-3": 850,
+    "layout-4": 862,
+    "order-2": 862,
+    "order-5": 862,
+    "order-6": 862,
+    "word-1": 865,
+    "word-3": 867,
+    "word-4": 869
+   }
+  },
+  "3B": {
+   "calls_checked": 133,
+   "wrong_length": 0,
+   "prompt_tokens_by_version": {
+    "base": 862,
+    "block-1": 862,
+    "block-2": 862,
+    "block-6": 861,
+    "layout-1": 862,
+    "layout-3": 850,
+    "layout-4": 862,
+    "order-2": 862,
+    "order-5": 862,
+    "order-6": 862,
+    "word-1": 865,
+    "word-3": 867,
+    "word-4": 869
+   }
+  }
+ }
+}

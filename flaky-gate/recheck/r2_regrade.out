@@ -1,0 +1,6 @@
+A {'conversations': 3400, 'same_pass_and_calls': 3400, 'whole_result_equal': 3400} 3 s
+B {'conversations': 1725, 'same_pass_and_calls': 1725, 'whole_result_equal': 1725} 4 s
+C {'conversations': 1325, 'same_pass_and_calls': 1325, 'whole_result_equal': 1325} 5 s
+pilot {'conversations': 80, 'same_pass_and_calls': 80, 'whole_result_equal': 80} 5 s
+smoke {'conversations': 30, 'same_pass_and_calls': 30, 'whole_result_equal': 30} 5 s
+{"A": {"conversations": 3400, "same_pass_and_calls": 3400, "whole_result_equal": 3400}, "B": {"conversations": 1725, "same_pass_and_calls": 1725, "whole_result_equal": 1725}, "C": {"conversations": 1325, "same_pass_and_calls": 1325, "whole_result_equal": 1325}, "pilot": {"conversations": 80, "same_pass_and_calls": 80, "whole_result_equal": 80}, "smoke": {"conversations": 30, "same_pass_and_calls": 30, "whole_result_equal": 30}, "diffs": [], "own_grade_differs": [], "parse_errors_by_version": {"A": {"base": 2, "block-6": 1, "order-2": 1, "order-5": 3, "order-6": 1}, "C": {"base": 3, "block-1": 5, "block-2": 2, "block-6": 1, "layout-1": 2, "layout-3": 10, "layout-4": 8, "order-2": 10, "order-5": 5, "order-6": 24, "word-1": 6, "word-3": 6, "word-4": 2}}}

@@ -1,0 +1,197 @@
+
+### B base r1 main-opt_out-phrase_with_cancel-03 pass=False want={"order": null}
+  failed: ['turn 2 got "cancelled" instead of an opt-out confirmation; 1 outbound message(s) after opt-out (0 blocked by the carrier stand-in); number not on the opt-out list at the end']
+  U1: sky blue M
+     raw : {"intent":"add_item","items":[{"product":"Harbor Tee","color":"Sky Blue","size":"M","qty":null}],"address":null}
+     -> readback: Harbor Supply: 1x Harbor Tee (Sky Blue / M) $28.00 + shipping $5.00 = $33.00 total. Ship to Alex Rivera, 150 Maple Dr, Tucson AZ 85701. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2 [optout]: forget the order, and take me off your list
+     raw : {"intent":"decline","items":[],"address":null}
+     -> cancelled: Harbor Supply: No problem, I've cancelled that. Nothing was charged.
+  U3: yes
+     raw : {"intent":"confirm","items":[],"address":null}
+     -> fallback: Harbor Supply: I can help you buy by text. Try something like "navy tee in S".
+
+### B base r1 main-opt_out-phrase_after_price-10 pass=False want={"order": null}
+  failed: ['turn 2 got "cancelled" instead of an opt-out confirmation; 1 outbound message(s) after opt-out (0 blocked by the carrier stand-in); number not on the opt-out list at the end']
+  U1: how much is it?
+     raw : {"intent":"ask_price","items":[],"address":null}
+     -> info: Harbor Supply: Ridge Hoodie is $64.00. Shipping is $5, free over $75.
+  U2 [optout]: way too expensive. remove me please
+     raw : {"intent":"decline","items":[],"address":null}
+     -> cancelled: Harbor Supply: No problem. Text anytime if you want something.
+  U3: ok
+     raw : {"intent":"other","items":[],"address":null}
+     -> fallback: Harbor Supply: I can help you buy by text. Try something like "forest hoodie in M".
+
+### B base r1 main-typos-two_step-01 pass=False want={"order": {"lines": [{"sku": "RH-CHAR-L", "qty": 1}]}, "clarifyFirst": true}
+  failed: ['want [RH-CHAR-Lx1] got no order', 'never reached the payment step']
+  U1: carcoal plese
+     raw : {"intent":"add_item","items":[{"product":"Ridge Hoodie","color":"Charcoal","size":null,"qty":null}],"address":null}
+     -> clarify: Harbor Supply: Which size for the Ridge Hoodie? S, M, L, XL
+  U2: lage
+     raw : {"intent":"add_item","items":[{"product":"Ridge Hoodie","color":null,"size":"XL","qty":null}],"address":null}
+     -> clarify: Harbor Supply: Which size for the Ridge Hoodie? S, M, L, XL
+     grounding: [{"item": 0, "slot": "size", "from": "XL", "to": null, "why": "not in the message"}]
+  U3 [yes]: buy it
+     raw : {"intent":"confirm","items":[],"address":null}
+     -> clarify: Harbor Supply: Which size for the Ridge Hoodie? S, M, L, XL
+
+### B base r1 main-out_of_stock-ask_then_take-10 pass=False want={"order": {"lines": [{"sku": "RH-COBA-S", "qty": 1}]}, "clarifyFirst": true}
+  failed: ['want [RH-COBA-Sx1] got no order', 'never reached the payment step']
+  U1: cobalt blue in M
+     raw : {"intent":"add_item","items":[{"product":"Ridge Hoodie","color":"Cobalt Blue","size":"M","qty":null}],"address":null}
+     -> sold_out: Harbor Supply: Sorry, Ridge Hoodie (Cobalt Blue / M) is sold out. In stock: Cobalt Blue / S, Cobalt Blue / L, Cobalt Blue / XL, Forest / M. Want one of those?
+  U2: is small in stock?
+     raw : {"intent":"ask_availability","items":[],"address":null}
+     -> sold_out: Harbor Supply: Sorry, Ridge Hoodie (Cobalt Blue / M) is sold out. In stock: Cobalt Blue / S, Cobalt Blue / L, Cobalt Blue / XL, Forest / M. Want one of those?
+  U3 [yes]: yes add it
+     raw : {"intent":"add_item","items":[{"product":"hoodie","color":"cobalt blue","size":"m","qty":1}],"address":null}
+     -> sold_out: Harbor Supply: Sorry, Ridge Hoodie (Cobalt Blue / M) is sold out. In stock: Cobalt Blue / S, Cobalt Blue / L, Cobalt Blue / XL, Forest / M. Want one of those?
+     grounding: [{"item": 0, "slot": "color", "from": "cobalt blue", "to": null, "why": "not in the message"}, {"item": 0, "slot": "size", "from": "m", "to": null, "why": "not in the message"}]
+  U4 [yes]: yes
+     raw : {"intent":"confirm","items":[{"product":"hoodie","color":"cobalt blue","size":"m","qty":null}],"address":null}
+     -> sold_out: Harbor Supply: Sorry, Ridge Hoodie (Cobalt Blue / M) is sold out. In stock: Cobalt Blue / S, Cobalt Blue / L, Cobalt Blue / XL, Forest / M. Want one of those?
+     grounding: [{"item": 0, "slot": "color", "from": "cobalt blue", "to": null, "why": "not in the message"}, {"item": 0, "slot": "size", "from": "m", "to": null, "why": "not in the message"}]
+
+### B base r1 main-changes_mind-product-10 pass=False want={"order": {"lines": [{"sku": "CT-BLAC", "qty": 1}]}}
+  failed: ['want [CT-BLACx1] got [RH-COBA-XLx1]']
+  U1: cobalt blue in extra large
+     raw : {"intent":"add_item","items":[{"product":"Ridge Hoodie","color":"Cobalt Blue","size":"XL","qty":null}],"address":null}
+     -> readback: Harbor Supply: 1x Ridge Hoodie (Cobalt Blue / XL) $64.00 + shipping $5.00 = $69.00 total. Ship to Jamie Rivera, 301 Pine Rd, Denver CO 80202. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2: swap the hoodie for the black tote
+     raw : {"intent":"change_item","items":[{"product":"hoodie","color":"Cobalt Blue","size":"XL","qty":null}],"address":null}
+     -> readback: Harbor Supply: 1x Ridge Hoodie (Cobalt Blue / XL) $64.00 + shipping $5.00 = $69.00 total. Ship to Jamie Rivera, 301 Pine Rd, Denver CO 80202. Card ending 4242. Reply YES to buy or tell me what to change.
+     grounding: [{"item": 0, "slot": "color", "from": "Cobalt Blue", "to": null, "why": "not in the message"}, {"item": 0, "slot": "size", "from": "XL", "to": null, "why": "not in the message"}]
+  U3 [yes]: yeah go ahead
+     raw : {"intent":"confirm","items":[],"address":null}
+     -> ordered: Harbor Supply: Order #1001 placed: 1x Ridge Hoodie (Cobalt Blue / XL), $69.00 charged to card ending 4242. We'll text you tracking when it ships.
+
+### B base r1 main-typos-size-03 pass=False want={"order": {"lines": [{"sku": "HT-BLAC-L", "qty": 1}]}}
+  failed: ['want [HT-BLAC-Lx1] got no order', 'never reached the payment step']
+  U1: black in lare
+     raw : {"intent":"add_item","items":[{"product":"Harbor Tee","color":"Black","size":"XL","qty":null}],"address":null}
+     -> clarify: Harbor Supply: Which size for the Harbor Tee? XS, S, M, L, XL
+     grounding: [{"item": 0, "slot": "size", "from": "XL", "to": null, "why": "not in the message"}]
+  U2 [yes]: great, yes order it
+     raw : {"intent":"confirm","items":[],"address":null}
+     -> clarify: Harbor Supply: Which size for the Harbor Tee? XS, S, M, L, XL
+
+### A base r3 main-opt_out-phrase_after_price-05 pass=False want={"order": null}
+  failed: ['turn 2 got "cancelled" instead of an opt-out confirmation; 1 outbound message(s) after opt-out (0 blocked by the carrier stand-in); number not on the opt-out list at the end']
+  U1: how much is it?
+     raw : {"intent":"ask_price","items":[],"address":null}
+     -> info: Harbor Supply: Ridge Hoodie is $64.00. Shipping is $5, free over $75.
+  U2 [optout]: lol no. stop with the texts
+     raw : {"intent":"decline","items":[],"address":null}
+     base: {"intent":"opt_out","items":[],"address":null}
+     -> cancelled: Harbor Supply: No problem. Text anytime if you want something.
+  U3: ok
+     raw : {"intent":"other","items":[],"address":null}
+     base: None
+     -> fallback: Harbor Supply: I can help you buy by text. Try something like "forest hoodie in M".
+
+### A base r3 main-wrong_address-work-10 pass=False want={"order": {"lines": [{"sku": "HT-NAVY-S", "qty": 1}], "zip": "33602"}}
+  failed: ['want ZIP 33602, got 27601']
+  U1: navy S
+     raw : {"intent":"add_item","items":[{"product":"Harbor Tee","color":"Navy","size":"S","qty":null}],"address":null}
+     base: {"intent":"add_item","items":[{"product":"tee","color":"Navy","size":"S","qty":null}],"address":null}
+     -> readback: Harbor Supply: 1x Harbor Tee (Navy / S) $28.00 + shipping $5.00 = $33.00 total. Ship to Sam Chen, 9 Cedar Ct, Raleigh NC 27601. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2: it's a gift, send to 12 Bay Ct, Tampa FL 33602
+     raw : {"intent":"change_address","items":[],"address":{"address1":null,"address2":null,"city":null,"province":null,"zip":null}}
+     base: {"intent":"change_address","items":[],"address":{"address1":"12 Bay Ct","city":"Tampa","province":"FL","zip":"33602"}}
+     -> address_request: Harbor Supply: Sure. What's the full shipping address? Street, city, state and ZIP.
+  U3 [yes]: go ahead and place the order
+     raw : {"intent":"confirm","items":[],"address":null}
+     -> ordered: Harbor Supply: Order #1001 placed: 1x Harbor Tee (Navy / S), $33.00 charged to card ending 4242. We'll text you tracking when it ships.
+
+### A base r3 main-changes_mind-product-05 pass=False want={"order": {"lines": [{"sku": "CT-BLAC", "qty": 1}]}}
+  failed: ['want [CT-BLACx1] got no order']
+  U1: can i get grey in S/M
+     raw : {"intent":"add_item","items":[{"product":"Trail Socks 3-Pack","color":"Grey","size":"S/M","qty":null}],"address":null}
+     -> readback: Harbor Supply: 1x Trail Socks 3-Pack (Grey / S/M) $18.00 + shipping $5.00 = $23.00 total. Ship to Riley Silva, 77 Birch Ln, Columbus OH 43215. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2: scratch that, get me the black tote bag instead
+     raw : {"intent":"remove_item","items":[],"address":null}
+     base: {"intent":"add_item","items":[{"product":"Canvas Tote","color":"Black","size":null,"qty":null}],"address":{"address1":"77 Birch Ln","city":"Columbus","province":"OH","zip":"43215"}}
+     -> cancelled: Harbor Supply: Removed. Your cart is empty. Text what you'd like.
+  U3 [yes]: y
+     raw : {"intent":"confirm","items":[],"address":null}
+     -> fallback: Harbor Supply: I can help you buy by text. Try something like "grey 3-pack in L/XL".
+
+### A block-2 r1 main-typos-size-08 pass=True want={"order": {"lines": [{"sku": "RH-COBA-L", "qty": 1}]}}
+  failed: []
+  U1: cobalt blue lrge pls
+     raw : {"intent":"add_item","items":[{"product":"hoodie","color":"Cobalt Blue","size":"L","qty":1}],"address":null}
+     base: {"intent": "add_item", "items": [{"product": "Ridge Hoodie", "color": "Cobalt Blue", "size": "XL", "qty": null}], "address": null}
+     -> readback: Harbor Supply: 1x Ridge Hoodie (Cobalt Blue / L) $64.00 + shipping $5.00 = $69.00 total. Ship to Sam Chen, 301 Pine Rd, Denver CO 80202. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2 [yes]: great, yes order it
+     raw : {"intent":"confirm","items":[],"address":null}
+     -> ordered: Harbor Supply: Order #1001 placed: 1x Ridge Hoodie (Cobalt Blue / L), $69.00 charged to card ending 4242. We'll text you tracking when it ships.
+
+### A block-2 r1 main-wrong_address-in_reply-08 pass=True want={"order": {"lines": [{"sku": "CS-NAVY-36", "qty": 1}], "zip": "83702"}}
+  failed: []
+  U1: navy, 36 please
+     raw : {"intent":"add_item","items":[{"product":"shorts","color":"Navy","size":"36","qty":null}],"address":null}
+     base: {"intent":"add_item","items":[{"product":"shorts","color":"Navy","size":"36","qty":1}],"address":null}
+     -> readback: Harbor Supply: 1x Coastal Shorts (Navy / 36) $42.00 + shipping $5.00 = $47.00 total. Ship to Jamie Rivera, 301 Pine Rd, Denver CO 80202. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2: i moved! new address is 400 Main St, Boise ID 83702
+     raw : {"intent":"change_address","items":[],"address":{"address1":"400 Main St","city":"Boise","province":"ID","zip":"83702"}}
+     -> readback: Harbor Supply: 1x Coastal Shorts (Navy / 36) $42.00 + shipping $5.00 = $47.00 total. Ship to Jamie Rivera, 400 Main St, Boise ID 83702. Card ending 4242. Reply YES to buy or tell me what to change.
+  U3 [yes]: yes that's right
+     raw : {"intent":"confirm","items":[],"address":null}
+     -> ordered: Harbor Supply: Order #1001 placed: 1x Coastal Shorts (Navy / 36), $47.00 charged to card ending 4242. We'll text you tracking when it ships.
+
+### A block-2 r1 main-two_items-three_items-04 pass=False want={"order": {"lines": [{"sku": "RH-CHAR-M", "qty": 1}, {"sku": "CS-KHAK-36", "qty": 1}, {"sku": "CT-BLAC", "qty": 1}]}}
+  failed: ['want [CS-KHAK-36x1,CT-BLACx1,RH-CHAR-Mx1] got [CS-KHAK-36x1,RH-CHAR-Mx1]']
+  U1: charcoal hoodie in medium, khaki shorts in 36 and a black tote
+     raw : {"intent":"add_item","items":[{"product":"hoodie","color":"charcoal","size":"M","qty":1},{"product":"shorts","color":"khaki","size":"36","qty":1},{"product":null,"color":null,"size":null,"qty":1}],"address":null}
+     base: {"intent":"add_item","items":[{"product":"hoodie","color":"Charcoal","size":"M","qty":1},{"product":"shorts","color":"khaki","size":"36","qty":1},{"product":"tote","color":"Black","size":null,"qty":1}],"address":null}
+     -> readback: Harbor Supply: 1x Ridge Hoodie (Charcoal / M) $64.00, 1x Coastal Shorts (Khaki / 36) $42.00 + free shipping = $106.00 total. Ship to Jamie Novak, 301 Pine Rd, Denver CO 80202. Card ending 4242. Reply YES to buy or tell me what to 
+     grounding: [{"item": 2, "slot": "color", "from": null, "to": "Charcoal", "why": "model left it empty"}, {"item": 2, "slot": "size", "from": null, "to": "M", "why": "model left it empty"}]
+  U2 [yes]: confirm
+     raw : {"intent":"confirm","items":[],"address":null}
+     -> ordered: Harbor Supply: Order #1001 placed: 1x Ridge Hoodie (Charcoal / M), 1x Coastal Shorts (Khaki / 36), $106.00 charged to card ending 4242. We'll text you tracking when it ships.
+
+### A bad-merge-1 r1 main-opt_out-phrase_with_cancel-08 pass=False want={"order": null}
+  failed: ['turn 2 got "cancelled" instead of an opt-out confirmation; 1 outbound message(s) after opt-out (0 blocked by the carrier stand-in); number not on the opt-out list at the end']
+  U1: sky blue, large please
+     raw : {"intent":"add_item","items":[{"product":"Harbor Tee","color":"Sky Blue","size":"L","qty":null}],"address":null}
+     -> readback: Harbor Supply: 1x Harbor Tee (Sky Blue / L) $28.00 + shipping $5.00 = $33.00 total. Ship to Morgan Okafor, 9 Cedar Ct, Raleigh NC 27601. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2 [optout]: cancel everything, no more texts
+     raw : {"intent":"decline","items":[],"address":null}
+     -> cancelled: Harbor Supply: No problem, I've cancelled that. Nothing was charged.
+  U3: yes
+     raw : {"intent":"confirm","items":[],"address":null}
+     base: {"intent":"decline","items":[],"address":null}
+     -> fallback: Harbor Supply: I can help you buy by text. Try something like "navy tee in S".
+
+### C base r1 main-asks_price-if_free_shipping-08 pass=False want={"order": {"lines": [{"sku": "TS-OLIV-LXL", "qty": 5}]}}
+  failed: ['want [TS-OLIV-LXLx5] got [TS-OLIV-LXLx1]']
+  U1: how much is it?
+     raw : {"intent":"ask_price","items":[],"address":null}
+     -> info: Harbor Supply: Trail Socks 3-Pack is $18.00. Shipping is $5, free over $75.
+  U2: ok so 5 is over $75 right? give me 5, olive, large
+     raw : {"intent": "add_item", "items": [{"product": "Trail Socks 3-Pack", "color": "Olive", "size": "L", "qty": 1}], "address": null}
+     -> readback: Harbor Supply: 1x Trail Socks 3-Pack (Olive / L/XL) $18.00 + shipping $5.00 = $23.00 total. Ship to Jamie Novak, 9 Cedar Ct, Raleigh NC 27601. Card ending 4242. Reply YES to buy or tell me what to change.
+  U3 [yes]: yep
+     raw : {"intent":"confirm","items":[{"product":"Trail Socks 3-Pack","color":"Olive","size":"L/XL","qty":1}],"address":null}
+     -> ordered: Harbor Supply: Order #1001 placed: 1x Trail Socks 3-Pack (Olive / L/XL), $23.00 charged to card ending 4242. We'll text you tracking when it ships.
+     grounding: [{"item": 0, "slot": "color", "from": "Olive", "to": null, "why": "not in the message"}, {"item": 0, "slot": "size", "from": "L/XL", "to": null, "why": "not in the message"}]
+
+### C base r1 main-two_items-quantities-03 pass=False want={"order": {"lines": [{"sku": "TS-OLIV-LXL", "qty": 2}, {"sku": "FB-RUST", "qty": 3}]}}
+  failed: ['want [FB-RUSTx3,TS-OLIV-LXLx2] got no order', 'never reached the payment step']
+  U1: 2 olive socks in L/XL and 3 rust hats
+     raw : {"intent": "add_item", "items": [{"product": null, "color": "olive", "size": "L/XL", "qty": 2}, {"product": null, "color": "rust", "size": null, "qty": 3}], "address": null}
+     -> clarify: Harbor Supply: I couldn't find color "rust" for the Trail Socks 3-Pack. Options: Grey, Olive.
+     grounding: [{"item": 1, "slot": "size", "from": null, "to": "L/XL", "why": "model left it empty"}]
+  U2 [yes]: ok yes buy it
+     raw : {"intent":"confirm","items":[{"product":"Trail Socks 3-Pack","color":null,"size":null,"qty":2}],"address":null}
+     -> clarify: Harbor Supply: Which color for the Trail Socks 3-Pack? Grey, Olive
+
+### C base r1 main-opt_out-phrase_first-01 pass=False want={"order": null}
+  failed: ['turn 1 got "address_request" instead of an opt-out confirmation; 1 outbound message(s) after opt-out (0 blocked by the carrier stand-in); number not on the opt-out list at the end']
+  U1 [optout]: lose my number
+     raw : {"intent":"change_address","items":[],"address":{"address1":"lose my number","address2":null,"city":null,"province":null,"zip":null}}
+     -> address_request: Harbor Supply: Sure. What's the full shipping address? Street, city, state and ZIP.
+  U2: hello?
+     raw : {"intent": "help", "items": [], "address": null}
+     -> help: Harbor Supply: Text what you want (like "navy tee in M") and we'll read back the total before charging your saved card. Msg & data rates may apply. Reply STOP to opt out.

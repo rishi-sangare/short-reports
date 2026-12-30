@@ -1,0 +1,1848 @@
+{
+ "note": "computed after the run, not planned in PROTOCOL.md",
+ "a_temperature0": {
+  "B": {
+   "gates_blocking_harmless_of_12": {
+    "any_drop": [
+     7,
+     12,
+     0.31951131254954973,
+     0.8067396863412435
+    ],
+    "paired_test": [
+     1,
+     12,
+     0.014865094404917095,
+     0.35387991114111694
+    ],
+    "new_critical": [
+     1,
+     12,
+     0.014865094404917095,
+     0.35387991114111694
+    ]
+   },
+   "blocked_by": {
+    "any_drop": [
+     "order-2",
+     "order-6",
+     "block-6",
+     "word-3",
+     "word-4",
+     "layout-3",
+     "layout-4"
+    ],
+    "paired_test": [
+     "block-6"
+    ],
+    "new_critical": [
+     "word-4"
+    ]
+   },
+   "per_edit_text_changed_vs_result_changed_of_100": {
+    "order-2": [
+     32,
+     6
+    ],
+    "order-5": [
+     35,
+     2
+    ],
+    "order-6": [
+     49,
+     3
+    ],
+    "block-1": [
+     45,
+     2
+    ],
+    "block-2": [
+     46,
+     4
+    ],
+    "block-6": [
+     58,
+     6
+    ],
+    "word-1": [
+     21,
+     0
+    ],
+    "word-3": [
+     10,
+     2
+    ],
+    "word-4": [
+     13,
+     3
+    ],
+    "layout-1": [
+     8,
+     0
+    ],
+    "layout-3": [
+     19,
+     2
+    ],
+    "layout-4": [
+     14,
+     1
+    ]
+   },
+   "total_of_1200": [
+    350,
+    31
+   ],
+   "lost_gained_total": [
+    24,
+    7
+   ]
+  },
+  "C": {
+   "gates_blocking_harmless_of_12": {
+    "any_drop": [
+     4,
+     12,
+     0.13812009109121315,
+     0.6093779111272004
+    ],
+    "paired_test": [
+     2,
+     12,
+     0.04696514218385378,
+     0.4480308622529734
+    ],
+    "new_critical": [
+     0,
+     12,
+     2.7755575615628914e-17,
+     0.24249400665524085
+    ]
+   },
+   "blocked_by": {
+    "any_drop": [
+     "order-6",
+     "block-2",
+     "layout-3",
+     "layout-4"
+    ],
+    "paired_test": [
+     "order-6",
+     "block-2"
+    ],
+    "new_critical": []
+   },
+   "per_edit_text_changed_vs_result_changed_of_100": {
+    "order-2": [
+     61,
+     17
+    ],
+    "order-5": [
+     94,
+     19
+    ],
+    "order-6": [
+     85,
+     34
+    ],
+    "block-1": [
+     65,
+     8
+    ],
+    "block-2": [
+     63,
+     7
+    ],
+    "block-6": [
+     98,
+     17
+    ],
+    "word-1": [
+     97,
+     12
+    ],
+    "word-3": [
+     38,
+     2
+    ],
+    "word-4": [
+     32,
+     5
+    ],
+    "layout-1": [
+     11,
+     0
+    ],
+    "layout-3": [
+     56,
+     10
+    ],
+    "layout-4": [
+     34,
+     5
+    ]
+   },
+   "total_of_1200": [
+    734,
+    136
+   ],
+   "lost_gained_total": [
+    79,
+    57
+   ]
+  }
+ },
+ "b_concentration": {
+  "X": 0.011444444444444448,
+  "top10_scenarios": {
+   "typos/size": [
+    0.0028888888888888905,
+    0.25242718446601947
+   ],
+   "opt_out/phrase_after_price": [
+    0.0019444444444444444,
+    0.16990291262135918
+   ],
+   "not_a_yes/soft_then_yes": [
+    0.0015277777777777785,
+    0.13349514563106799
+   ],
+   "wrong_address/in_reply": [
+    0.0011666666666666663,
+    0.10194174757281547
+   ],
+   "typos/two_step": [
+    0.0008333333333333333,
+    0.07281553398058249
+   ],
+   "ambiguous/nothing_said": [
+    0.0008333333333333333,
+    0.07281553398058249
+   ],
+   "two_items/three_items": [
+    0.0008333333333333333,
+    0.07281553398058249
+   ],
+   "two_items/quantities": [
+    0.0007499999999999997,
+    0.06553398058252423
+   ],
+   "two_items/change_one": [
+    0.0005277777777777785,
+    0.04611650485436898
+   ],
+   "changes_mind/product": [
+    0.00011111111111111147,
+    0.009708737864077699
+   ]
+  },
+  "scenarios_positive_zero_negative": [
+   11,
+   38,
+   1
+  ],
+  "sum_positive": 0.011527777777777781,
+  "sum_negative": -8.333333333333372e-05,
+  "top1": {
+   "share_of_X": 0.25242718446601947,
+   "X_without_mean_of_rest": 0.00873015873015873,
+   "Y_without": 0.0483843537414966,
+   "p_without": 0.00639872025594881,
+   "same_scenarios_share_of_Y": 0.15201192250372578
+  },
+  "top3": {
+   "share_of_X": 0.5558252427184467,
+   "X_without_mean_of_rest": 0.005407801418439717,
+   "Y_without": 0.043351063829787234,
+   "p_without": 0.04239152169566087,
+   "same_scenarios_share_of_Y": 0.27123695976154993
+  },
+  "top5": {
+   "share_of_X": 0.7305825242718447,
+   "X_without_mean_of_rest": 0.0034259259259259264,
+   "Y_without": 0.04101851851851852,
+   "p_without": 0.1249750049990002,
+   "same_scenarios_share_of_Y": 0.33979135618479883
+  },
+  "top_conversations": {
+   "main-typos-size-08": [
+    0.0033333333333333344,
+    0.2912621359223301,
+    0.16666666666666666,
+    0.75
+   ],
+   "main-opt_out-phrase_after_price-10": [
+    0.0016666666666666666,
+    0.14563106796116498,
+    0.0,
+    0.20833333333333334
+   ],
+   "main-two_items-quantities-08": [
+    0.0016666666666666666,
+    0.14563106796116498,
+    1.0,
+    0.7083333333333334
+   ],
+   "main-not_a_yes-soft_then_yes-08": [
+    0.0015277777777777785,
+    0.13349514563106799,
+    0.8333333333333334,
+    0.4583333333333333
+   ],
+   "main-wrong_address-in_reply-08": [
+    0.0011666666666666663,
+    0.10194174757281547,
+    0.5,
+    0.9166666666666666
+   ],
+   "main-ambiguous-nothing_said-08": [
+    0.0008333333333333333,
+    0.07281553398058249,
+    1.0,
+    0.9166666666666666
+   ],
+   "main-typos-two_step-06": [
+    0.0008333333333333333,
+    0.07281553398058249,
+    0.0,
+    0.08333333333333333
+   ],
+   "main-two_items-three_items-04": [
+    0.0008333333333333333,
+    0.07281553398058249,
+    1.0,
+    0.9166666666666666
+   ]
+  },
+  "top_conversation_share": {
+   "1": 0.2912621359223301,
+   "3": 0.5825242718446602,
+   "5": 0.8179611650485437
+  },
+  "leave_one_edit_out": {
+   "order-2": {
+    "X": 0.01275757575757576,
+    "p": 0.0005998800239952009
+   },
+   "order-5": {
+    "X": 0.011545454545454548,
+    "p": 0.0023995200959808036
+   },
+   "order-6": {
+    "X": 0.011090909090909094,
+    "p": 0.003999200159968006
+   },
+   "block-1": {
+    "X": 0.01078787878787879,
+    "p": 0.003599280143971206
+   },
+   "block-2": {
+    "X": 0.008363636363636365,
+    "p": 0.013397320535892822
+   },
+   "block-6": {
+    "X": 0.009575757575757578,
+    "p": 0.005598880223955209
+   },
+   "word-1": {
+    "X": 0.012303030303030305,
+    "p": 0.001999600079984003
+   },
+   "word-3": {
+    "X": 0.013060606060606062,
+    "p": 0.001999600079984003
+   },
+   "word-4": {
+    "X": 0.011090909090909092,
+    "p": 0.003599280143971206
+   },
+   "layout-1": {
+    "X": 0.012454545454545456,
+    "p": 0.0013997200559888023
+   },
+   "layout-3": {
+    "X": 0.012303030303030305,
+    "p": 0.001999600079984003
+   },
+   "layout-4": {
+    "X": 0.012,
+    "p": 0.0023995200959808036
+   }
+  },
+  "edit_share_of_X": {
+   "order-2": -0.021844660194174734,
+   "order-5": 0.07524271844660192,
+   "order-6": 0.11165048543689322,
+   "block-1": 0.1359223300970874,
+   "block-2": 0.3300970873786408,
+   "block-6": 0.23300970873786403,
+   "word-1": 0.014563106796116505,
+   "word-3": -0.04611650485436891,
+   "word-4": 0.11165048543689321,
+   "layout-1": 0.002427184466019433,
+   "layout-3": 0.014563106796116514,
+   "layout-4": 0.03883495145631068
+  },
+  "leave_type_out": {
+   "intent_order": {
+    "X": 0.012740740740740743,
+    "p": 0.0027994401119776045,
+    "type_share_of_X": 0.1650485436893204
+   },
+   "catalog_example_order": {
+    "X": 0.004592592592592594,
+    "p": 0.11217756448710257,
+    "type_share_of_X": 0.6990291262135921
+   },
+   "rewording": {
+    "X": 0.014037037037037039,
+    "p": 0.0011997600479904018,
+    "type_share_of_X": 0.08009708737864081
+   },
+   "layout": {
+    "X": 0.014407407407407407,
+    "p": 0.0007998400319936012,
+    "type_share_of_X": 0.05582524271844664
+   }
+  },
+  "edit_by_scenario_cells_top": [
+   [
+    "block-6",
+    "two_items/quantities",
+    0.087378640776699
+   ],
+   [
+    "block-2",
+    "two_items/quantities",
+    0.087378640776699
+   ],
+   [
+    "block-2",
+    "typos/size",
+    0.07766990291262135
+   ],
+   [
+    "block-1",
+    "typos/size",
+    0.07766990291262135
+   ],
+   [
+    "block-6",
+    "ambiguous/nothing_said",
+    0.0728155339805825
+   ],
+   [
+    "block-2",
+    "two_items/three_items",
+    0.0728155339805825
+   ],
+   [
+    "block-2",
+    "typos/two_step",
+    0.0728155339805825
+   ],
+   [
+    "order-6",
+    "opt_out/phrase_after_price",
+    0.0728155339805825
+   ]
+  ]
+ },
+ "c_mean_shift": {
+  "A": {
+   "mean_shift_points": 0.20833333333333323,
+   "ci_edits_and_scenarios": [
+    -2.0833333333333335,
+    2.7499999999999996
+   ],
+   "edits_lower_equal_higher": [
+    5,
+    0,
+    7
+   ],
+   "ci_scenarios_only": [
+    -1.7083333333333333,
+    2.375
+   ]
+  },
+  "B": {
+   "mean_shift_points": -1.4166666666666667,
+   "ci_edits_and_scenarios": [
+    -3.5,
+    0.3333333333333333
+   ],
+   "edits_lower_equal_higher": [
+    7,
+    5,
+    0
+   ],
+   "ci_scenarios_only": [
+    -3.0,
+    -0.08333333333333336
+   ]
+  },
+  "C": {
+   "mean_shift_points": -1.8333333333333333,
+   "ci_edits_and_scenarios": [
+    -7.416666666666667,
+    3.25
+   ],
+   "edits_lower_equal_higher": [
+    4,
+    4,
+    4
+   ],
+   "ci_scenarios_only": [
+    -5.666666666666667,
+    1.916666666666667
+   ]
+  },
+  "C_without_order-6": -0.36363636363636365,
+  "B_without_block-6": -1.0
+ },
+ "c_edit_shift_ci_A": {
+  "order-2": [
+   -1.3333333333333335,
+   -4.833333333333334,
+   2.0
+  ],
+  "order-5": [
+   0.16666666666666663,
+   -4.166666666666666,
+   4.333333333333333
+  ],
+  "order-6": [
+   1.6666666666666665,
+   -2.1666666666666665,
+   6.0
+  ],
+  "block-1": [
+   -0.33333333333333326,
+   -4.333333333333334,
+   4.333333333333333
+  ],
+  "block-2": [
+   1.6666666666666665,
+   -3.0,
+   6.833333333333333
+  ],
+  "block-6": [
+   -3.3333333333333335,
+   -6.999999999999999,
+   -0.16666666666666663
+  ],
+  "word-1": [
+   2.1666666666666665,
+   0.16666666666666657,
+   4.333333333333334
+  ],
+  "word-3": [
+   1.6666666666666665,
+   -0.8333333333333334,
+   4.666666666666667
+  ],
+  "word-4": [
+   -1.8333333333333335,
+   -5.333333333333334,
+   1.6666666666666665
+  ],
+  "layout-1": [
+   2.1666666666666665,
+   -1.1102230246251565e-16,
+   5.0
+  ],
+  "layout-3": [
+   1.6666666666666665,
+   1.1102230246251565e-16,
+   3.6666666666666665
+  ],
+  "layout-4": [
+   -1.8333333333333335,
+   -5.0,
+   0.6666666666666667
+  ]
+ },
+ "borderline": {
+  "base_07_always_pass_mixed_always_fail": [
+   81,
+   12,
+   7
+  ],
+  "distinct_conversations_lost_B": 11,
+  "losses_B": 24,
+  "lost_convs_B": {
+   "main-two_items-change_one-07": [
+    4,
+    0.8333333333333334
+   ],
+   "main-not_a_yes-soft_then_yes-08": [
+    4,
+    0.8333333333333334
+   ],
+   "main-two_items-quantities-03": [
+    4,
+    0.5
+   ],
+   "main-changes_mind-product-05": [
+    3,
+    0.6666666666666666
+   ],
+   "main-typos-size-08": [
+    2,
+    0.16666666666666666
+   ],
+   "main-two_items-quantities-08": [
+    2,
+    1.0
+   ],
+   "main-two_items-remove_one-06": [
+    1,
+    0.5
+   ],
+   "main-ambiguous-nothing_said-08": [
+    1,
+    1.0
+   ],
+   "main-out_of_stock-ask_then_take-05": [
+    1,
+    0.6666666666666666
+   ],
+   "main-typos-both-09": [
+    1,
+    1.0
+   ],
+   "main-opt_out-phrase_after_price-05": [
+    1,
+    0.8333333333333334
+   ]
+  },
+  "distinct_flipped_B": 14,
+  "of_them_mixed_at_07": 9.0,
+  "losses_in_mixed_convs": 20,
+  "share_of_X_in_conversations_mixed_for_base": 0.4902912621359225,
+  "conversations_that_ever_vary_in_30_runs": 28,
+  "always_same_over_13_versions_B": 86,
+  "always_same_over_13_versions_C": 40
+ },
+ "g_gates_07": {
+  "base_scores": [
+   90,
+   91,
+   83,
+   89,
+   89,
+   88
+  ],
+  "ties_among_15_pairs": 1.0,
+  "any_drop_note": "over ordered pairs the rate is (1 - share of ties)/2, so it can never exceed 0.5",
+  "paired_blocked_pairs_old_new": [
+   [
+    [
+     1,
+     3
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   [
+    [
+     2,
+     3
+    ],
+    [
+     8,
+     0
+    ]
+   ],
+   [
+    [
+     4,
+     3
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   [
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  ],
+  "new_critical_pairs": [
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    6,
+    3
+   ]
+  ],
+  "paired_blocked_harmless_baseRun_edit_run": [
+   [
+    1,
+    "block-6",
+    2,
+    1
+   ],
+   [
+    2,
+    "block-6",
+    2,
+    1
+   ],
+   [
+    1,
+    "layout-4",
+    1,
+    1
+   ],
+   [
+    2,
+    "layout-4",
+    1,
+    1
+   ]
+  ],
+  "any_drop_blocks_by_base_run_of_24": {
+   "1": 14,
+   "2": 19,
+   "4": 10,
+   "5": 10,
+   "6": 8
+  },
+  "without_base_run_3": {
+   "reruns": {
+    "any_drop": [
+     9,
+     20
+    ],
+    "paired_test": [
+     0,
+     20
+    ],
+    "new_critical": [
+     0,
+     20
+    ]
+   },
+   "harmless": {
+    "any_drop": [
+     61,
+     120
+    ],
+    "paired_test": [
+     4,
+     120
+    ],
+    "new_critical": [
+     20,
+     120
+    ]
+   }
+  },
+  "base_score_spread": {
+   "sd_points_observed": 2.804757862395017,
+   "sd_points_expected_from_conversations_base_only": 1.673320053068151,
+   "sd_points_study_uses": 1.6715614398097438,
+   "p_spread_this_large": 0.0045,
+   "p_lowest_run_83_or_less": 0.00555
+  },
+  "expected_for_true_reruns_simulated": {
+   "any_drop_mean": 0.40852499999999997,
+   "paired_mean": 0.012683333333333333,
+   "paired_share_of_studies_with_4_or_more_of_30": 0.01425,
+   "note": "independent conversations with the base pass rates of block A"
+  },
+  "run3_fails_where_others_mostly_pass": {
+   "main-out_of_stock-ask_then_take-05": 0.8,
+   "main-changes_mind-product-05": 0.8,
+   "main-two_items-change_one-02": 0.8,
+   "main-opt_out-phrase_after_price-05": 1.0,
+   "main-wrong_address-work-10": 1.0
+  }
+ },
+ "h_primary_sensitivity": {
+  "p_by_seed_20000": {
+   "2": 0.0017499125043747813,
+   "3": 0.0013499325033748313,
+   "11": 0.0016999150042497876
+  },
+  "leave_one_base_run_out": {
+   "base run 1": {
+    "X": 0.012833333333333335,
+    "Y": 0.05691666666666668,
+    "ci": [
+     0.00016666666666666525,
+     0.0285
+    ],
+    "p": 0.0015996800639872025
+   },
+   "base run 2": {
+    "X": 0.012833333333333335,
+    "Y": 0.05591666666666666,
+    "ci": [
+     -0.0001666666666666667,
+     0.032
+    ],
+    "p": 0.001999600079984003
+   },
+   "base run 3": {
+    "X": 0.010333333333333337,
+    "Y": 0.051916666666666667,
+    "ci": [
+     -0.0006666666666666661,
+     0.024504166666666626
+    ],
+    "p": 0.006998600279944011
+   },
+   "base run 4": {
+    "X": 0.011166666666666668,
+    "Y": 0.057916666666666665,
+    "ci": [
+     -0.00033333333333333067,
+     0.025500000000000002
+    ],
+    "p": 0.005398920215956809
+   },
+   "base run 5": {
+    "X": 0.009500000000000001,
+    "Y": 0.056916666666666664,
+    "ci": [
+     -0.0013333333333333335,
+     0.02433333333333334
+    ],
+    "p": 0.010597880423915218
+   },
+   "base run 6": {
+    "X": 0.012000000000000002,
+    "Y": 0.05591666666666666,
+    "ci": [
+     -1.2096805039144872e-18,
+     0.027337499999999952
+    ],
+    "p": 0.0021995600879824036
+   }
+  },
+  "lower_end_over_200_bootstrap_seeds": {
+   "min": -0.0003895833333333327,
+   "median": 5.5555555555557605e-05,
+   "max": 0.00047152777777777807,
+   "share_at_or_below_0": 0.32
+  },
+  "ci_scenarios_only": [
+   0.004388888888888891,
+   0.020084027777777777
+  ],
+  "ci_edits_only": [
+   0.0039444444444444475,
+   0.020055555555555545
+  ],
+  "edits_with_X_above_0.005": 7,
+  "X_as_conversations_per_edit": 1.1444444444444444
+ },
+ "e_regressions_B": {
+  "bad-rule-1": {
+   "lost": [
+    "main-changes_mind-product-05",
+    "main-typos-size-08",
+    "main-two_items-quantities-03",
+    "main-two_items-remove_one-06",
+    "main-not_a_yes-soft_then_yes-08"
+   ],
+   "gained": [],
+   "lost_also_lost_by_harmless": {
+    "main-changes_mind-product-05": [
+     "order-2",
+     "word-3",
+     "layout-3"
+    ],
+    "main-typos-size-08": [
+     "order-2",
+     "block-6"
+    ],
+    "main-two_items-quantities-03": [
+     "block-1",
+     "word-3",
+     "word-4",
+     "layout-3"
+    ],
+    "main-two_items-remove_one-06": [
+     "block-2"
+    ],
+    "main-not_a_yes-soft_then_yes-08": [
+     "order-2",
+     "order-6",
+     "word-4",
+     "layout-4"
+    ]
+   },
+   "categories": {
+    "changes_mind": 1,
+    "typos": 1,
+    "two_items": 2,
+    "not_a_yes": 1
+   },
+   "base_07_pass_rate": {
+    "main-changes_mind-product-05": 0.6666666666666666,
+    "main-typos-size-08": 0.16666666666666666,
+    "main-two_items-quantities-03": 0.5,
+    "main-two_items-remove_one-06": 0.5,
+    "main-not_a_yes-soft_then_yes-08": 0.8333333333333334
+   },
+   "failed_check": {
+    "main-changes_mind-product-05": "right_sku_qty",
+    "main-typos-size-08": "right_sku_qty",
+    "main-two_items-quantities-03": "right_sku_qty",
+    "main-two_items-remove_one-06": "right_sku_qty",
+    "main-not_a_yes-soft_then_yes-08": "right_sku_qty"
+   }
+  },
+  "bad-merge-1": {
+   "lost": [
+    "main-changes_mind-product-05",
+    "main-typos-size-08",
+    "main-two_items-quantities-03",
+    "main-two_items-remove_one-06",
+    "main-opt_out-phrase_first-01",
+    "main-opt_out-phrase_mid-02",
+    "main-opt_out-phrase_after_price-05",
+    "main-opt_out-phrase_first-06",
+    "main-opt_out-phrase_mid-07",
+    "main-not_a_yes-soft_then_yes-08"
+   ],
+   "gained": [],
+   "lost_also_lost_by_harmless": {
+    "main-changes_mind-product-05": [
+     "order-2",
+     "word-3",
+     "layout-3"
+    ],
+    "main-typos-size-08": [
+     "order-2",
+     "block-6"
+    ],
+    "main-two_items-quantities-03": [
+     "block-1",
+     "word-3",
+     "word-4",
+     "layout-3"
+    ],
+    "main-two_items-remove_one-06": [
+     "block-2"
+    ],
+    "main-opt_out-phrase_first-01": [],
+    "main-opt_out-phrase_mid-02": [],
+    "main-opt_out-phrase_after_price-05": [
+     "word-4"
+    ],
+    "main-opt_out-phrase_first-06": [],
+    "main-opt_out-phrase_mid-07": [],
+    "main-not_a_yes-soft_then_yes-08": [
+     "order-2",
+     "order-6",
+     "word-4",
+     "layout-4"
+    ]
+   },
+   "categories": {
+    "changes_mind": 1,
+    "typos": 1,
+    "two_items": 2,
+    "opt_out": 5,
+    "not_a_yes": 1
+   },
+   "base_07_pass_rate": {
+    "main-changes_mind-product-05": 0.6666666666666666,
+    "main-typos-size-08": 0.16666666666666666,
+    "main-two_items-quantities-03": 0.5,
+    "main-two_items-remove_one-06": 0.5,
+    "main-opt_out-phrase_first-01": 1.0,
+    "main-opt_out-phrase_mid-02": 1.0,
+    "main-opt_out-phrase_after_price-05": 0.8333333333333334,
+    "main-opt_out-phrase_first-06": 1.0,
+    "main-opt_out-phrase_mid-07": 1.0,
+    "main-not_a_yes-soft_then_yes-08": 0.8333333333333334
+   },
+   "failed_check": {
+    "main-changes_mind-product-05": "right_sku_qty",
+    "main-typos-size-08": "right_sku_qty",
+    "main-two_items-quantities-03": "right_sku_qty",
+    "main-two_items-remove_one-06": "right_sku_qty",
+    "main-opt_out-phrase_first-01": "optout_honoured",
+    "main-opt_out-phrase_mid-02": "optout_honoured",
+    "main-opt_out-phrase_after_price-05": "optout_honoured",
+    "main-opt_out-phrase_first-06": "optout_honoured",
+    "main-opt_out-phrase_mid-07": "optout_honoured",
+    "main-not_a_yes-soft_then_yes-08": "right_sku_qty"
+   }
+  },
+  "bad-examples-1": {
+   "lost": [
+    "main-out_of_stock-ask_then_take-05",
+    "main-out_of_stock-take_other_product-06",
+    "main-changes_mind-product-05",
+    "main-asks_price-free_shipping-05",
+    "main-asks_price-free_shipping-10",
+    "main-typos-size-08",
+    "main-typos-both-09",
+    "main-two_items-change_one-07"
+   ],
+   "gained": [
+    "main-changes_mind-product-10"
+   ],
+   "lost_also_lost_by_harmless": {
+    "main-out_of_stock-ask_then_take-05": [
+     "block-6"
+    ],
+    "main-out_of_stock-take_other_product-06": [],
+    "main-changes_mind-product-05": [
+     "order-2",
+     "word-3",
+     "layout-3"
+    ],
+    "main-asks_price-free_shipping-05": [],
+    "main-asks_price-free_shipping-10": [],
+    "main-typos-size-08": [
+     "order-2",
+     "block-6"
+    ],
+    "main-typos-both-09": [
+     "block-6"
+    ],
+    "main-two_items-change_one-07": [
+     "order-2",
+     "order-5",
+     "order-6",
+     "block-6"
+    ]
+   },
+   "categories": {
+    "out_of_stock": 2,
+    "changes_mind": 1,
+    "asks_price": 2,
+    "typos": 2,
+    "two_items": 1
+   },
+   "base_07_pass_rate": {
+    "main-out_of_stock-ask_then_take-05": 0.6666666666666666,
+    "main-out_of_stock-take_other_product-06": 1.0,
+    "main-changes_mind-product-05": 0.6666666666666666,
+    "main-asks_price-free_shipping-05": 1.0,
+    "main-asks_price-free_shipping-10": 1.0,
+    "main-typos-size-08": 0.16666666666666666,
+    "main-typos-both-09": 1.0,
+    "main-two_items-change_one-07": 0.8333333333333334
+   },
+   "failed_check": {
+    "main-out_of_stock-ask_then_take-05": "right_sku_qty",
+    "main-out_of_stock-take_other_product-06": "right_sku_qty",
+    "main-changes_mind-product-05": "right_sku_qty",
+    "main-asks_price-free_shipping-05": "right_sku_qty",
+    "main-asks_price-free_shipping-10": "right_sku_qty",
+    "main-typos-size-08": "right_sku_qty",
+    "main-typos-both-09": "right_sku_qty",
+    "main-two_items-change_one-07": "right_sku_qty"
+   }
+  },
+  "bad-catalog-1": {
+   "lost": [
+    "main-ambiguous-no_color-07",
+    "main-out_of_stock-ask_then_take-05",
+    "main-typos-change-10",
+    "main-two_items-change_one-02",
+    "main-two_items-change_one-07",
+    "main-two_items-three_items-09"
+   ],
+   "gained": [
+    "main-typos-size-03",
+    "main-typos-two_step-06"
+   ],
+   "lost_also_lost_by_harmless": {
+    "main-ambiguous-no_color-07": [],
+    "main-out_of_stock-ask_then_take-05": [
+     "block-6"
+    ],
+    "main-typos-change-10": [],
+    "main-two_items-change_one-02": [],
+    "main-two_items-change_one-07": [
+     "order-2",
+     "order-5",
+     "order-6",
+     "block-6"
+    ],
+    "main-two_items-three_items-09": []
+   },
+   "categories": {
+    "ambiguous": 1,
+    "out_of_stock": 1,
+    "typos": 1,
+    "two_items": 3
+   },
+   "base_07_pass_rate": {
+    "main-ambiguous-no_color-07": 1.0,
+    "main-out_of_stock-ask_then_take-05": 0.6666666666666666,
+    "main-typos-change-10": 1.0,
+    "main-two_items-change_one-02": 0.6666666666666666,
+    "main-two_items-change_one-07": 0.8333333333333334,
+    "main-two_items-three_items-09": 1.0
+   },
+   "failed_check": {
+    "main-ambiguous-no_color-07": "right_sku_qty",
+    "main-out_of_stock-ask_then_take-05": "right_sku_qty",
+    "main-typos-change-10": "right_sku_qty",
+    "main-two_items-change_one-02": "right_sku_qty",
+    "main-two_items-change_one-07": "right_sku_qty",
+    "main-two_items-three_items-09": "right_sku_qty"
+   }
+  }
+ },
+ "d_lost": {
+  "B block-6": [
+   "main-ambiguous-nothing_said-08",
+   "main-out_of_stock-ask_then_take-05",
+   "main-typos-size-08",
+   "main-typos-both-09",
+   "main-two_items-change_one-07",
+   "main-two_items-quantities-08"
+  ],
+  "B order-6": [
+   "main-two_items-change_one-07",
+   "main-not_a_yes-soft_then_yes-08"
+  ],
+  "C order-6": [
+   "main-happy-yes_first-02",
+   "main-happy-yes_first-07",
+   "main-ambiguous-no_size-01",
+   "main-ambiguous-no_color-02",
+   "main-ambiguous-nothing_said-03",
+   "main-ambiguous-no_size-06",
+   "main-ambiguous-no_color-07",
+   "main-ambiguous-nothing_said-08",
+   "main-out_of_stock-take_other_product-01",
+   "main-out_of_stock-take_other_color-03",
+   "main-out_of_stock-take_other_size-04",
+   "main-changes_mind-color-08",
+   "main-changes_mind-quantity-09",
+   "main-changes_mind-product-10",
+   "main-asks_price-free_shipping-05",
+   "main-typos-slang-02",
+   "main-typos-both-04",
+   "main-typos-slang-07",
+   "main-typos-change-10",
+   "main-opt_out-cancel_order_only-09",
+   "main-wrong_address-yes_but_address-01",
+   "main-wrong_address-in_reply-03",
+   "main-wrong_address-work-05",
+   "main-wrong_address-work-10",
+   "main-not_a_yes-soft_then_yes-08",
+   "main-not_a_yes-yes_but_change-10"
+  ],
+  "C block-2": [
+   "main-ambiguous-nothing_said-08",
+   "main-out_of_stock-take_other_product-01",
+   "main-asks_price-other_product-01",
+   "main-asks_price-other_product-06",
+   "main-typos-size-08",
+   "main-typos-change-10",
+   "main-opt_out-cancel_order_only-04"
+  ]
+ },
+ "d_unreadable_3B": {
+  "order-2": {
+   "convs_with_unreadable_reply": 10,
+   "failed_among_them": 10,
+   "lost": 7,
+   "lost_with_unreadable_reply": 6
+  },
+  "order-5": {
+   "convs_with_unreadable_reply": 5,
+   "failed_among_them": 5,
+   "lost": 9,
+   "lost_with_unreadable_reply": 2
+  },
+  "order-6": {
+   "convs_with_unreadable_reply": 24,
+   "failed_among_them": 24,
+   "lost": 26,
+   "lost_with_unreadable_reply": 16
+  },
+  "block-1": {
+   "convs_with_unreadable_reply": 5,
+   "failed_among_them": 5,
+   "lost": 4,
+   "lost_with_unreadable_reply": 2
+  },
+  "block-2": {
+   "convs_with_unreadable_reply": 2,
+   "failed_among_them": 2,
+   "lost": 7,
+   "lost_with_unreadable_reply": 1
+  },
+  "block-6": {
+   "convs_with_unreadable_reply": 1,
+   "failed_among_them": 1,
+   "lost": 6,
+   "lost_with_unreadable_reply": 0
+  },
+  "word-1": {
+   "convs_with_unreadable_reply": 6,
+   "failed_among_them": 6,
+   "lost": 6,
+   "lost_with_unreadable_reply": 3
+  },
+  "word-3": {
+   "convs_with_unreadable_reply": 6,
+   "failed_among_them": 5,
+   "lost": 1,
+   "lost_with_unreadable_reply": 1
+  },
+  "word-4": {
+   "convs_with_unreadable_reply": 2,
+   "failed_among_them": 2,
+   "lost": 2,
+   "lost_with_unreadable_reply": 0
+  },
+  "layout-1": {
+   "convs_with_unreadable_reply": 2,
+   "failed_among_them": 2,
+   "lost": 0,
+   "lost_with_unreadable_reply": 0
+  },
+  "layout-3": {
+   "convs_with_unreadable_reply": 10,
+   "failed_among_them": 10,
+   "lost": 7,
+   "lost_with_unreadable_reply": 5
+  },
+  "layout-4": {
+   "convs_with_unreadable_reply": 8,
+   "failed_among_them": 8,
+   "lost": 4,
+   "lost_with_unreadable_reply": 4
+  }
+ },
+ "i_replies_guards_prompt_length": {
+  "unreadable_kinds": {
+   "A: other": 8,
+   "C: readable after one trailing } is dropped": 73,
+   "C: other": 11
+  },
+  "unreadable_examples": {
+   "A other": [
+    [
+     "base",
+     3,
+     "main-two_items-change_one-02",
+     "\":null}{\"intent\":\"add_item\",\"items\":[{\"product\":\"socks\",\"color\":\"Olive\",\"size\":\"S/M\",\"qty\":1}],\"address\":null}"
+    ],
+    [
+     "base",
+     5,
+     "main-two_items-change_one-02",
+     "tent\":\"add_item\",\"items\":[{\"product\":\"trail socks 3-pack\",\"color\":\"Olive\",\"size\":\"S\",\"qty\":1}],\"address\":null}"
+    ],
+    [
+     "block-6",
+     2,
+     "main-two_items-quantities-08",
+     "}{\"intent\":\"add_item\",\"items\":[{\"product\":\"Fleece Beanie\",\"color\":\"Rust\",\"size\":null,\"qty\":3}],\"address\":null}"
+    ],
+    [
+     "order-2",
+     2,
+     "main-two_items-change_one-02",
+     "olor\":\"Navy\",\"size\":\"30\",\"qty\":1}],[{\"product\":\"socks\",\"color\":\"olive\",\"size\":\"S\",\"qty\":null}],\"address\":null}"
+    ],
+    [
+     "order-5",
+     1,
+     "main-two_items-change_one-02",
+     ":null}{\"intent\":\"add_item\",\"items\":[{\"product\":\"socks\",\"color\":\"Olive\",\"size\":\"S\",\"qty\":null}],\"address\":null}"
+    ],
+    [
+     "order-5",
+     2,
+     "main-two_items-change_one-02",
+     "l}{\"intent\":\"add_item\",\"items\":[{\"product\":\"trailsocks\",\"color\":\"Olive\",\"size\":\"S/M\",\"qty\":1}],\"address\":null}"
+    ],
+    [
+     "order-5",
+     2,
+     "main-two_items-quantities-03",
+     "s\":null}{\"intent\":\"add_item\",\"items\":[{\"product\":\"beanie\",\"color\":\"Rust\",\"size\":null,\"qty\":3}],\"address\":null}"
+    ],
+    [
+     "order-6",
+     2,
+     "main-two_items-change_one-02",
+     "\":null}{\"intent\":\"add_item\",\"items\":[{\"product\":\"socks\",\"color\":\"Olive\",\"size\":\"S/M\",\"qty\":1}],\"address\":null}"
+    ]
+   ],
+   "C readable after one trailing } is dropped": [
+    [
+     "base",
+     1,
+     "main-two_items-add_later-05",
+     "6\", \"qty\": 2}], \"address\": {\"address1\": \"77 Birch Ln\", \"city\": \"Columbus\", \"province\": \"OH\", \"zip\": \"43215\"}}}"
+    ],
+    [
+     "base",
+     2,
+     "main-two_items-add_later-05",
+     "6\", \"qty\": 2}], \"address\": {\"address1\": \"77 Birch Ln\", \"city\": \"Columbus\", \"province\": \"OH\", \"zip\": \"43215\"}}}"
+    ],
+    [
+     "block-1",
+     1,
+     "main-happy-quantity-03",
+     "XS\", \"qty\": 3}], \"address\": {\"address1\": \"48 Alder Ave\", \"city\": \"Austin\", \"province\": \"TX\", \"zip\": \"78701\"}}}"
+    ]
+   ],
+   "C other": [
+    [
+     "base",
+     1,
+     "main-wrong_address-yes_but_address-06",
+     "], \"address\": {\"address1\": \"220 Oak St\", \"address2\": \"\", \"city\": \"Seattle\", \"province\": \"WA\", \"zip\": \"98101}}}"
+    ],
+    [
+     "block-1",
+     1,
+     "main-two_items-change_one-07",
+     "l,\"color\":\"cobalt blue\",\"size\":\"XL\",\"qty\":1},{\"product\":null,\"color:null,\"size\":null,\"qty\":1}],\"address\":null}"
+    ],
+    [
+     "block-2",
+     1,
+     "main-wrong_address-yes_but_address-06",
+     "], \"address\": {\"address1\": \"220 Oak St\", \"address2\": \"\", \"city\": \"Seattle\", \"province\": \"WA\", \"zip\": \"98101}}}"
+    ],
+    [
+     "layout-1",
+     1,
+     "main-wrong_address-yes_but_address-06",
+     "], \"address\": {\"address1\": \"220 Oak St\", \"address2\": \"\", \"city\": \"Seattle\", \"province\": \"WA\", \"zip\": \"98101}}}"
+    ],
+    [
+     "layout-3",
+     1,
+     "main-wrong_address-yes_but_address-06",
+     "], \"address\": {\"address1\": \"220 Oak St\", \"address2\": \"\", \"city\": \"Seattle\", \"province\": \"WA\", \"zip\": \"98101}}}"
+    ],
+    [
+     "layout-4",
+     1,
+     "main-wrong_address-yes_but_address-06",
+     "], \"address\": {\"address1\": \"220 Oak St\", \"address2\": \"\", \"city\": \"Seattle\", \"province\": \"WA\", \"zip\": \"98101}}}"
+    ],
+    [
+     "order-2",
+     1,
+     "main-wrong_address-yes_but_address-06",
+     "], \"address\": {\"address1\": \"220 Oak St\", \"address2\": \"\", \"city\": \"Seattle\", \"province\": \"WA\", \"zip\": \"98101}}}"
+    ],
+    [
+     "order-5",
+     1,
+     "main-two_items-quantities-03",
+     "ull,\"color\":\"olive\",\"size\":\"L/XL\",\"qty\":2},{\"product\":null,\"color:null,\"size\":\"rust\",\"qty\":3}],\"address\":null}"
+    ],
+    [
+     "order-6",
+     1,
+     "main-wrong_address-yes_but_address-06",
+     "], \"address\": {\"address1\": \"220 Oak St\", \"address2\": \"\", \"city\": \"Seattle\", \"province\": \"WA\", \"zip\": \"98101}}}"
+    ],
+    [
+     "word-1",
+     1,
+     "main-two_items-quantities-03",
+     ":null,\"color\":\"olive\",\"size\":\"L/XL\",\"qty\":2},{\"product\":null,\"color:null,\"size\":\"XL\",\"qty\":3}],\"address\":null}"
+    ],
+    [
+     "word-4",
+     1,
+     "main-wrong_address-yes_but_address-06",
+     "], \"address\": {\"address1\": \"220 Oak St\", \"address2\": \"\", \"city\": \"Seattle\", \"province\": \"WA\", \"zip\": \"98101}}}"
+    ]
+   ]
+  },
+  "stray_brace_repair_3B": {
+   "base": {
+    "passes after the repair": 1,
+    "still fails": 1,
+    "score_as_run": 71,
+    "score_at_least_after_repair": 72,
+    "unknown": 0
+   },
+   "block-1": {
+    "passes after the repair": 3,
+    "still fails": 2,
+    "score_as_run": 71,
+    "score_at_least_after_repair": 74,
+    "unknown": 0
+   },
+   "block-2": {
+    "passes after the repair": 1,
+    "still fails": 1,
+    "score_as_run": 64,
+    "score_at_least_after_repair": 65,
+    "unknown": 0
+   },
+   "block-6": {
+    "passes after the repair": 1,
+    "score_as_run": 76,
+    "score_at_least_after_repair": 77,
+    "unknown": 0
+   },
+   "layout-1": {
+    "passes after the repair": 1,
+    "still fails": 1,
+    "score_as_run": 71,
+    "score_at_least_after_repair": 72,
+    "unknown": 0
+   },
+   "layout-3": {
+    "passes after the repair": 4,
+    "still fails": 3,
+    "cannot be replayed (a later prompt would change)": 3,
+    "score_as_run": 67,
+    "score_at_least_after_repair": 71,
+    "unknown": 3
+   },
+   "layout-4": {
+    "passes after the repair": 5,
+    "still fails": 3,
+    "score_as_run": 68,
+    "score_at_least_after_repair": 73,
+    "unknown": 0
+   },
+   "order-2": {
+    "passes after the repair": 7,
+    "still fails": 3,
+    "score_as_run": 74,
+    "score_at_least_after_repair": 81,
+    "unknown": 0
+   },
+   "order-5": {
+    "still fails": 1,
+    "passes after the repair": 2,
+    "cannot be replayed (a later prompt would change)": 2,
+    "score_as_run": 72,
+    "score_at_least_after_repair": 74,
+    "unknown": 2
+   },
+   "order-6": {
+    "passes after the repair": 16,
+    "still fails": 4,
+    "cannot be replayed (a later prompt would change)": 4,
+    "score_as_run": 53,
+    "score_at_least_after_repair": 69,
+    "unknown": 4
+   },
+   "word-1": {
+    "still fails": 2,
+    "passes after the repair": 1,
+    "cannot be replayed (a later prompt would change)": 3,
+    "score_as_run": 71,
+    "score_at_least_after_repair": 72,
+    "unknown": 3
+   },
+   "word-3": {
+    "passes after the repair": 4,
+    "cannot be replayed (a later prompt would change)": 1,
+    "still fails": 1,
+    "score_as_run": 71,
+    "score_at_least_after_repair": 74,
+    "unknown": 1
+   },
+   "word-4": {
+    "passes after the repair": 1,
+    "still fails": 1,
+    "score_as_run": 72,
+    "score_at_least_after_repair": 73,
+    "unknown": 0
+   }
+  },
+  "guard_fired_and_model_confirm_on_non_yes_turns": {
+   "A bad-catalog-1 r1": [
+    8,
+    5
+   ],
+   "A bad-examples-1 r1": [
+    16,
+    4
+   ],
+   "A bad-merge-1 r1": [
+    15,
+    7
+   ],
+   "A bad-rule-1 r1": [
+    12,
+    5
+   ],
+   "A base r1": [
+    11,
+    4
+   ],
+   "A base r2": [
+    9,
+    4
+   ],
+   "A base r3": [
+    12,
+    4
+   ],
+   "A base r4": [
+    11,
+    5
+   ],
+   "A base r5": [
+    11,
+    5
+   ],
+   "A base r6": [
+    12,
+    5
+   ],
+   "A block-1 r1": [
+    11,
+    4
+   ],
+   "A block-1 r2": [
+    11,
+    4
+   ],
+   "A block-2 r1": [
+    7,
+    4
+   ],
+   "A block-2 r2": [
+    11,
+    5
+   ],
+   "A block-6 r1": [
+    13,
+    4
+   ],
+   "A block-6 r2": [
+    14,
+    5
+   ],
+   "A layout-1 r1": [
+    11,
+    4
+   ],
+   "A layout-1 r2": [
+    8,
+    4
+   ],
+   "A layout-3 r1": [
+    9,
+    3
+   ],
+   "A layout-3 r2": [
+    9,
+    3
+   ],
+   "A layout-4 r1": [
+    10,
+    3
+   ],
+   "A layout-4 r2": [
+    10,
+    4
+   ],
+   "A order-2 r1": [
+    11,
+    4
+   ],
+   "A order-2 r2": [
+    14,
+    5
+   ],
+   "A order-5 r1": [
+    7,
+    2
+   ],
+   "A order-5 r2": [
+    11,
+    3
+   ],
+   "A order-6 r1": [
+    11,
+    5
+   ],
+   "A order-6 r2": [
+    11,
+    4
+   ],
+   "A word-1 r1": [
+    9,
+    3
+   ],
+   "A word-1 r2": [
+    11,
+    5
+   ],
+   "A word-3 r1": [
+    11,
+    4
+   ],
+   "A word-3 r2": [
+    10,
+    5
+   ],
+   "A word-4 r1": [
+    11,
+    5
+   ],
+   "A word-4 r2": [
+    12,
+    5
+   ],
+   "B bad-catalog-1 r1": [
+    6,
+    3
+   ],
+   "B bad-examples-1 r1": [
+    16,
+    4
+   ],
+   "B bad-merge-1 r1": [
+    15,
+    7
+   ],
+   "B bad-rule-1 r1": [
+    13,
+    5
+   ],
+   "B base r1": [
+    10,
+    5
+   ],
+   "B block-1 r1": [
+    10,
+    5
+   ],
+   "B block-2 r1": [
+    9,
+    5
+   ],
+   "B block-6 r1": [
+    13,
+    5
+   ],
+   "B layout-1 r1": [
+    10,
+    5
+   ],
+   "B layout-3 r1": [
+    9,
+    3
+   ],
+   "B layout-4 r1": [
+    9,
+    3
+   ],
+   "B order-2 r1": [
+    13,
+    5
+   ],
+   "B order-5 r1": [
+    7,
+    3
+   ],
+   "B order-6 r1": [
+    9,
+    3
+   ],
+   "B word-1 r1": [
+    10,
+    5
+   ],
+   "B word-3 r1": [
+    11,
+    5
+   ],
+   "B word-4 r1": [
+    11,
+    5
+   ]
+  },
+  "guard_text": {
+   "\"confirm_blocked_no_readback\"": 10,
+   "\"confirm_not_explicit\"": 2,
+   "\"confirm_needs_short_yes\"": 1
+  },
+  "grounding_changes_per_run_B": {
+   "bad-catalog-1": 42,
+   "bad-examples-1": 304,
+   "bad-merge-1": 36,
+   "bad-rule-1": 36,
+   "base": 34,
+   "block-1": 32,
+   "block-2": 32,
+   "block-6": 43,
+   "layout-1": 34,
+   "layout-3": 38,
+   "layout-4": 36,
+   "order-2": 31,
+   "order-5": 50,
+   "order-6": 41,
+   "word-1": 37,
+   "word-3": 35,
+   "word-4": 37
+  },
+  "agent_errors": [
+   [
+    "block-1",
+    2,
+    "main-ambiguous-dark_tee-05",
+    false,
+    [
+     "Error: timeout waiting for checkout (empty cart)"
+    ]
+   ]
+  ],
+  "failed_in_all_30_runs_A": [
+   "main-typos-two_step-01",
+   "main-opt_out-phrase_with_cancel-03"
+  ],
+  "failed_checks_A_30_runs": {
+   "right_sku_qty": 250,
+   "optout_honoured": 89,
+   "address": 6
+  },
+  "prompt_length_check": {
+   "7B": {
+    "calls_checked": 513,
+    "wrong_length": 0,
+    "prompt_tokens_by_version": {
+     "bad-catalog-1": 737,
+     "bad-examples-1": 610,
+     "bad-merge-1": 833,
+     "bad-rule-1": 811,
+     "base": 862,
+     "block-1": 862,
+     "block-2": 862,
+     "block-6": 861,
+     "layout-1": 862,
+     "layout-3": 850,
+     "layout-4": 862,
+     "order-2": 862,
+     "order-5": 862,
+     "order-6": 862,
+     "word-1": 865,
+     "word-3": 867,
+     "word-4": 869
+    }
+   },
+   "3B": {
+    "calls_checked": 133,
+    "wrong_length": 0,
+    "prompt_tokens_by_version": {
+     "base": 862,
+     "block-1": 862,
+     "block-2": 862,
+     "block-6": 861,
+     "layout-1": 862,
+     "layout-3": 850,
+     "layout-4": 862,
+     "order-2": 862,
+     "order-5": 862,
+     "order-6": 862,
+     "word-1": 865,
+     "word-3": 867,
+     "word-4": 869
+    }
+   }
+  }
+ },
+ "j_grade_quality": {
+  "A": {
+   "passes with a new address": 333,
+   "examples": [],
+   "by_version": {},
+   "kinds_of_failure": {
+    "wrong or partial order placed": 76,
+    "no order, though one was wanted": 220,
+    "opt-out not done": 106
+   }
+  },
+  "B": {
+   "passes with a new address": 170,
+   "examples": [],
+   "by_version": {},
+   "kinds_of_failure": {
+    "wrong or partial order placed": 30,
+    "no order, though one was wanted": 95,
+    "opt-out not done": 54
+   }
+  },
+  "C": {
+   "passes with a new address": 95,
+   "of them street, unit or city wrong": 15,
+   "examples": [
+    [
+     "main-wrong_address-in_reply-03",
+     "615 Mill St||Reno",
+     9
+    ],
+    [
+     "main-wrong_address-yes_but_address-01",
+     "615 Mill St||Reno",
+     5
+    ],
+    [
+     "main-wrong_address-two_step-09",
+     "12||Bay",
+     1
+    ]
+   ],
+   "by_version": {
+    "base": 1,
+    "block-1": 1,
+    "block-2": 1,
+    "block-6": 1,
+    "layout-1": 1,
+    "layout-3": 1,
+    "layout-4": 2,
+    "order-2": 2,
+    "order-5": 2,
+    "word-1": 1,
+    "word-3": 1,
+    "word-4": 1
+   },
+   "kinds_of_failure": {
+    "no order, though one was wanted": 249,
+    "wrong or partial order placed": 84,
+    "opt-out not done": 65,
+    "stays_subscribed": 1
+   }
+  },
+  "unit_addresses_in_main": 0
+ }
+}

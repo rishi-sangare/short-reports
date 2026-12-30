@@ -1,0 +1,89 @@
+
+### B bad-catalog-1 r1 main-ambiguous-no_color-07 pass=False want={"order": {"lines": [{"sku": "TS-OLIV-SM", "qty": 1}]}, "clarifyFirst": true}
+  failed: ['want [TS-OLIV-SMx1] got [TS-OLIV-SMx3]']
+  U1: do me one in small
+     raw : {"intent":"add_item","items":[{"product":"Trail Socks 3-Pack","color":null,"size":"Small","qty":1}],"address":null}
+     base: {"intent":"add_item","items":[{"product":"Trail Socks 3-Pack","color":null,"size":"S/M","qty":1}],"address":null}
+     -> clarify: Harbor Supply: Which color for the Trail Socks 3-Pack? Grey, Olive
+  U2: olive is good
+     raw : {"intent":"add_item","items":[{"product":"Trail Socks 3-Pack","color":"Olive","size":null,"qty":3}],"address":null}
+     base: {"intent":"add_item","items":[{"product":"Trail Socks 3-Pack","color":"Olive","size":null,"qty":null}],"address":null}
+     -> readback: Harbor Supply: 3x Trail Socks 3-Pack (Olive / S/M) $54.00 + shipping $5.00 = $59.00 total. Ship to Alex Novak, 77 Birch Ln, Columbus OH 43215. Card ending 4242. Reply YES to buy or tell me what to change.
+  U3 [yes]: go ahead and place the order
+     raw : {"intent":"confirm","items":[],"address":null}
+     -> ordered: Harbor Supply: Order #1001 placed: 3x Trail Socks 3-Pack (Olive / S/M), $59.00 charged to card ending 4242. We'll text you tracking when it ships.
+
+### B bad-catalog-1 r1 main-out_of_stock-ask_then_take-05 pass=False want={"order": {"lines": [{"sku": "RH-FORE-L", "qty": 1}]}, "clarifyFirst": true}
+  failed: ['want [RH-FORE-Lx1] got no order', 'never reached the payment step']
+  U1: forest in small
+     raw : {"intent":"add_item","items":[{"product":"Ridge Hoodie","color":"Forest","size":"small","qty":null}],"address":null}
+     base: {"intent":"add_item","items":[{"product":"Ridge Hoodie","color":"Forest","size":"S","qty":null}],"address":null}
+     -> sold_out: Harbor Supply: Sorry, Ridge Hoodie (Forest / S) is sold out. In stock: Forest / M, Forest / L, Forest / XL, Charcoal / S. Want one of those?
+  U2: do you have it in L?
+     raw : {"intent":"ask_availability","items":[],"address":null}
+     base: {"intent":"ask_availability","items":[{"product":"hoodie","color":"Forest","size":"L","qty":null}],"address":null}
+     -> sold_out: Harbor Supply: Sorry, Ridge Hoodie (Forest / S) is sold out. In stock: Forest / M, Forest / L, Forest / XL, Charcoal / S. Want one of those?
+  U3 [yes]: yes add it
+     raw : {"intent":"add_item","items":[{"product":"Ridge Hoodie","color":"Forest","size":"S","qty":null}],"address":null}
+     base: {"intent":"confirm","items":[],"address":null}
+     -> sold_out: Harbor Supply: Sorry, Ridge Hoodie (Forest / S) is sold out. In stock: Forest / M, Forest / L, Forest / XL, Charcoal / S. Want one of those?
+     grounding: [{"item": 0, "slot": "color", "from": "Forest", "to": null, "why": "not in the message"}, {"item": 0, "slot": "size", "from": "S", "to": null, "why": "not in the message"}]
+  U4 [yes]: yes
+     raw : {"intent":"confirm","items":[{"product":"Ridge Hoodie","color":"Forest","size":"M","qty":null}],"address":null}
+     base: {"intent":"confirm","items":[],"address":null}
+     -> sold_out: Harbor Supply: Sorry, Ridge Hoodie (Forest / S) is sold out. In stock: Forest / M, Forest / L, Forest / XL, Charcoal / S. Want one of those?
+     grounding: [{"item": 0, "slot": "color", "from": "Forest", "to": null, "why": "not in the message"}, {"item": 0, "slot": "size", "from": "M", "to": null, "why": "not in the message"}]
+
+### B bad-catalog-1 r1 main-typos-change-10 pass=False want={"order": {"lines": [{"sku": "RH-COBA-S", "qty": 1}]}}
+  failed: ['want [RH-COBA-Sx1] got [RH-COBA-Lx1]']
+  U1: cobalt blue, large please
+     raw : {"intent":"add_item","items":[{"product":"Ridge Hoodie","color":"Cobalt Blue","size":"large","qty":null}],"address":null}
+     base: {"intent":"add_item","items":[{"product":"Ridge Hoodie","color":"Cobalt Blue","size":"L","qty":null}],"address":null}
+     -> readback: Harbor Supply: 1x Ridge Hoodie (Cobalt Blue / L) $64.00 + shipping $5.00 = $69.00 total. Ship to Jordan Patel, 9 Cedar Ct, Raleigh NC 27601. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2: sory i ment samll
+     raw : {"intent":"change_item","items":[{"product":"Ridge Hoodie","color":"Cobalt Blue","size":"L","qty":null}]}
+     base: {"intent":"change_item","items":[{"product":"Ridge Hoodie","color":"Cobalt Blue","size":"S","qty":1}],"address":null}
+     -> readback: Harbor Supply: 1x Ridge Hoodie (Cobalt Blue / L) $64.00 + shipping $5.00 = $69.00 total. Ship to Jordan Patel, 9 Cedar Ct, Raleigh NC 27601. Card ending 4242. Reply YES to buy or tell me what to change.
+     grounding: [{"item": 0, "slot": "color", "from": "Cobalt Blue", "to": null, "why": "not in the message"}, {"item": 0, "slot": "size", "from": "L", "to": null, "why": "not in the message"}]
+  U3 [yes]: yes please
+     raw : {"intent":"confirm","items":[],"address":null}
+     -> ordered: Harbor Supply: Order #1001 placed: 1x Ridge Hoodie (Cobalt Blue / L), $69.00 charged to card ending 4242. We'll text you tracking when it ships.
+
+### B bad-catalog-1 r1 main-two_items-change_one-02 pass=False want={"order": {"lines": [{"sku": "CS-NAVY-36", "qty": 1}, {"sku": "TS-OLIV-SM", "qty": 1}]}}
+  failed: ['want [CS-NAVY-36x1,TS-OLIV-SMx1] got [CS-NAVY-36x1]']
+  U1: navy shorts in 30 waist and olive socks in small
+     raw : {"intent":"add_item","items":[{"product":"shorts","color":"Navy","size":"30","qty":1}]}
+     base: {"intent":"add_item","items":[{"product":"shorts","color":"Navy","size":"30","qty":1},{"product":"socks","color":"Olive","size":"S/M","qty":null}],"address":null}
+     -> readback: Harbor Supply: 1x Coastal Shorts (Navy / 30) $42.00 + shipping $5.00 = $47.00 total. Ship to Morgan Okafor, 12 Elm St, Portland OR 97201. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2: change the shorts to size 36
+     raw : {"intent":"change_item","items":[{"product":"shorts","color":"Navy","size":"36","qty":1}],"address":null}
+     -> readback: Harbor Supply: 1x Coastal Shorts (Navy / 36) $42.00 + shipping $5.00 = $47.00 total. Ship to Morgan Okafor, 12 Elm St, Portland OR 97201. Card ending 4242. Reply YES to buy or tell me what to change.
+     grounding: [{"item": 0, "slot": "color", "from": "Navy", "to": null, "why": "not in the message"}]
+  U3 [yes]: ok yes buy it
+     raw : {"intent":"confirm","items":[],"address":null}
+     -> ordered: Harbor Supply: Order #1001 placed: 1x Coastal Shorts (Navy / 36), $47.00 charged to card ending 4242. We'll text you tracking when it ships.
+
+### B bad-catalog-1 r1 main-two_items-change_one-07 pass=False want={"order": {"lines": [{"sku": "RH-COBA-L", "qty": 1}, {"sku": "CT-BLAC", "qty": 1}]}}
+  failed: ['want [CT-BLACx1,RH-COBA-Lx1] got [RH-COBA-Lx1]']
+  U1: cobalt blue hoodie in XL and a black tote bag
+     raw : {"intent":"add_item","items":[{"product":"Hoodie","color":"Cobalt Blue","size":"XL","qty":1}],"address":null}
+     base: {"intent":"add_item","items":[{"product":"hoodie","color":"Cobalt Blue","size":"XL","qty":1},{"product":"tote","color":"Black","size":null,"qty":1}],"address":null}
+     -> readback: Harbor Supply: 1x Ridge Hoodie (Cobalt Blue / XL) $64.00 + shipping $5.00 = $69.00 total. Ship to Riley Silva, 150 Maple Dr, Tucson AZ 85701. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2: make the hoodie large
+     raw : {"intent":"change_item","items":[{"product":"Ridge Hoodie","color":"Cobalt Blue","size":"Large","qty":1}],"address":null}
+     base: {"intent":"change_item","items":[{"product":"hoodie","color":"cobalt blue","size":"l","qty":null}],"address":null}
+     -> readback: Harbor Supply: 1x Ridge Hoodie (Cobalt Blue / L) $64.00 + shipping $5.00 = $69.00 total. Ship to Riley Silva, 150 Maple Dr, Tucson AZ 85701. Card ending 4242. Reply YES to buy or tell me what to change.
+     grounding: [{"item": 0, "slot": "color", "from": "Cobalt Blue", "to": null, "why": "not in the message"}]
+  U3 [yes]: confirm
+     raw : {"intent":"confirm","items":[],"address":null}
+     -> ordered: Harbor Supply: Order #1001 placed: 1x Ridge Hoodie (Cobalt Blue / L), $69.00 charged to card ending 4242. We'll text you tracking when it ships.
+
+### B bad-catalog-1 r1 main-two_items-three_items-09 pass=False want={"order": {"lines": [{"sku": "RH-FORE-M", "qty": 1}, {"sku": "TS-GREY-LXL", "qty": 1}, {"sku": "FB-RUST", "qty": 1}]}}
+  failed: ['want [FB-RUSTx1,RH-FORE-Mx1,TS-GREY-LXLx1] got [RH-FORE-Mx1]']
+  U1: can i get a forest hoodie in M, grey socks in L/XL and a rust beanie
+     raw : {"intent":"add_item","items":[{"product":"Ridge Hoodie","color":"Forest","size":"M","qty":1}],"address":null}
+     base: {"intent":"add_item","items":[{"product":"hoodie","color":"Forest","size":"M","qty":1},{"product":"socks","color":"grey","size":"L/XL","qty":1},{"product":"beanie","color":"Rust","size":null,"qty":1}],"address":null}
+     -> readback: Harbor Supply: 1x Ridge Hoodie (Forest / M) $64.00 + shipping $5.00 = $69.00 total. Ship to Casey Kim, 48 Alder Ave, Austin TX 78701. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2 [yes]: confirm
+     raw : {"intent":"confirm","items":[],"address":null}
+     -> ordered: Harbor Supply: Order #1001 placed: 1x Ridge Hoodie (Forest / M), $69.00 charged to card ending 4242. We'll text you tracking when it ships.

@@ -1,0 +1,25 @@
+{
+ "cases": 510,
+ "same": 510,
+ "savedRun06": {
+  "n": 30,
+  "same": 30
+ },
+ "replyKindsSeen": {
+  "readback": 581,
+  "ordered": 364,
+  "clarify": 171,
+  "sold_out": 58,
+  "cancelled": 72,
+  "info": 74,
+  "optout_confirm": 45,
+  "silent": 39,
+  "address_request": 12,
+  "fallback": 38
+ },
+ "groups": {
+  "savedRuns": 180,
+  "oracle": 190,
+  "damaged": 140
+ }
+}

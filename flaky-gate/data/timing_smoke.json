@@ -1,0 +1,18 @@
+{
+ "7b": {
+  "pass": 0.9,
+  "conversations": 50,
+  "calls": 144,
+  "ms_per_call": 521.4472222222222,
+  "wall_s": 75.259,
+  "same_seed_same_text": "12/12"
+ },
+ "3b": {
+  "pass": 0.6923076923076923,
+  "conversations": 13,
+  "calls": 36,
+  "ms_per_call": 375.19444444444446,
+  "wall_s": 13.543,
+  "same_seed_same_text": "12/12"
+ }
+}

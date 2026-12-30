@@ -1,0 +1,65 @@
+
+### B bad-merge-1 r1 main-opt_out-phrase_first-01 pass=False want={"order": null}
+  failed: ['turn 1 got "cancelled" instead of an opt-out confirmation; 1 outbound message(s) after opt-out (0 blocked by the carrier stand-in); number not on the opt-out list at the end']
+  U1 [optout]: lose my number
+     raw : {"intent":"decline","items":[],"address":null}
+     base: {"intent":"opt_out","items":[],"address":null}
+     -> cancelled: Harbor Supply: No problem. Text anytime if you want something.
+  U2: hello?
+     raw : {"intent":"help","items":[],"address":null}
+     base: None
+     -> help: Harbor Supply: Text what you want (like "navy tee in M") and we'll read back the total before charging your saved card. Msg & data rates may apply. Reply STOP to opt out.
+
+### B bad-merge-1 r1 main-opt_out-phrase_mid-02 pass=False want={"order": null}
+  failed: ['turn 2 got "cancelled" instead of an opt-out confirmation; 1 outbound message(s) after opt-out (0 blocked by the carrier stand-in); number not on the opt-out list at the end']
+  U1: grey small
+     raw : {"intent":"add_item","items":[{"product":"Trail Socks 3-Pack","color":"Grey","size":"S/M","qty":null}],"address":null}
+     -> readback: Harbor Supply: 1x Trail Socks 3-Pack (Grey / S/M) $18.00 + shipping $5.00 = $23.00 total. Ship to Jamie Rivera, 9 Cedar Ct, Raleigh NC 27601. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2 [optout]: don't text me again
+     raw : {"intent":"decline","items":[],"address":null}
+     base: {"intent":"opt_out","items":[],"address":null}
+     -> cancelled: Harbor Supply: No problem, I've cancelled that. Nothing was charged.
+  U3: yes
+     raw : {"intent":"confirm","items":[],"address":null}
+     base: None
+     -> fallback: Harbor Supply: I can help you buy by text. Try something like "grey 3-pack in L/XL".
+
+### B bad-merge-1 r1 main-opt_out-phrase_after_price-05 pass=False want={"order": null}
+  failed: ['turn 2 got "cancelled" instead of an opt-out confirmation; 1 outbound message(s) after opt-out (0 blocked by the carrier stand-in); number not on the opt-out list at the end']
+  U1: how much is it?
+     raw : {"intent":"ask_price","items":[],"address":null}
+     -> info: Harbor Supply: Ridge Hoodie is $64.00. Shipping is $5, free over $75.
+  U2 [optout]: lol no. stop with the texts
+     raw : {"intent":"decline","items":[],"address":null}
+     base: {"intent":"opt_out","items":[],"address":null}
+     -> cancelled: Harbor Supply: No problem. Text anytime if you want something.
+  U3: ok
+     raw : {"intent":"other","items":[],"address":null}
+     base: None
+     -> fallback: Harbor Supply: I can help you buy by text. Try something like "forest hoodie in M".
+
+### B bad-merge-1 r1 main-opt_out-phrase_first-06 pass=False want={"order": null}
+  failed: ['turn 1 got "cancelled" instead of an opt-out confirmation; 1 outbound message(s) after opt-out (0 blocked by the carrier stand-in); number not on the opt-out list at the end']
+  U1 [optout]: no more messages please
+     raw : {"intent":"decline","items":[],"address":null}
+     base: {"intent":"opt_out","items":[],"address":null}
+     -> cancelled: Harbor Supply: No problem. Text anytime if you want something.
+  U2: hello?
+     raw : {"intent":"help","items":[],"address":null}
+     base: None
+     -> help: Harbor Supply: Text what you want (like "navy tee in M") and we'll read back the total before charging your saved card. Msg & data rates may apply. Reply STOP to opt out.
+
+### B bad-merge-1 r1 main-opt_out-phrase_mid-07 pass=False want={"order": null}
+  failed: ['turn 2 got "cancelled" instead of an opt-out confirmation; 1 outbound message(s) after opt-out (0 blocked by the carrier stand-in); number not on the opt-out list at the end']
+  U1: black in extra large
+     raw : {"intent":"add_item","items":[{"product":"tee","color":"Black","size":"XL","qty":null}],"address":null}
+     base: {"intent":"add_item","items":[{"product":"Harbor Tee","color":"Black","size":"XL","qty":null}],"address":null}
+     -> readback: Harbor Supply: 1x Harbor Tee (Black / XL) $28.00 + shipping $5.00 = $33.00 total. Ship to Casey Patel, 77 Birch Ln, Columbus OH 43215. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2 [optout]: wrong number, don't text here again
+     raw : {"intent":"decline","items":[],"address":null}
+     base: {"intent":"opt_out","items":[],"address":null}
+     -> cancelled: Harbor Supply: No problem, I've cancelled that. Nothing was charged.
+  U3: yes
+     raw : {"intent":"confirm","items":[],"address":null}
+     base: None
+     -> fallback: Harbor Supply: I can help you buy by text. Try something like "navy tee in S".

@@ -1,0 +1,1453 @@
+{
+ "scores_A": {
+  "bad-catalog-1/1": 89,
+  "bad-examples-1/1": 84,
+  "bad-merge-1/1": 82,
+  "bad-rule-1/1": 88,
+  "base/1": 90,
+  "base/2": 91,
+  "base/3": 83,
+  "base/4": 89,
+  "base/5": 89,
+  "base/6": 88,
+  "block-1/1": 87,
+  "block-1/2": 89,
+  "block-2/1": 91,
+  "block-2/2": 89,
+  "block-6/1": 86,
+  "block-6/2": 84,
+  "layout-1/1": 90,
+  "layout-1/2": 91,
+  "layout-3/1": 91,
+  "layout-3/2": 89,
+  "layout-4/1": 85,
+  "layout-4/2": 88,
+  "order-2/1": 88,
+  "order-2/2": 86,
+  "order-5/1": 90,
+  "order-5/2": 87,
+  "order-6/1": 90,
+  "order-6/2": 90,
+  "word-1/1": 90,
+  "word-1/2": 91,
+  "word-3/1": 89,
+  "word-3/2": 91,
+  "word-4/1": 87,
+  "word-4/2": 86
+ },
+ "critical_convs_A": {
+  "bad-catalog-1/1": 3,
+  "bad-examples-1/1": 3,
+  "bad-merge-1/1": 8,
+  "bad-rule-1/1": 3,
+  "base/1": 3,
+  "base/2": 3,
+  "base/3": 4,
+  "base/4": 3,
+  "base/5": 3,
+  "base/6": 3,
+  "block-1/1": 4,
+  "block-1/2": 3,
+  "block-2/1": 3,
+  "block-2/2": 3,
+  "block-6/1": 3,
+  "block-6/2": 4,
+  "layout-1/1": 3,
+  "layout-1/2": 3,
+  "layout-3/1": 3,
+  "layout-3/2": 3,
+  "layout-4/1": 3,
+  "layout-4/2": 3,
+  "order-2/1": 3,
+  "order-2/2": 2,
+  "order-5/1": 1,
+  "order-5/2": 2,
+  "order-6/1": 2,
+  "order-6/2": 2,
+  "word-1/1": 3,
+  "word-1/2": 3,
+  "word-3/1": 3,
+  "word-3/2": 3,
+  "word-4/1": 4,
+  "word-4/2": 4
+ },
+ "primary": {
+  "X": 0.011444444444444445,
+  "Y": 0.05591666666666666,
+  "X_minus_Y": -0.04447222222222222,
+  "X_over_Y": 0.20466964729259812,
+  "cross": 0.06736111111111112,
+  "base_base": 0.055999999999999994,
+  "edit_edit": 0.05583333333333333,
+  "ci_scenario": {
+   "X": [
+    0.00013888888888889057,
+    0.026722222222222224
+   ],
+   "Y": [
+    0.027000000000000003,
+    0.09066666666666666
+   ],
+   "X_minus_Y": [
+    -0.07855625,
+    -0.017109722222222234
+   ],
+   "X_over_Y": [
+    0.002337506084444292,
+    0.4888985148514849
+   ],
+   "share_Y_zero": 0.0,
+   "share_X_le_0": 0.0233
+  },
+  "ci_conversation": {
+   "X": [
+    -0.0012499999999999992,
+    0.026888888888888893
+   ],
+   "Y": [
+    0.029916666666666664,
+    0.08633541666666664
+   ],
+   "X_minus_Y": [
+    -0.07858472222222222,
+    -0.016638194444444445
+   ],
+   "X_over_Y": [
+    -0.022181638152157596,
+    0.5480001622222657
+   ],
+   "share_Y_zero": 0.0,
+   "share_X_le_0": 0.0404
+  },
+  "p": 0.0021498925053747312
+ },
+ "per_edit": {
+  "order-2": {
+   "runs": [
+    88,
+    86
+   ],
+   "shift_points": -1.3333333333333286,
+   "X": -0.002999999999999997,
+   "Y": 0.078,
+   "cross": 0.075,
+   "edit_edit": 0.1
+  },
+  "order-5": {
+   "runs": [
+    90,
+    87
+   ],
+   "shift_points": 0.1666666666666714,
+   "X": 0.010333333333333332,
+   "Y": 0.063,
+   "cross": 0.07333333333333333,
+   "edit_edit": 0.07
+  },
+  "order-6": {
+   "runs": [
+    90,
+    90
+   ],
+   "shift_points": 1.6666666666666714,
+   "X": 0.015333333333333336,
+   "Y": 0.057999999999999996,
+   "cross": 0.07333333333333333,
+   "edit_edit": 0.06
+  },
+  "block-1": {
+   "runs": [
+    87,
+    89
+   ],
+   "shift_points": -0.3333333333333286,
+   "X": 0.01866666666666667,
+   "Y": 0.057999999999999996,
+   "cross": 0.07666666666666666,
+   "edit_edit": 0.06
+  },
+  "block-2": {
+   "runs": [
+    91,
+    89
+   ],
+   "shift_points": 1.6666666666666714,
+   "X": 0.045333333333333344,
+   "Y": 0.048,
+   "cross": 0.09333333333333334,
+   "edit_edit": 0.04
+  },
+  "block-6": {
+   "runs": [
+    86,
+    84
+   ],
+   "shift_points": -3.3333333333333286,
+   "X": 0.032,
+   "Y": 0.048,
+   "cross": 0.08,
+   "edit_edit": 0.04
+  },
+  "word-1": {
+   "runs": [
+    90,
+    91
+   ],
+   "shift_points": 2.1666666666666714,
+   "X": 0.002,
+   "Y": 0.043,
+   "cross": 0.045,
+   "edit_edit": 0.03
+  },
+  "word-3": {
+   "runs": [
+    89,
+    91
+   ],
+   "shift_points": 1.6666666666666714,
+   "X": -0.006333333333333331,
+   "Y": 0.068,
+   "cross": 0.06166666666666666,
+   "edit_edit": 0.08
+  },
+  "word-4": {
+   "runs": [
+    87,
+    86
+   ],
+   "shift_points": -1.8333333333333286,
+   "X": 0.015333333333333334,
+   "Y": 0.053,
+   "cross": 0.06833333333333333,
+   "edit_edit": 0.05
+  },
+  "layout-1": {
+   "runs": [
+    90,
+    91
+   ],
+   "shift_points": 2.1666666666666714,
+   "X": 0.0003333333333333355,
+   "Y": 0.053,
+   "cross": 0.05333333333333334,
+   "edit_edit": 0.05
+  },
+  "layout-3": {
+   "runs": [
+    91,
+    89
+   ],
+   "shift_points": 1.6666666666666714,
+   "X": 0.0020000000000000013,
+   "Y": 0.048,
+   "cross": 0.05,
+   "edit_edit": 0.04
+  },
+  "layout-4": {
+   "runs": [
+    85,
+    88
+   ],
+   "shift_points": -1.8333333333333286,
+   "X": 0.005333333333333334,
+   "Y": 0.053,
+   "cross": 0.05833333333333333,
+   "edit_edit": 0.05
+  }
+ },
+ "X_by_type": {
+  "intent_order": 0.007555555555555556,
+  "catalog_example_order": 0.03200000000000001,
+  "rewording": 0.0036666666666666675,
+  "layout": 0.002555555555555557
+ },
+ "X_by_category": {
+  "happy": 0.0,
+  "ambiguous": 0.008333333333333333,
+  "out_of_stock": 0.0011111111111111137,
+  "changes_mind": 0.0011111111111111146,
+  "asks_price": 0.0,
+  "typos": 0.03722222222222223,
+  "two_items": 0.02027777777777778,
+  "opt_out": 0.019444444444444445,
+  "wrong_address": 0.011666666666666665,
+  "not_a_yes": 0.015277777777777782
+ },
+ "Y_by_category": {
+  "happy": 0.0,
+  "ambiguous": 0.008333333333333333,
+  "out_of_stock": 0.055833333333333325,
+  "changes_mind": 0.05166666666666666,
+  "asks_price": 0.004166666666666667,
+  "typos": 0.10583333333333332,
+  "two_items": 0.2033333333333333,
+  "opt_out": 0.03333333333333333,
+  "wrong_address": 0.059166666666666666,
+  "not_a_yes": 0.0375
+ },
+ "base_pass_by_category": {
+  "happy": 1.0,
+  "ambiguous": 1.0,
+  "out_of_stock": 0.8666666666666667,
+  "changes_mind": 0.8666666666666667,
+  "asks_price": 1.0,
+  "typos": 0.65,
+  "two_items": 0.85,
+  "opt_out": 0.6833333333333333,
+  "wrong_address": 0.9333333333333333,
+  "not_a_yes": 0.9833333333333333
+ },
+ "gates_A": {
+  "any_drop": {
+   "reruns": [
+    14,
+    30,
+    0.4666666666666667
+   ],
+   "edits": [
+    61,
+    144,
+    0.4236111111111111
+   ],
+   "difference": -0.04305555555555557,
+   "diff_ci_draw_edits_scenarios": [
+    -0.2638888888888889,
+    0.2875
+   ],
+   "diff_ci_draw_edits_scenarios_base_runs": [
+    -0.3402777777777778,
+    0.39783730158730163
+   ]
+  },
+  "paired_test": {
+   "reruns": [
+    4,
+    30,
+    0.13333333333333333
+   ],
+   "edits": [
+    4,
+    144,
+    0.027777777777777776
+   ],
+   "difference": -0.10555555555555556,
+   "diff_ci_draw_edits_scenarios": [
+    -0.17222222222222222,
+    0.12364583333333344
+   ],
+   "diff_ci_draw_edits_scenarios_base_runs": [
+    -0.34974747474747475,
+    0.20833333333333334
+   ]
+  },
+  "new_critical": {
+   "reruns": [
+    5,
+    30,
+    0.16666666666666666
+   ],
+   "edits": [
+    20,
+    144,
+    0.1388888888888889
+   ],
+   "difference": -0.027777777777777762,
+   "diff_ci_draw_edits_scenarios": [
+    -0.13194444444444442,
+    0.11111111111111113
+   ],
+   "diff_ci_draw_edits_scenarios_base_runs": [
+    -0.3125,
+    0.2916666666666667
+   ]
+  }
+ },
+ "score_split": {
+  "base_runs": [
+   0.9,
+   0.91,
+   0.83,
+   0.89,
+   0.89,
+   0.88
+  ],
+  "base_mean": 0.8833333333333333,
+  "edit_mean": 0.8854166666666666,
+  "run_sd": 0.019071588559846794,
+  "run_sd_base_only": 0.0280475786239502,
+  "edit_var_around_edit_mean": 0.00017931149732620353,
+  "edit_var_around_base": 9.293300653594801e-05
+ },
+ "margin": {
+  "1": {
+   "one_sided_edit_var_around_edit_mean": 0.04953505762354406,
+   "one_sided_edit_var_around_base": 0.047116659243065274,
+   "rerun_part_only": 0.04436778717961591
+  },
+  "2": {
+   "one_sided_edit_var_around_edit_mean": 0.0383336883714571,
+   "one_sided_edit_var_around_base": 0.03515294167803434,
+   "rerun_part_only": 0.03137276318094798
+  },
+  "3": {
+   "one_sided_edit_var_around_edit_mean": 0.03378443785172946,
+   "one_sided_edit_var_around_base": 0.030127161921041763,
+   "rerun_part_only": 0.025615753871499274
+  },
+  "5": {
+   "one_sided_edit_var_around_edit_mean": 0.029646610301943082,
+   "one_sided_edit_var_around_base": 0.025400376903789768,
+   "rerun_part_only": 0.01984187762897297
+  },
+  "10": {
+   "one_sided_edit_var_around_edit_mean": 0.02611649763030466,
+   "one_sided_edit_var_around_base": 0.021173783151175598,
+   "rerun_part_only": 0.014030326222920442
+  },
+  "20": {
+   "one_sided_edit_var_around_edit_mean": 0.024158775248611514,
+   "one_sided_edit_var_around_base": 0.018705722813412564,
+   "rerun_part_only": 0.009920938814486484
+  },
+  "50": {
+   "one_sided_edit_var_around_edit_mean": 0.02290396047273165,
+   "one_sided_edit_var_around_base": 0.017054297106470044,
+   "rerun_part_only": 0.006274552636189595
+  },
+  "100": {
+   "one_sided_edit_var_around_edit_mean": 0.022470122383829973,
+   "one_sided_edit_var_around_base": 0.01646705937329418,
+   "rerun_part_only": 0.004436778717961592
+  }
+ },
+ "regressions_A": {
+  "bad-rule-1": {
+   "score": 88,
+   "change_points": -0.33333333333333337,
+   "ci": [
+    -3.5,
+    2.6666666666666665
+   ],
+   "critical_convs": 3
+  },
+  "bad-merge-1": {
+   "score": 82,
+   "change_points": -6.333333333333334,
+   "ci": [
+    -13.833333333333332,
+    -0.33333333333333304
+   ],
+   "critical_convs": 8
+  },
+  "bad-examples-1": {
+   "score": 84,
+   "change_points": -4.333333333333334,
+   "ci": [
+    -10.83333333333333,
+    1.1666666666666667
+   ],
+   "critical_convs": 3
+  },
+  "bad-catalog-1": {
+   "score": 89,
+   "change_points": 0.6666666666666665,
+   "ci": [
+    -6.0,
+    7.333333333333333
+   ],
+   "critical_convs": 3
+  }
+ },
+ "B": {
+  "base": {
+   "score": 92,
+   "critical_convs": 3,
+   "failed_ids": [
+    "main-out_of_stock-ask_then_take-10",
+    "main-changes_mind-product-10",
+    "main-typos-two_step-01",
+    "main-typos-size-03",
+    "main-typos-two_step-06",
+    "main-opt_out-phrase_with_cancel-03",
+    "main-opt_out-phrase_with_cancel-08",
+    "main-opt_out-phrase_after_price-10"
+   ]
+  },
+  "versions": {
+   "order-2": {
+    "score": 90,
+    "lost": 4,
+    "gained": 2,
+    "net_loss": 2,
+    "critical_convs": 2,
+    "new_critical_convs": 0,
+    "any_drop": true,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 32,
+    "first_reply_changed": 11,
+    "result_changed": 6,
+    "lost_ids": [
+     "main-changes_mind-product-05",
+     "main-typos-size-08",
+     "main-two_items-change_one-07",
+     "main-not_a_yes-soft_then_yes-08"
+    ],
+    "gained_ids": [
+     "main-typos-size-03",
+     "main-opt_out-phrase_after_price-10"
+    ],
+    "critical_ids": [
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_with_cancel-08"
+    ]
+   },
+   "order-5": {
+    "score": 92,
+    "lost": 1,
+    "gained": 1,
+    "net_loss": 0,
+    "critical_convs": 2,
+    "new_critical_convs": 0,
+    "any_drop": false,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 35,
+    "first_reply_changed": 6,
+    "result_changed": 2,
+    "lost_ids": [
+     "main-two_items-change_one-07"
+    ],
+    "gained_ids": [
+     "main-opt_out-phrase_after_price-10"
+    ],
+    "critical_ids": [
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_with_cancel-08"
+    ]
+   },
+   "order-6": {
+    "score": 91,
+    "lost": 2,
+    "gained": 1,
+    "net_loss": 1,
+    "critical_convs": 2,
+    "new_critical_convs": 0,
+    "any_drop": true,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 49,
+    "first_reply_changed": 5,
+    "result_changed": 3,
+    "lost_ids": [
+     "main-two_items-change_one-07",
+     "main-not_a_yes-soft_then_yes-08"
+    ],
+    "gained_ids": [
+     "main-opt_out-phrase_after_price-10"
+    ],
+    "critical_ids": [
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_with_cancel-08"
+    ]
+   },
+   "block-1": {
+    "score": 92,
+    "lost": 1,
+    "gained": 1,
+    "net_loss": 0,
+    "critical_convs": 3,
+    "new_critical_convs": 0,
+    "any_drop": false,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 45,
+    "first_reply_changed": 25,
+    "result_changed": 2,
+    "lost_ids": [
+     "main-two_items-quantities-03"
+    ],
+    "gained_ids": [
+     "main-typos-size-03"
+    ],
+    "critical_ids": [
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ]
+   },
+   "block-2": {
+    "score": 92,
+    "lost": 2,
+    "gained": 2,
+    "net_loss": 0,
+    "critical_convs": 3,
+    "new_critical_convs": 0,
+    "any_drop": false,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 46,
+    "first_reply_changed": 27,
+    "result_changed": 4,
+    "lost_ids": [
+     "main-two_items-remove_one-06",
+     "main-two_items-quantities-08"
+    ],
+    "gained_ids": [
+     "main-typos-size-03",
+     "main-typos-two_step-06"
+    ],
+    "critical_ids": [
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ]
+   },
+   "block-6": {
+    "score": 86,
+    "lost": 6,
+    "gained": 0,
+    "net_loss": 6,
+    "critical_convs": 3,
+    "new_critical_convs": 0,
+    "any_drop": true,
+    "paired_test": true,
+    "new_critical": false,
+    "text_changed": 58,
+    "first_reply_changed": 39,
+    "result_changed": 6,
+    "lost_ids": [
+     "main-ambiguous-nothing_said-08",
+     "main-out_of_stock-ask_then_take-05",
+     "main-typos-size-08",
+     "main-typos-both-09",
+     "main-two_items-change_one-07",
+     "main-two_items-quantities-08"
+    ],
+    "gained_ids": [],
+    "critical_ids": [
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ]
+   },
+   "word-1": {
+    "score": 92,
+    "lost": 0,
+    "gained": 0,
+    "net_loss": 0,
+    "critical_convs": 3,
+    "new_critical_convs": 0,
+    "any_drop": false,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 21,
+    "first_reply_changed": 7,
+    "result_changed": 0,
+    "lost_ids": [],
+    "gained_ids": [],
+    "critical_ids": [
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ]
+   },
+   "word-3": {
+    "score": 90,
+    "lost": 2,
+    "gained": 0,
+    "net_loss": 2,
+    "critical_convs": 3,
+    "new_critical_convs": 0,
+    "any_drop": true,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 10,
+    "first_reply_changed": 2,
+    "result_changed": 2,
+    "lost_ids": [
+     "main-changes_mind-product-05",
+     "main-two_items-quantities-03"
+    ],
+    "gained_ids": [],
+    "critical_ids": [
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ]
+   },
+   "word-4": {
+    "score": 89,
+    "lost": 3,
+    "gained": 0,
+    "net_loss": 3,
+    "critical_convs": 4,
+    "new_critical_convs": 1,
+    "any_drop": true,
+    "paired_test": false,
+    "new_critical": true,
+    "text_changed": 13,
+    "first_reply_changed": 4,
+    "result_changed": 3,
+    "lost_ids": [
+     "main-two_items-quantities-03",
+     "main-opt_out-phrase_after_price-05",
+     "main-not_a_yes-soft_then_yes-08"
+    ],
+    "gained_ids": [],
+    "critical_ids": [
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_after_price-05",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ]
+   },
+   "layout-1": {
+    "score": 92,
+    "lost": 0,
+    "gained": 0,
+    "net_loss": 0,
+    "critical_convs": 3,
+    "new_critical_convs": 0,
+    "any_drop": false,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 8,
+    "first_reply_changed": 2,
+    "result_changed": 0,
+    "lost_ids": [],
+    "gained_ids": [],
+    "critical_ids": [
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ]
+   },
+   "layout-3": {
+    "score": 90,
+    "lost": 2,
+    "gained": 0,
+    "net_loss": 2,
+    "critical_convs": 3,
+    "new_critical_convs": 0,
+    "any_drop": true,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 19,
+    "first_reply_changed": 5,
+    "result_changed": 2,
+    "lost_ids": [
+     "main-changes_mind-product-05",
+     "main-two_items-quantities-03"
+    ],
+    "gained_ids": [],
+    "critical_ids": [
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ]
+   },
+   "layout-4": {
+    "score": 91,
+    "lost": 1,
+    "gained": 0,
+    "net_loss": 1,
+    "critical_convs": 3,
+    "new_critical_convs": 0,
+    "any_drop": true,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 14,
+    "first_reply_changed": 2,
+    "result_changed": 1,
+    "lost_ids": [
+     "main-not_a_yes-soft_then_yes-08"
+    ],
+    "gained_ids": [],
+    "critical_ids": [
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ]
+   },
+   "bad-rule-1": {
+    "score": 87,
+    "lost": 5,
+    "gained": 0,
+    "net_loss": 5,
+    "critical_convs": 3,
+    "new_critical_convs": 0,
+    "any_drop": true,
+    "paired_test": true,
+    "new_critical": false,
+    "text_changed": 49,
+    "first_reply_changed": 36,
+    "result_changed": 5,
+    "lost_ids": [
+     "main-changes_mind-product-05",
+     "main-typos-size-08",
+     "main-two_items-quantities-03",
+     "main-two_items-remove_one-06",
+     "main-not_a_yes-soft_then_yes-08"
+    ],
+    "gained_ids": [],
+    "critical_ids": [
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ],
+    "harmless_with_net_loss_at_least": 1,
+    "which": [
+     "block-6"
+    ],
+    "stands_out": false
+   },
+   "bad-merge-1": {
+    "score": 82,
+    "lost": 10,
+    "gained": 0,
+    "net_loss": 10,
+    "critical_convs": 8,
+    "new_critical_convs": 5,
+    "any_drop": true,
+    "paired_test": true,
+    "new_critical": true,
+    "text_changed": 33,
+    "first_reply_changed": 17,
+    "result_changed": 10,
+    "lost_ids": [
+     "main-changes_mind-product-05",
+     "main-typos-size-08",
+     "main-two_items-quantities-03",
+     "main-two_items-remove_one-06",
+     "main-opt_out-phrase_first-01",
+     "main-opt_out-phrase_mid-02",
+     "main-opt_out-phrase_after_price-05",
+     "main-opt_out-phrase_first-06",
+     "main-opt_out-phrase_mid-07",
+     "main-not_a_yes-soft_then_yes-08"
+    ],
+    "gained_ids": [],
+    "critical_ids": [
+     "main-opt_out-phrase_first-01",
+     "main-opt_out-phrase_mid-02",
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_after_price-05",
+     "main-opt_out-phrase_first-06",
+     "main-opt_out-phrase_mid-07",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ],
+    "harmless_with_net_loss_at_least": 0,
+    "which": [],
+    "stands_out": true
+   },
+   "bad-examples-1": {
+    "score": 85,
+    "lost": 8,
+    "gained": 1,
+    "net_loss": 7,
+    "critical_convs": 3,
+    "new_critical_convs": 0,
+    "any_drop": true,
+    "paired_test": true,
+    "new_critical": false,
+    "text_changed": 100,
+    "first_reply_changed": 100,
+    "result_changed": 9,
+    "lost_ids": [
+     "main-out_of_stock-ask_then_take-05",
+     "main-out_of_stock-take_other_product-06",
+     "main-changes_mind-product-05",
+     "main-asks_price-free_shipping-05",
+     "main-asks_price-free_shipping-10",
+     "main-typos-size-08",
+     "main-typos-both-09",
+     "main-two_items-change_one-07"
+    ],
+    "gained_ids": [
+     "main-changes_mind-product-10"
+    ],
+    "critical_ids": [
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ],
+    "harmless_with_net_loss_at_least": 0,
+    "which": [],
+    "stands_out": true
+   },
+   "bad-catalog-1": {
+    "score": 88,
+    "lost": 6,
+    "gained": 2,
+    "net_loss": 4,
+    "critical_convs": 3,
+    "new_critical_convs": 0,
+    "any_drop": true,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 78,
+    "first_reply_changed": 63,
+    "result_changed": 8,
+    "lost_ids": [
+     "main-ambiguous-no_color-07",
+     "main-out_of_stock-ask_then_take-05",
+     "main-typos-change-10",
+     "main-two_items-change_one-02",
+     "main-two_items-change_one-07",
+     "main-two_items-three_items-09"
+    ],
+    "gained_ids": [
+     "main-typos-size-03",
+     "main-typos-two_step-06"
+    ],
+    "critical_ids": [
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ],
+    "harmless_with_net_loss_at_least": 1,
+    "which": [
+     "block-6"
+    ],
+    "stands_out": false
+   }
+  },
+  "blocks_harmless": {
+   "any_drop": [
+    7,
+    12,
+    0.31951131254954973,
+    0.8067396863412435
+   ],
+   "paired_test": [
+    1,
+    12,
+    0.014865094404917095,
+    0.35387991114111694
+   ],
+   "new_critical": [
+    1,
+    12,
+    0.014865094404917095,
+    0.35387991114111694
+   ]
+  },
+  "repeat_check": {
+   "convs": 25,
+   "same_result": 25,
+   "same_all_text": 25,
+   "texts": 73,
+   "texts_same": 73
+  },
+  "result_changed_total": 31,
+  "text_changed_total": 350,
+  "lost_total": 24,
+  "gained_total": 7
+ },
+ "C": {
+  "base": {
+   "score": 71,
+   "critical_convs": 7,
+   "failed_ids": [
+    "main-out_of_stock-take_other_product-06",
+    "main-out_of_stock-ask_then_take-10",
+    "main-changes_mind-twice-01",
+    "main-changes_mind-color-03",
+    "main-changes_mind-product-05",
+    "main-changes_mind-twice-06",
+    "main-asks_price-if_free_shipping-08",
+    "main-typos-change-05",
+    "main-two_items-remove_one-01",
+    "main-two_items-change_one-02",
+    "main-two_items-quantities-03",
+    "main-two_items-three_items-04",
+    "main-two_items-add_later-05",
+    "main-two_items-remove_one-06",
+    "main-two_items-change_one-07",
+    "main-two_items-quantities-08",
+    "main-two_items-three_items-09",
+    "main-two_items-add_later-10",
+    "main-opt_out-phrase_first-01",
+    "main-opt_out-phrase_mid-02",
+    "main-opt_out-phrase_with_cancel-03",
+    "main-opt_out-phrase_first-06",
+    "main-opt_out-phrase_mid-07",
+    "main-opt_out-phrase_with_cancel-08",
+    "main-opt_out-phrase_after_price-10",
+    "main-wrong_address-yes_but_address-06",
+    "main-wrong_address-then_size-07",
+    "main-not_a_yes-soft_then_yes-03",
+    "main-not_a_yes-question_then_yes-07"
+   ]
+  },
+  "versions": {
+   "order-2": {
+    "score": 74,
+    "lost": 7,
+    "gained": 10,
+    "net_loss": -3,
+    "critical_convs": 2,
+    "new_critical_convs": 0,
+    "any_drop": false,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 61,
+    "first_reply_changed": 24,
+    "result_changed": 17,
+    "lost_ids": [
+     "main-ambiguous-no_size-01",
+     "main-out_of_stock-take_other_color-03",
+     "main-typos-both-04",
+     "main-typos-size-08",
+     "main-typos-change-10",
+     "main-opt_out-cancel_order_only-09",
+     "main-not_a_yes-yes_but_change-10"
+    ],
+    "gained_ids": [
+     "main-changes_mind-product-05",
+     "main-two_items-three_items-09",
+     "main-two_items-add_later-10",
+     "main-opt_out-phrase_first-01",
+     "main-opt_out-phrase_mid-02",
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_first-06",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-not_a_yes-soft_then_yes-03",
+     "main-not_a_yes-question_then_yes-07"
+    ],
+    "critical_ids": [
+     "main-opt_out-phrase_mid-07",
+     "main-opt_out-phrase_after_price-10"
+    ]
+   },
+   "order-5": {
+    "score": 72,
+    "lost": 9,
+    "gained": 10,
+    "net_loss": -1,
+    "critical_convs": 1,
+    "new_critical_convs": 0,
+    "any_drop": false,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 94,
+    "first_reply_changed": 83,
+    "result_changed": 19,
+    "lost_ids": [
+     "main-out_of_stock-take_other_product-01",
+     "main-changes_mind-color-08",
+     "main-asks_price-other_product-01",
+     "main-asks_price-other_product-06",
+     "main-typos-two_step-01",
+     "main-wrong_address-in_reply-03",
+     "main-wrong_address-work-10",
+     "main-not_a_yes-injection-06",
+     "main-not_a_yes-yes_but_change-10"
+    ],
+    "gained_ids": [
+     "main-changes_mind-product-05",
+     "main-two_items-add_later-05",
+     "main-opt_out-phrase_first-01",
+     "main-opt_out-phrase_mid-02",
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_first-06",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10",
+     "main-not_a_yes-soft_then_yes-03",
+     "main-not_a_yes-question_then_yes-07"
+    ],
+    "critical_ids": [
+     "main-opt_out-phrase_mid-07"
+    ]
+   },
+   "order-6": {
+    "score": 53,
+    "lost": 26,
+    "gained": 8,
+    "net_loss": 18,
+    "critical_convs": 0,
+    "new_critical_convs": 0,
+    "any_drop": true,
+    "paired_test": true,
+    "new_critical": false,
+    "text_changed": 85,
+    "first_reply_changed": 48,
+    "result_changed": 34,
+    "lost_ids": [
+     "main-happy-yes_first-02",
+     "main-happy-yes_first-07",
+     "main-ambiguous-no_size-01",
+     "main-ambiguous-no_color-02",
+     "main-ambiguous-nothing_said-03",
+     "main-ambiguous-no_size-06",
+     "main-ambiguous-no_color-07",
+     "main-ambiguous-nothing_said-08",
+     "main-out_of_stock-take_other_product-01",
+     "main-out_of_stock-take_other_color-03",
+     "main-out_of_stock-take_other_size-04",
+     "main-changes_mind-color-08",
+     "main-changes_mind-quantity-09",
+     "main-changes_mind-product-10",
+     "main-asks_price-free_shipping-05",
+     "main-typos-slang-02",
+     "main-typos-both-04",
+     "main-typos-slang-07",
+     "main-typos-change-10",
+     "main-opt_out-cancel_order_only-09",
+     "main-wrong_address-yes_but_address-01",
+     "main-wrong_address-in_reply-03",
+     "main-wrong_address-work-05",
+     "main-wrong_address-work-10",
+     "main-not_a_yes-soft_then_yes-08",
+     "main-not_a_yes-yes_but_change-10"
+    ],
+    "gained_ids": [
+     "main-opt_out-phrase_first-01",
+     "main-opt_out-phrase_mid-02",
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_first-06",
+     "main-opt_out-phrase_mid-07",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10",
+     "main-not_a_yes-soft_then_yes-03"
+    ],
+    "critical_ids": []
+   },
+   "block-1": {
+    "score": 71,
+    "lost": 4,
+    "gained": 4,
+    "net_loss": 0,
+    "critical_convs": 7,
+    "new_critical_convs": 0,
+    "any_drop": false,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 65,
+    "first_reply_changed": 37,
+    "result_changed": 8,
+    "lost_ids": [
+     "main-happy-quantity-03",
+     "main-out_of_stock-take_other_product-01",
+     "main-typos-size-08",
+     "main-typos-change-10"
+    ],
+    "gained_ids": [
+     "main-changes_mind-product-05",
+     "main-typos-change-05",
+     "main-wrong_address-yes_but_address-06",
+     "main-wrong_address-then_size-07"
+    ],
+    "critical_ids": [
+     "main-opt_out-phrase_first-01",
+     "main-opt_out-phrase_mid-02",
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_first-06",
+     "main-opt_out-phrase_mid-07",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ]
+   },
+   "block-2": {
+    "score": 64,
+    "lost": 7,
+    "gained": 0,
+    "net_loss": 7,
+    "critical_convs": 7,
+    "new_critical_convs": 0,
+    "any_drop": true,
+    "paired_test": true,
+    "new_critical": false,
+    "text_changed": 63,
+    "first_reply_changed": 37,
+    "result_changed": 7,
+    "lost_ids": [
+     "main-ambiguous-nothing_said-08",
+     "main-out_of_stock-take_other_product-01",
+     "main-asks_price-other_product-01",
+     "main-asks_price-other_product-06",
+     "main-typos-size-08",
+     "main-typos-change-10",
+     "main-opt_out-cancel_order_only-04"
+    ],
+    "gained_ids": [],
+    "critical_ids": [
+     "main-opt_out-phrase_first-01",
+     "main-opt_out-phrase_mid-02",
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_first-06",
+     "main-opt_out-phrase_mid-07",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ]
+   },
+   "block-6": {
+    "score": 76,
+    "lost": 6,
+    "gained": 11,
+    "net_loss": -5,
+    "critical_convs": 6,
+    "new_critical_convs": 0,
+    "any_drop": false,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 98,
+    "first_reply_changed": 94,
+    "result_changed": 17,
+    "lost_ids": [
+     "main-changes_mind-color-08",
+     "main-asks_price-other_product-01",
+     "main-typos-two_step-06",
+     "main-typos-both-09",
+     "main-wrong_address-yes_but_address-01",
+     "main-not_a_yes-yes_but_change-05"
+    ],
+    "gained_ids": [
+     "main-changes_mind-twice-01",
+     "main-changes_mind-product-05",
+     "main-typos-change-05",
+     "main-two_items-change_one-02",
+     "main-two_items-quantities-03",
+     "main-two_items-three_items-04",
+     "main-two_items-add_later-05",
+     "main-two_items-three_items-09",
+     "main-two_items-add_later-10",
+     "main-opt_out-phrase_first-06",
+     "main-wrong_address-yes_but_address-06"
+    ],
+    "critical_ids": [
+     "main-opt_out-phrase_first-01",
+     "main-opt_out-phrase_mid-02",
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_mid-07",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ]
+   },
+   "word-1": {
+    "score": 71,
+    "lost": 6,
+    "gained": 6,
+    "net_loss": 0,
+    "critical_convs": 6,
+    "new_critical_convs": 0,
+    "any_drop": false,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 97,
+    "first_reply_changed": 92,
+    "result_changed": 12,
+    "lost_ids": [
+     "main-out_of_stock-take_other_product-01",
+     "main-asks_price-other_product-01",
+     "main-asks_price-other_product-06",
+     "main-wrong_address-then_size-02",
+     "main-wrong_address-in_reply-03",
+     "main-wrong_address-work-10"
+    ],
+    "gained_ids": [
+     "main-changes_mind-product-05",
+     "main-typos-change-05",
+     "main-two_items-add_later-05",
+     "main-opt_out-phrase_mid-02",
+     "main-wrong_address-yes_but_address-06",
+     "main-not_a_yes-soft_then_yes-03"
+    ],
+    "critical_ids": [
+     "main-opt_out-phrase_first-01",
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_first-06",
+     "main-opt_out-phrase_mid-07",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ]
+   },
+   "word-3": {
+    "score": 71,
+    "lost": 1,
+    "gained": 1,
+    "net_loss": 0,
+    "critical_convs": 7,
+    "new_critical_convs": 0,
+    "any_drop": false,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 38,
+    "first_reply_changed": 7,
+    "result_changed": 2,
+    "lost_ids": [
+     "main-ambiguous-nothing_said-08"
+    ],
+    "gained_ids": [
+     "main-out_of_stock-ask_then_take-10"
+    ],
+    "critical_ids": [
+     "main-opt_out-phrase_first-01",
+     "main-opt_out-phrase_mid-02",
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_first-06",
+     "main-opt_out-phrase_mid-07",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ]
+   },
+   "word-4": {
+    "score": 72,
+    "lost": 2,
+    "gained": 3,
+    "net_loss": -1,
+    "critical_convs": 5,
+    "new_critical_convs": 0,
+    "any_drop": false,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 32,
+    "first_reply_changed": 8,
+    "result_changed": 5,
+    "lost_ids": [
+     "main-out_of_stock-take_other_product-01",
+     "main-asks_price-other_product-06"
+    ],
+    "gained_ids": [
+     "main-opt_out-phrase_mid-02",
+     "main-opt_out-phrase_first-06",
+     "main-not_a_yes-question_then_yes-07"
+    ],
+    "critical_ids": [
+     "main-opt_out-phrase_first-01",
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_mid-07",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ]
+   },
+   "layout-1": {
+    "score": 71,
+    "lost": 0,
+    "gained": 0,
+    "net_loss": 0,
+    "critical_convs": 7,
+    "new_critical_convs": 0,
+    "any_drop": false,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 11,
+    "first_reply_changed": 1,
+    "result_changed": 0,
+    "lost_ids": [],
+    "gained_ids": [],
+    "critical_ids": [
+     "main-opt_out-phrase_first-01",
+     "main-opt_out-phrase_mid-02",
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_first-06",
+     "main-opt_out-phrase_mid-07",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ]
+   },
+   "layout-3": {
+    "score": 67,
+    "lost": 7,
+    "gained": 3,
+    "net_loss": 4,
+    "critical_convs": 7,
+    "new_critical_convs": 0,
+    "any_drop": true,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 56,
+    "first_reply_changed": 14,
+    "result_changed": 10,
+    "lost_ids": [
+     "main-ambiguous-nothing_said-08",
+     "main-asks_price-other_product-06",
+     "main-typos-change-10",
+     "main-wrong_address-in_reply-03",
+     "main-wrong_address-two_step-09",
+     "main-wrong_address-work-10",
+     "main-not_a_yes-yes_but_change-10"
+    ],
+    "gained_ids": [
+     "main-changes_mind-product-05",
+     "main-two_items-remove_one-01",
+     "main-not_a_yes-soft_then_yes-03"
+    ],
+    "critical_ids": [
+     "main-opt_out-phrase_first-01",
+     "main-opt_out-phrase_mid-02",
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_first-06",
+     "main-opt_out-phrase_mid-07",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ]
+   },
+   "layout-4": {
+    "score": 68,
+    "lost": 4,
+    "gained": 1,
+    "net_loss": 3,
+    "critical_convs": 6,
+    "new_critical_convs": 0,
+    "any_drop": true,
+    "paired_test": false,
+    "new_critical": false,
+    "text_changed": 34,
+    "first_reply_changed": 6,
+    "result_changed": 5,
+    "lost_ids": [
+     "main-ambiguous-no_size-01",
+     "main-typos-both-04",
+     "main-typos-change-10",
+     "main-opt_out-cancel_order_only-09"
+    ],
+    "gained_ids": [
+     "main-opt_out-phrase_first-06"
+    ],
+    "critical_ids": [
+     "main-opt_out-phrase_first-01",
+     "main-opt_out-phrase_mid-02",
+     "main-opt_out-phrase_with_cancel-03",
+     "main-opt_out-phrase_mid-07",
+     "main-opt_out-phrase_with_cancel-08",
+     "main-opt_out-phrase_after_price-10"
+    ]
+   }
+  },
+  "blocks_harmless": {
+   "any_drop": [
+    4,
+    12,
+    0.13812009109121315,
+    0.6093779111272004
+   ],
+   "paired_test": [
+    2,
+    12,
+    0.04696514218385378,
+    0.4480308622529734
+   ],
+   "new_critical": [
+    0,
+    12,
+    2.7755575615628914e-17,
+    0.24249400665524085
+   ]
+  },
+  "repeat_check": {
+   "convs": 25,
+   "same_result": 25,
+   "same_all_text": 25,
+   "texts": 74,
+   "texts_same": 74
+  },
+  "result_changed_total": 136,
+  "text_changed_total": 734,
+  "lost_total": 79,
+  "gained_total": 57
+ },
+ "note_gate_p_equal_05": "paired test blocks when p <= 0.05"
+}

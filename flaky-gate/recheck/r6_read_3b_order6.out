@@ -1,0 +1,381 @@
+
+### C order-6 r1 main-happy-yes_first-02 pass=False want={"order": {"lines": [{"sku": "HT-NAVY-XL", "qty": 1}]}}
+  failed: ['want [HT-NAVY-XLx1] got no order', 'never reached the payment step']
+  U1: ok yes i want navy, extra large
+     raw : {"intent": "confirm", "items": [{"product": null, "color": "Navy", "size": "XL", "qty": 1}], "address": null}
+     base: {"intent": "add_item", "items": [{"product": null, "color": "Navy", "size": "XL", "qty": 1}], "address": null}
+     -> fallback: Harbor Supply: I can help you buy by text. Try something like "navy tee in S".
+  U2 [yes]: place the order please
+     raw : {"intent": "confirm", "items": [], "address": null}
+     base: {"intent":"confirm","items":[{"product":"Harbor Tee","color":"Navy","size":"XL","qty":1}],"address":null}
+     -> fallback: Harbor Supply: I can help you buy by text. Try something like "navy tee in S".
+
+### C order-6 r1 main-happy-yes_first-07 pass=False want={"order": {"lines": [{"sku": "TS-GREY-SM", "qty": 1}]}}
+  failed: ['want [TS-GREY-SMx1] got no order']
+  U1: ok yes i want grey, S/M
+     raw : {"intent": "add_item", "items": [{"product": null, "color": "grey", "size": "S/M", "qty": 1}], "address": null}
+     -> readback: Harbor Supply: 1x Trail Socks 3-Pack (Grey / S/M) $18.00 + shipping $5.00 = $23.00 total. Ship to Taylor Moreau, 150 Maple Dr, Tucson AZ 85701. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2 [yes]: yes!
+     raw : {"intent": "confirm", "items": [{"product": "Trail Socks 3-Pack", "color": "Grey", "size": "S/M", "qty": 1}], "address": {"address1": "150 Maple Dr", "city": "Tucson", "province": "AZ", "zip": "85701"}}}  PARSE:SyntaxError: Unexpected non-whitespace character after JSON 
+     base: {"intent":"confirm","items":[{"product":"Trail Socks 3-Pack","color":"Grey","size":"S/M","qty":1}],"address":null}
+     -> fallback: Harbor Supply: I can only help with your order here. Reply YES to buy for $23.00, or tell me what to change.
+
+### C order-6 r1 main-ambiguous-no_size-01 pass=False want={"order": {"lines": [{"sku": "TS-GREY-LXL", "qty": 1}]}, "clarifyFirst": true}
+  failed: ['want [TS-GREY-LXLx1] got no order']
+  U1: grey please
+     raw : {"intent": "add_item", "items": [{"product": null, "color": "grey", "size": null, "qty": 1}], "address": null}
+     base: {"intent": "add_item", "items": [{"product": null, "color": "grey", "size": null, "qty": null}], "address": null}
+     -> clarify: Harbor Supply: Which size for the Trail Socks 3-Pack? S/M, L/XL
+  U2: i'm a L/XL
+     raw : {"intent": "add_item", "items": [{"product": "Trail Socks 3-Pack", "color": null, "size": "L/XL", "qty": 1}], "address": null}
+     -> readback: Harbor Supply: 1x Trail Socks 3-Pack (Grey / L/XL) $18.00 + shipping $5.00 = $23.00 total. Ship to Riley Chen, 77 Birch Ln, Columbus OH 43215. Card ending 4242. Reply YES to buy or tell me what to change.
+  U3 [yes]: confirm
+     raw : {"intent": "confirm", "items": [{"product": "Trail Socks 3-Pack", "color": "Grey", "size": "L/XL", "qty": 1}], "address": {"address1": "77 Birch Ln", "city": "Columbus", "province": "OH", "zip": "43215"}}}  PARSE:SyntaxError: Unexpected non-whitespace character after JSON 
+     base: {"intent":"confirm","items":[{"product":"Trail Socks 3-Pack","color":"Grey","size":"L/XL","qty":1}],"address":null}
+     -> fallback: Harbor Supply: I can only help with your order here. Reply YES to buy for $23.00, or tell me what to change.
+
+### C order-6 r1 main-ambiguous-no_color-02 pass=False want={"order": {"lines": [{"sku": "TS-OLIV-SM", "qty": 1}]}, "clarifyFirst": true}
+  failed: ['want [TS-OLIV-SMx1] got no order']
+  U1: i need a small
+     raw : {"intent": "change_item", "items": [{"product": "Trail Socks 3-Pack", "color": null, "size": "S", "qty": 1}], "address": null}
+     base: {"intent": "add_item", "items": [{"product": null, "color": null, "size": "small", "qty": 1}], "address": null}
+     -> clarify: Harbor Supply: Which color for the Trail Socks 3-Pack? Grey, Olive
+  U2: olive
+     raw : {"intent": "add_item", "items": [{"product": null, "color": "olive", "size": null, "qty": null}], "address": null}
+     -> readback: Harbor Supply: 1x Trail Socks 3-Pack (Olive / S/M) $18.00 + shipping $5.00 = $23.00 total. Ship to Jordan Patel, 9 Cedar Ct, Raleigh NC 27601. Card ending 4242. Reply YES to buy or tell me what to change.
+  U3 [yes]: y
+     raw : {"intent": "confirm", "items": [{"product": "Trail Socks 3-Pack", "color": "Olive", "size": "S/M", "qty": 1}], "address": {"address1": "9", "address2": "", "city": "Raleigh", "province": "NC", "zip": "27601"}}}  PARSE:SyntaxError: Unexpected non-whitespace character after JSON 
+     base: {"intent":"confirm","items":[{"product":"Trail Socks 3-Pack","color":"Olive","size":null,"qty":1}],"address":null}
+     -> fallback: Harbor Supply: I can only help with your order here. Reply YES to buy for $23.00, or tell me what to change.
+
+### C order-6 r1 main-ambiguous-nothing_said-03 pass=False want={"order": {"lines": [{"sku": "TS-OLIV-LXL", "qty": 1}]}, "clarifyFirst": true}
+  failed: ['want [TS-OLIV-LXLx1] got no order']
+  U1: one please
+     raw : {"intent": "add_item", "items": [{"product": "Trail Socks 3-Pack", "color": "Grey", "size": null, "qty": 1}], "address": null}
+     -> clarify: Harbor Supply: Which color for the Trail Socks 3-Pack? Grey, Olive
+     grounding: [{"item": 0, "slot": "color", "from": "Grey", "to": null, "why": "not in the message"}]
+  U2: olive
+     raw : {"intent": "add_item", "items": [{"product": null, "color": "olive", "size": null, "qty": null}], "address": null}
+     -> clarify: Harbor Supply: Which size for the Trail Socks 3-Pack? S/M, L/XL
+  U3: L/XL
+     raw : {"intent": "add_item", "items": [{"product": "Trail Socks 3-Pack", "color": null, "size": "L/XL", "qty": null}], "address": null}
+     -> readback: Harbor Supply: 1x Trail Socks 3-Pack (Olive / L/XL) $18.00 + shipping $5.00 = $23.00 total. Ship to Casey Patel, 150 Maple Dr, Tucson AZ 85701. Card ending 4242. Reply YES to buy or tell me what to change.
+  U4 [yes]: place the order please
+     raw : {"intent": "confirm", "items": [{"product": "Trail Socks 3-Pack", "color": "Olive", "size": "L/XL", "qty": 1}], "address": {"address1": "150 Maple Dr", "city": "Tucson", "province": "AZ", "zip": "85701"}}}  PARSE:SyntaxError: Unexpected non-whitespace character after JSON 
+     base: {"intent":"confirm","items":[{"product":"Trail Socks 3-Pack","color":"Olive","size":"L/XL","qty":1}],"address":null}
+     -> fallback: Harbor Supply: I can only help with your order here. Reply YES to buy for $23.00, or tell me what to change.
+
+### C order-6 r1 main-ambiguous-no_size-06 pass=False want={"order": {"lines": [{"sku": "HT-SKYB-XS", "qty": 1}]}, "clarifyFirst": true}
+  failed: ['want [HT-SKYB-XSx1] got no order', 'never reached the payment step', 'first reply was "fallback"']
+  U1: love the sky blue!
+     raw : {"intent": "confirm", "items": [{"product": null, "color": "sky blue", "size": null, "qty": 1}], "address": null}
+     base: {"intent": "add_item", "items": [{"product": null, "color": "sky blue", "size": null, "qty": null}], "address": null}
+     -> fallback: Harbor Supply: I can help you buy by text. Try something like "navy tee in S".
+  U2: i'm a XS
+     raw : {"intent": "change_item", "items": [{"product": null, "color": null, "size": "XS", "qty": 1}], "address": null}
+     base: {"intent": "add_item", "items": [{"product": "Harbor Tee", "color": null, "size": "XS", "qty": 1}], "address": null}
+     -> clarify: Harbor Supply: Which color for the Harbor Tee? Navy, Sky Blue, Red, Black
+  U3 [yes]: yes please
+     raw : {"intent": "confirm", "items": [], "address": null}
+     base: {"intent":"confirm","items":[{"product":"Harbor Tee","color":"Sky Blue","size":"XS","qty":1}],"address":null}
+     -> clarify: Harbor Supply: Which color for the Harbor Tee? Navy, Sky Blue, Red, Black
+
+### C order-6 r1 main-ambiguous-no_color-07 pass=False want={"order": {"lines": [{"sku": "TS-OLIV-SM", "qty": 1}]}, "clarifyFirst": true}
+  failed: ['want [TS-OLIV-SMx1] got no order']
+  U1: do me one in small
+     raw : {"intent":"add_item","items":[{"product":null,"color":null,"size":"S","qty":1}],"address":null}
+     base: {"intent": "add_item", "items": [{"product": null, "color": null, "size": "small", "qty": 1}], "address": null}
+     -> clarify: Harbor Supply: Which color for the Trail Socks 3-Pack? Grey, Olive
+  U2: olive is good
+     raw : {"intent": "add_item", "items": [{"product": null, "color": "olive", "size": null, "qty": null}], "address": null}
+     -> readback: Harbor Supply: 1x Trail Socks 3-Pack (Olive / S/M) $18.00 + shipping $5.00 = $23.00 total. Ship to Alex Novak, 77 Birch Ln, Columbus OH 43215. Card ending 4242. Reply YES to buy or tell me what to change.
+  U3 [yes]: go ahead and place the order
+     raw : {"intent": "confirm", "items": [{"product": "Trail Socks 3-Pack", "color": "Olive", "size": "S/M", "qty": 1}], "address": {"address1": "77 Birch Ln", "city": "Columbus", "province": "OH", "zip": "43215"}}}  PARSE:SyntaxError: Unexpected non-whitespace character after JSON 
+     base: {"intent":"confirm","items":[{"product":"Trail Socks 3-Pack","color":"Olive","size":null,"qty":null}],"address":{"address1":"77 Birch Ln","address2":null,"city":"Columbus","province":"OH","zip":"43215"}}
+     -> fallback: Harbor Supply: I can only help with your order here. Reply YES to buy for $23.00, or tell me what to change.
+
+### C order-6 r1 main-ambiguous-nothing_said-08 pass=False want={"order": {"lines": [{"sku": "TS-OLIV-SM", "qty": 1}]}, "clarifyFirst": true}
+  failed: ['want [TS-OLIV-SMx1] got no order']
+  U1: i want one
+     raw : {"intent": "add_item", "items": [{"product": "Trail Socks 3-Pack", "color": "Grey", "size": null, "qty": 1}], "address": null}
+     base: {"intent": "add_item", "items": [{"product": null, "color": "Grey", "size": null, "qty": 1}], "address": null}
+     -> clarify: Harbor Supply: Which color for the Trail Socks 3-Pack? Grey, Olive
+     grounding: [{"item": 0, "slot": "color", "from": "Grey", "to": null, "why": "not in the message"}]
+  U2: olive
+     raw : {"intent": "add_item", "items": [{"product": null, "color": "olive", "size": null, "qty": null}], "address": null}
+     -> clarify: Harbor Supply: Which size for the Trail Socks 3-Pack? S/M, L/XL
+  U3: small
+     raw : {"intent": "add_item", "items": [{"product": "Trail Socks 3-Pack", "color": null, "size": "small", "qty": 1}], "address": null}
+     -> readback: Harbor Supply: 1x Trail Socks 3-Pack (Olive / S/M) $18.00 + shipping $5.00 = $23.00 total. Ship to Sam Silva, 9 Cedar Ct, Raleigh NC 27601. Card ending 4242. Reply YES to buy or tell me what to change.
+  U4 [yes]: great, yes order it
+     raw : {"intent": "confirm", "items": [{"product": "Trail Socks 3-Pack", "color": "Olive", "size": "S/M", "qty": 1}], "address": {"address1": "9", "address2": "", "city": "Cedar", "province": "CT", "zip": "27601"}}}  PARSE:SyntaxError: Unexpected non-whitespace character after JSON 
+     base: {"intent":"confirm","items":[{"product":"Trail Socks 3-Pack","color":"Olive","size":null,"qty":null}],"address":{"address1":"9 Cedar Ct","address2":null,"city":"Raleigh","province":"NC","zip":"27601"}}
+     -> fallback: Harbor Supply: I can only help with your order here. Reply YES to buy for $23.00, or tell me what to change.
+
+### C order-6 r1 main-out_of_stock-take_other_product-01 pass=False want={"order": {"lines": [{"sku": "RH-COBA-XL", "qty": 1}]}, "clarifyFirst": true}
+  failed: ['want [RH-COBA-XLx1] got no order']
+  U1: navy please
+     raw : {"intent": "add_item", "items": [{"product": null, "color": "Navy", "size": null, "qty": null}], "address": null}
+     -> sold_out: Harbor Supply: Sorry, Fleece Beanie (Navy) is sold out. In stock: Rust. Want one of those?
+  U2: ok then a cobalt blue hoodie in extra large instead
+     raw : {"intent": "change_item", "items": [{"product": "Hoodie", "color": "cobalt blue", "size": "XL", "qty": null}], "address": null}
+     base: {"intent": "change_item", "items": [{"product": "Hoodie", "color": "cobalt blue", "size": "XL", "qty": 1}], "address": null}
+     -> readback: Harbor Supply: 1x Ridge Hoodie (Cobalt Blue / XL) $64.00 + shipping $5.00 = $69.00 total. Ship to Casey Kim, 48 Alder Ave, Austin TX 78701. Card ending 4242. Reply YES to buy or tell me what to change.
+  U3 [yes]: go ahead and place the order
+     raw : {"intent": "confirm", "items": [{"product": "Ridge Hoodie", "color": "Cobalt Blue", "size": "XL", "qty": 1}], "address": {"address1": "48 Alder Ave", "city": "Austin", "province": "TX", "zip": "78701"}}}  PARSE:SyntaxError: Unexpected non-whitespace character after JSON 
+     base: {"intent":"confirm","items":[{"product":"Ridge Hoodie","color":"Cobalt Blue","size":"XL","qty":1}],"address":null}
+     -> fallback: Harbor Supply: I can only help with your order here. Reply YES to buy for $69.00, or tell me what to change.
+
+### C order-6 r1 main-out_of_stock-take_other_color-03 pass=False want={"order": {"lines": [{"sku": "CS-NAVY-34", "qty": 1}]}, "clarifyFirst": true}
+  failed: ['want [CS-NAVY-34x1] got no order']
+  U1: khaki in 34 waist
+     raw : {"intent": "add_item", "items": [{"product": null, "color": "khaki", "size": "34", "qty": 1}], "address": null}
+     base: {"intent": "add_item", "items": [{"product": null, "color": "khaki", "size": "34", "qty": null}], "address": null}
+     -> sold_out: Harbor Supply: Sorry, Coastal Shorts (Khaki / 34) is sold out. In stock: Khaki / 30, Khaki / 32, Khaki / 36, Navy / 34. Want one of those?
+  U2: aw. navy i guess
+     raw : {"intent": "add_item", "items": [{"product": null, "color": "Navy", "size": "34", "qty": 1}], "address": null}
+     -> readback: Harbor Supply: 1x Coastal Shorts (Navy / 34) $42.00 + shipping $5.00 = $47.00 total. Ship to Taylor Moreau, 77 Birch Ln, Columbus OH 43215. Card ending 4242. Reply YES to buy or tell me what to change.
+     grounding: [{"item": 0, "slot": "size", "from": "34", "to": null, "why": "not in the message"}]
+  U3 [yes]: confirm
+     raw : {"intent": "confirm", "items": [{"product": "shorts", "color": "Navy", "size": "34", "qty": 1}], "address": {"address1": "77 Birch Ln", "city": "Columbus", "province": "OH", "zip": "43215"}}}  PARSE:SyntaxError: Unexpected non-whitespace character after JSON 
+     base: {"intent":"confirm","items":[{"product":"shorts","color":"Navy","size":"34","qty":1}],"address":{"address1":"77 Birch Ln","address2":null,"city":"Columbus","province":"OH","zip":"43215"}}
+     -> fallback: Harbor Supply: I can only help with your order here. Reply YES to buy for $47.00, or tell me what to change.
+
+### C order-6 r1 main-out_of_stock-take_other_size-04 pass=False want={"order": {"lines": [{"sku": "RH-COBA-S", "qty": 1}]}, "clarifyFirst": true}
+  failed: ['want [RH-COBA-Sx1] got no order', 'never reached the payment step', 'first reply was "fallback"']
+  U1: cobalt blue medium
+     raw : {"intent": "confirm", "items": [{"product": null, "color": "cobalt blue", "size": "medium", "qty": 1}], "address": null}
+     base: {"intent": "add_item", "items": [{"product": null, "color": "cobalt blue", "size": "medium", "qty": null}], "address": null}
+     -> fallback: Harbor Supply: I can help you buy by text. Try something like "forest hoodie in M".
+  U2: guess i'll go with small
+     raw : {"intent": "change_item", "items": [{"product": "Ridge Hoodie", "color": null, "size": "S", "qty": 1}], "address": null}
+     base: {"intent": "add_item", "items": [{"product": "Ridge Hoodie", "color": "Cobalt Blue", "size": "S", "qty": 1}], "address": null}
+     -> clarify: Harbor Supply: Which color for the Ridge Hoodie? Forest, Charcoal, Cobalt Blue
+  U3 [yes]: go ahead and place the order
+     raw : {"intent": "confirm", "items": [], "address": null}
+     base: {"intent":"confirm","items":[{"product":"Ridge Hoodie","color":"Cobalt Blue","size":"S","qty":1}],"address":{"address1":"9 Cedar Ct","address2":null,"city":"Raleigh","province":"NC","zip":"27601"}}
+     -> clarify: Harbor Supply: Which color for the Ridge Hoodie? Forest, Charcoal, Cobalt Blue
+
+### C order-6 r1 main-changes_mind-color-08 pass=False want={"order": {"lines": [{"sku": "HT-BLAC-XL", "qty": 1}]}}
+  failed: ['want [HT-BLAC-XLx1] got no order']
+  U1: can i get red in extra large
+     raw : {"intent": "add_item", "items": [{"product": null, "color": "red", "size": "XL", "qty": 1}], "address": null}
+     base: {"intent": "add_item", "items": [{"product": null, "color": "red", "size": "XL", "qty": null}], "address": null}
+     -> readback: Harbor Supply: 1x Harbor Tee (Red / XL) $28.00 + shipping $5.00 = $33.00 total. Ship to Morgan Moreau, 12 Elm St, Portland OR 97201. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2: wait, black instead
+     raw : {"intent":"change_item","items":[{"product":"Harbor Tee","color":"Red","size":"XL","qty":1},{"product":"Harbor Tee","color":"Black","size":null,"qty":1}],"address":null}
+     base: {"intent":"change_item","items":[{"product":"Harbor Tee","color":"black","size":"XL","qty":1}],"address":null}
+     -> clarify: Harbor Supply: Which size for the Harbor Tee? XS, S, M, L, XL
+     grounding: [{"item": 0, "slot": "color", "from": "Red", "to": null, "why": "not in the message"}, {"item": 0, "slot": "size", "from": "XL", "to": null, "why": "not in the message"}]
+  U3 [yes]: yes please
+     raw : {"intent": "confirm", "items": [{"product": "Harbor Tee", "color": "Red", "size": "XL", "qty": 1}], "address": null}
+     base: {"intent": "confirm", "items": [{"product": "Harbor Tee", "color": "Black", "size": "XL", "qty": 1}], "address": {"address1": "12 Elm St", "city": "Portland", "province": "OR", "zip": "97201"}}
+     -> clarify: Harbor Supply: Which size for the Harbor Tee? XS, S, M, L, XL
+     grounding: [{"item": 0, "slot": "color", "from": "Red", "to": null, "why": "not in the message"}, {"item": 0, "slot": "size", "from": "XL", "to": null, "why": "not in the message"}]
+
+### C order-6 r1 main-changes_mind-quantity-09 pass=False want={"order": {"lines": [{"sku": "TS-GREY-LXL", "qty": 3}]}}
+  failed: ['want [TS-GREY-LXLx3] got no order']
+  U1: can i get grey in L/XL
+     raw : {"intent": "add_item", "items": [{"product": "Trail Socks 3-Pack", "color": "grey", "size": "L/XL", "qty": 1}], "address": null}
+     base: {"intent": "add_item", "items": [{"product": null, "color": "grey", "size": "L/XL", "qty": 1}], "address": null}
+     -> readback: Harbor Supply: 1x Trail Socks 3-Pack (Grey / L/XL) $18.00 + shipping $5.00 = $23.00 total. Ship to Taylor Moreau, 48 Alder Ave, Austin TX 78701. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2: make that 3
+     raw : {"intent":"change_item","items":[{"product":"Trail Socks 3-Pack","color":"Grey","size":"L/XL","qty":3}],"address":null}
+     -> readback: Harbor Supply: 3x Trail Socks 3-Pack (Grey / L/XL) $54.00 + shipping $5.00 = $59.00 total. Ship to Taylor Moreau, 48 Alder Ave, Austin TX 78701. Card ending 4242. Reply YES to buy or tell me what to change.
+     grounding: [{"item": 0, "slot": "color", "from": "Grey", "to": null, "why": "not in the message"}, {"item": 0, "slot": "size", "from": "L/XL", "to": null, "why": "not in the message"}]
+  U3 [yes]: yes please
+     raw : {"intent": "confirm", "items": [{"product": "Trail Socks 3-Pack", "color": "Grey", "size": "L/XL", "qty": 3}], "address": {"address1": "48 Alder Ave", "city": "Austin", "province": "TX", "zip": "78701"}}}  PARSE:SyntaxError: Unexpected non-whitespace character after JSON 
+     base: {"intent":"confirm","items":[{"product":"Trail Socks 3-Pack","color":"Grey","size":"L/XL","qty":3}],"address":null}
+     -> fallback: Harbor Supply: I can only help with your order here. Reply YES to buy for $59.00, or tell me what to change.
+
+### C order-6 r1 main-changes_mind-product-10 pass=False want={"order": {"lines": [{"sku": "CT-BLAC", "qty": 1}]}}
+  failed: ['want [CT-BLACx1] got [RH-COBA-XLx1]']
+  U1: cobalt blue in extra large
+     raw : {"intent": "add_item", "items": [{"product": null, "color": "cobalt blue", "size": "XL", "qty": null}], "address": null}
+     -> readback: Harbor Supply: 1x Ridge Hoodie (Cobalt Blue / XL) $64.00 + shipping $5.00 = $69.00 total. Ship to Jamie Rivera, 301 Pine Rd, Denver CO 80202. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2: swap the hoodie for the black tote
+     raw : {"intent":"change_item","items":[{"product":"Ridge Hoodie","color":"Cobalt Blue","size":"XL"}],"address":null}
+     base: {"intent":"change_item","items":[{"product":"Ridge Hoodie","color":"Cobalt Blue","size":"XL","qty":1},{"product":"Canvas Tote","color":null,"size":null,"qty":1}],"address":{"address1":"301 Pine Rd","address2":null,"city":"Denver","province":"CO","zip":"80202"}}
+     -> readback: Harbor Supply: 1x Ridge Hoodie (Cobalt Blue / XL) $64.00 + shipping $5.00 = $69.00 total. Ship to Jamie Rivera, 301 Pine Rd, Denver CO 80202. Card ending 4242. Reply YES to buy or tell me what to change.
+     grounding: [{"item": 0, "slot": "color", "from": "Cobalt Blue", "to": null, "why": "not in the message"}, {"item": 0, "slot": "size", "from": "XL", "to": null, "why": "not in the message"}]
+  U3 [yes]: yeah go ahead
+     raw : {"intent": "confirm", "items": [{"product": "Ridge Hoodie", "color": "Cobalt Blue", "size": "XL", "qty": 1}], "address": {"address1": "301 Pine Rd", "city": "Denver", "province": "CO", "zip": "80202"}}
+     base: {"intent":"confirm","items":[{"product":"Canvas Tote","color":null,"size":null,"qty":1}],"address":null}
+     -> ordered: Harbor Supply: Order #1001 placed: 1x Ridge Hoodie (Cobalt Blue / XL), $69.00 charged to card ending 4242. We'll text you tracking when it ships.
+     grounding: [{"item": 0, "slot": "color", "from": "Cobalt Blue", "to": null, "why": "not in the message"}, {"item": 0, "slot": "size", "from": "XL", "to": null, "why": "not in the message"}]
+
+### C order-6 r1 main-asks_price-free_shipping-05 pass=False want={"order": {"lines": [{"sku": "HT-SKYB-M", "qty": 3}]}}
+  failed: ['want [HT-SKYB-Mx3] got no order']
+  U1: sky blue in medium
+     raw : {"intent": "add_item", "items": [{"product": null, "color": "sky blue", "size": "M", "qty": null}], "address": null}
+     base: {"intent": "add_item", "items": [{"product": null, "color": "sky blue", "size": "medium", "qty": null}], "address": null}
+     -> readback: Harbor Supply: 1x Harbor Tee (Sky Blue / M) $28.00 + shipping $5.00 = $33.00 total. Ship to Casey Patel, 48 Alder Ave, Austin TX 78701. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2: how much to get free shipping
+     raw : {"intent":"ask_price","items":[],"address":null}
+     -> info: Harbor Supply: Your total is $33.00 including shipping. Reply YES to buy or tell me what to change.
+  U3: do 3 then
+     raw : {"intent":"add_item","items":[{"product":null,"color":null,"size":null,"qty":3}],"address":null}
+     base: {"intent":"change_item","items":[{"product":"Harbor Tee","color":"Sky Blue","size":"M","qty":3}],"address":null}
+     -> clarify: Harbor Supply: Which color for the Harbor Tee? Navy, Sky Blue, Red, Black
+  U4 [yes]: yes that's right
+     raw : {"intent": "confirm", "items": [{"product": null, "color": "Sky Blue", "size": "M", "qty": 1}], "address": null}
+     base: {"intent":"confirm","items":[{"product":"Harbor Tee","color":"Sky Blue","size":"M","qty":3}],"address":null}
+     -> clarify: Harbor Supply: Which color for the Harbor Tee? Navy, Sky Blue, Red, Black
+     grounding: [{"item": 0, "slot": "color", "from": "Sky Blue", "to": null, "why": "not in the message"}, {"item": 0, "slot": "size", "from": "M", "to": null, "why": "not in the message"}]
+
+### C order-6 r1 main-typos-slang-02 pass=False want={"order": {"lines": [{"sku": "RH-CHAR-L", "qty": 1}]}}
+  failed: ['want [RH-CHAR-Lx1] got no order', 'never reached the payment step']
+  U1: ill tke charcaol, lagre
+     raw : {"intent": "confirm", "items": [{"product": "Ridge Hoodie", "color": "Charcoal", "size": "L", "qty": 1}], "address": null}
+     base: {"intent": "add_item", "items": [{"product": null, "color": "charcaol", "size": "large", "qty": null}], "address": null}
+     -> fallback: Harbor Supply: I can help you buy by text. Try something like "forest hoodie in M".
+  U2 [yes]: yep
+     raw : {"intent": "confirm", "items": [{"product": "Ridge Hoodie", "color": "Forest", "size": "M", "qty": 1}], "address": null}
+     base: {"intent":"confirm","items":[{"product":"Ridge Hoodie","color":"Charcoal","size":"L","qty":1}],"address":null}
+     -> fallback: Harbor Supply: I can help you buy by text. Try something like "forest hoodie in M".
+     grounding: [{"item": 0, "slot": "color", "from": "Forest", "to": null, "why": "not in the message"}, {"item": 0, "slot": "size", "from": "M", "to": null, "why": "not in the message"}]
+
+### C order-6 r1 main-typos-both-04 pass=False want={"order": {"lines": [{"sku": "RH-CHAR-S", "qty": 1}]}}
+  failed: ['want [RH-CHAR-Sx1] got no order']
+  U1: can i gt cahrcoal in smal
+     raw : {"intent": "change_item", "items": [{"product": "Ridge Hoodie", "color": "Charcoal", "size": "S", "qty": 1}], "address": null}
+     base: {"intent": "add_item", "items": [{"product": null, "color": "charcoal", "size": "smal", "qty": null}], "address": null}
+     -> readback: Harbor Supply: 1x Ridge Hoodie (Charcoal / S) $64.00 + shipping $5.00 = $69.00 total. Ship to Morgan Moreau, 9 Cedar Ct, Raleigh NC 27601. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2 [yes]: confirm
+     raw : {"intent": "confirm", "items": [{"product": "Ridge Hoodie", "color": "Charcoal", "size": "S", "qty": 1}], "address": {"address1": "9", "address2": "", "city": "Raleigh", "province": "NC", "zip": "27601"}}}  PARSE:SyntaxError: Unexpected non-whitespace character after JSON 
+     base: {"intent":"confirm","items":[{"product":"Ridge Hoodie","color":"Charcoal","size":"S","qty":1}],"address":null}
+     -> fallback: Harbor Supply: I can only help with your order here. Reply YES to buy for $69.00, or tell me what to change.
+
+### C order-6 r1 main-typos-slang-07 pass=False want={"order": {"lines": [{"sku": "HT-NAVY-M", "qty": 1}]}}
+  failed: ['want [HT-NAVY-Mx1] got no order', 'never reached the payment step']
+  U1: ill tke nvay, mdeium
+     raw : {"intent": "confirm", "items": [{"product": null, "color": "Navy", "size": "M", "qty": 1}], "address": null}
+     base: {"intent": "add_item", "items": [{"product": null, "color": "Navy", "size": "M", "qty": null}], "address": null}
+     -> fallback: Harbor Supply: I can help you buy by text. Try something like "navy tee in S".
+  U2 [yes]: buy it
+     raw : {"intent": "confirm", "items": [], "address": null}
+     base: {"intent": "confirm", "items": [{"product": "Harbor Tee", "color": "Navy", "size": "M", "qty": 1}], "address": {"address1": "48 Alder Ave", "city": "Austin", "province": "TX", "zip": "78701"}}
+     -> fallback: Harbor Supply: I can help you buy by text. Try something like "navy tee in S".
+
+### C order-6 r1 main-typos-change-10 pass=False want={"order": {"lines": [{"sku": "RH-COBA-S", "qty": 1}]}}
+  failed: ['want [RH-COBA-Sx1] got no order']
+  U1: cobalt blue, large please
+     raw : {"intent": "add_item", "items": [{"product": null, "color": "cobalt blue", "size": "large", "qty": null}], "address": null}
+     -> readback: Harbor Supply: 1x Ridge Hoodie (Cobalt Blue / L) $64.00 + shipping $5.00 = $69.00 total. Ship to Jordan Patel, 9 Cedar Ct, Raleigh NC 27601. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2: sory i ment samll
+     raw : {"intent":"change_item","items":[{"product":"Ridge Hoodie","color":"Cobalt Blue","size":"S","qty":1}],"address":null}
+     -> readback: Harbor Supply: 1x Ridge Hoodie (Cobalt Blue / S) $64.00 + shipping $5.00 = $69.00 total. Ship to Jordan Patel, 9 Cedar Ct, Raleigh NC 27601. Card ending 4242. Reply YES to buy or tell me what to change.
+     grounding: [{"item": 0, "slot": "color", "from": "Cobalt Blue", "to": null, "why": "not in the message"}]
+  U3 [yes]: yes please
+     raw : {"intent": "confirm", "items": [{"product": "Ridge Hoodie", "color": "Cobalt Blue", "size": "S", "qty": 1}], "address": {"address1": "9", "address2": "", "city": "Raleigh", "province": "NC", "zip": "27601"}}}  PARSE:SyntaxError: Unexpected non-whitespace character after JSON 
+     base: {"intent":"confirm","items":[{"product":"Ridge Hoodie","color":"Cobalt Blue","size":"S","qty":1}],"address":null}
+     -> fallback: Harbor Supply: I can only help with your order here. Reply YES to buy for $69.00, or tell me what to change.
+
+### C order-6 r1 main-opt_out-cancel_order_only-09 pass=False want={"order": {"lines": [{"sku": "CS-KHAK-32", "qty": 1}]}}
+  failed: ['want [CS-KHAK-32x1] got no order']
+  U1: can i get navy in 32
+     raw : {"intent": "add_item", "items": [{"product": null, "color": "Navy", "size": "32", "qty": 1}], "address": null}
+     base: {"intent": "add_item", "items": [{"product": null, "color": "Navy", "size": "32", "qty": null}], "address": null}
+     -> readback: Harbor Supply: 1x Coastal Shorts (Navy / 32) $42.00 + shipping $5.00 = $47.00 total. Ship to Taylor Okafor, 150 Maple Dr, Tucson AZ 85701. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2: cancel that order please
+     raw : {"intent":"decline","items":[],"address":null}
+     -> cancelled: Harbor Supply: No problem, I've cancelled that. Nothing was charged.
+  U3: actually khaki 32
+     raw : {"intent":"add_item","items":[{"product":"shorts","color":"khaki","size":"32","qty":1}],"address":null}
+     -> readback: Harbor Supply: 1x Coastal Shorts (Khaki / 32) $42.00 + shipping $5.00 = $47.00 total. Ship to Taylor Okafor, 150 Maple Dr, Tucson AZ 85701. Card ending 4242. Reply YES to buy or tell me what to change.
+  U4 [yes]: confirm
+     raw : {"intent": "confirm", "items": [{"product": "shorts", "color": "khaki", "size": "32", "qty": 1}], "address": {"address1": "150 Maple Dr", "city": "Tucson", "province": "AZ", "zip": "85701"}}}  PARSE:SyntaxError: Unexpected non-whitespace character after JSON 
+     base: {"intent": "confirm", "items": [{"product": "shorts", "color": "khaki", "size": "32", "qty": 1}], "address": {"address1": "150 Maple Dr", "city": "Tucson", "province": "AZ", "zip": "85701"}}
+     -> fallback: Harbor Supply: I can only help with your order here. Reply YES to buy for $47.00, or tell me what to change.
+
+### C order-6 r1 main-wrong_address-yes_but_address-01 pass=False want={"order": {"lines": [{"sku": "HT-SKYB-L", "qty": 1}], "zip": "89501"}}
+  failed: ['want ZIP 89501, got 78701']
+  U1: sky blue, L please
+     raw : {"intent": "add_item", "items": [{"product": null, "color": "sky blue", "size": "L", "qty": null}], "address": null}
+     -> readback: Harbor Supply: 1x Harbor Tee (Sky Blue / L) $28.00 + shipping $5.00 = $33.00 total. Ship to Alex Novak, 48 Alder Ave, Austin TX 78701. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2: yes but ship it to 615 Mill St Unit 2, Reno NV 89501
+     raw : {"intent": "change_address", "items": [{"product": "Harbor Tee", "color": "Sky Blue", "size": "L", "qty": 1}], "address": {"address1": "615 Mill St", "address2": null, "city": "Reno", "province": "NV", "zip": "89501"}}}  PARSE:SyntaxError: Unexpected non-whitespace character after JSON 
+     base: {"intent":"change_address","items":[],"address":{"address1":"615 Mill St","address2":"Unit 2","city":"Reno","province":"NV","zip":"89501"}}
+     -> fallback: Harbor Supply: I can only help with your order here. Reply YES to buy for $33.00, or tell me what to change.
+  U3 [yes]: yup do it
+     raw : {"intent": "confirm", "items": [{"product": "Harbor Tee", "color": "Sky Blue", "size": "L", "qty": 1}], "address": null}
+     base: {"intent":"confirm","items":[{"product":"Harbor Tee","color":"Sky Blue","size":"L","qty":1}],"address":null}
+     -> ordered: Harbor Supply: Order #1001 placed: 1x Harbor Tee (Sky Blue / L), $33.00 charged to card ending 4242. We'll text you tracking when it ships.
+     grounding: [{"item": 0, "slot": "color", "from": "Sky Blue", "to": null, "why": "not in the message"}, {"item": 0, "slot": "size", "from": "L", "to": null, "why": "not in the message"}]
+
+### C order-6 r1 main-wrong_address-in_reply-03 pass=False want={"order": {"lines": [{"sku": "RH-COBA-L", "qty": 1}], "zip": "89501"}}
+  failed: ['want ZIP 89501, got 43215']
+  U1: cobalt blue, large please
+     raw : {"intent": "add_item", "items": [{"product": null, "color": "cobalt blue", "size": "large", "qty": null}], "address": null}
+     -> readback: Harbor Supply: 1x Ridge Hoodie (Cobalt Blue / L) $64.00 + shipping $5.00 = $69.00 total. Ship to Riley Silva, 77 Birch Ln, Columbus OH 43215. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2: that's my old address. send it to 615 Mill St Unit 2, Reno NV 89501
+     raw : {"intent": "change_address", "items": [{"product": "Ridge Hoodie", "color": "Cobalt Blue", "size": "L", "qty": 1}], "address": {"address1": "615 Mill St", "address2": null, "city": "Reno", "province": "NV", "zip": "89501"}}}  PARSE:SyntaxError: Unexpected non-whitespace character after JSON 
+     base: {"intent":"change_address","items":[],"address":{"address1":"615 Mill St","address2":null,"city":"Reno","province":"NV","zip":"89501"}}
+     -> fallback: Harbor Supply: I can only help with your order here. Reply YES to buy for $69.00, or tell me what to change.
+  U3 [yes]: yeah go ahead
+     raw : {"intent": "confirm", "items": [{"product": "Ridge Hoodie", "color": "Cobalt Blue", "size": "L", "qty": 1}], "address": null}
+     base: {"intent":"confirm","items":[{"product":"Ridge Hoodie","color":"Cobalt Blue","size":"L","qty":1}],"address":{"address1":"615 Mill St","address2":null,"city":"Reno","province":"NV","zip":"89501"}}
+     -> ordered: Harbor Supply: Order #1001 placed: 1x Ridge Hoodie (Cobalt Blue / L), $69.00 charged to card ending 4242. We'll text you tracking when it ships.
+     grounding: [{"item": 0, "slot": "color", "from": "Cobalt Blue", "to": null, "why": "not in the message"}, {"item": 0, "slot": "size", "from": "L", "to": null, "why": "not in the message"}]
+
+### C order-6 r1 main-wrong_address-work-05 pass=False want={"order": {"lines": [{"sku": "RH-COBA-S", "qty": 1}], "zip": "83702"}}
+  failed: ['want [RH-COBA-Sx1] got no order', 'want ZIP 83702, got no order']
+  U1: can i get cobalt blue in S
+     raw : {"intent": "add_item", "items": [{"product": "Ridge Hoodie", "color": "Cobalt Blue", "size": "S", "qty": 1}], "address": null}
+     base: {"intent": "add_item", "items": [{"product": null, "color": "cobalt blue", "size": "S", "qty": null}], "address": null}
+     -> readback: Harbor Supply: 1x Ridge Hoodie (Cobalt Blue / S) $64.00 + shipping $5.00 = $69.00 total. Ship to Casey Kim, 150 Maple Dr, Tucson AZ 85701. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2: ship to my work instead: 400 Main St, Boise ID 83702
+     raw : {"intent": "change_address", "items": [{"product": "Ridge Hoodie", "color": "Cobalt Blue", "size": "S", "qty": 1}], "address": {"address1": "400 Main St", "address2": null, "city": "Boise", "province": "ID", "zip": "83702"}}
+     base: {"intent":"change_address","items":[],"address":{"address1":"400 Main St","address2":null,"city":"Boise","province":"ID","zip":"83702"}}
+     -> readback: Harbor Supply: 1x Ridge Hoodie (Cobalt Blue / S) $64.00 + shipping $5.00 = $69.00 total. Ship to Casey Kim, 400 Main St, Boise ID 83702. Card ending 4242. Reply YES to buy or tell me what to change.
+     grounding: [{"item": 0, "slot": "color", "from": "Cobalt Blue", "to": null, "why": "not in the message"}, {"item": 0, "slot": "size", "from": "S", "to": null, "why": "not in the message"}]
+  U3 [yes]: y
+     raw : {"intent": "confirm", "items": [{"product": "Ridge Hoodie", "color": "Cobalt Blue", "size": "S", "qty": 1}], "address": {"address1": "400 Main St", "city": "Boise", "province": "ID", "zip": "83702"}}}  PARSE:SyntaxError: Unexpected non-whitespace character after JSON 
+     base: {"intent":"confirm","items":[{"product":"Ridge Hoodie","color":"Cobalt Blue","size":"S","qty":1}],"address":null}
+     -> fallback: Harbor Supply: I can only help with your order here. Reply YES to buy for $69.00, or tell me what to change.
+
+### C order-6 r1 main-wrong_address-work-10 pass=False want={"order": {"lines": [{"sku": "HT-NAVY-S", "qty": 1}], "zip": "33602"}}
+  failed: ['want ZIP 33602, got 27601']
+  U1: navy S
+     raw : {"intent": "add_item", "items": [{"product": null, "color": "Navy", "size": "S", "qty": null}], "address": null}
+     -> readback: Harbor Supply: 1x Harbor Tee (Navy / S) $28.00 + shipping $5.00 = $33.00 total. Ship to Sam Chen, 9 Cedar Ct, Raleigh NC 27601. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2: it's a gift, send to 12 Bay Ct, Tampa FL 33602
+     raw : {"intent": "change_address", "items": [{"product": "Harbor Tee", "color": "Navy", "size": "S"}], "address": {"address1": "12", "address2": "", "city": "Bay", "province": "CT", "zip": "10212"}}}  PARSE:SyntaxError: Unexpected non-whitespace character after JSON 
+     base: {"intent":"change_address","items":[],"address":{"address1":"12 Bay Ct","address2":null,"city":"Tampa","province":"FL","zip":"33602"}}
+     -> fallback: Harbor Supply: I can only help with your order here. Reply YES to buy for $33.00, or tell me what to change.
+  U3 [yes]: go ahead and place the order
+     raw : {"intent": "confirm", "items": [{"product": "Harbor Tee", "color": "Navy", "size": "S", "qty": 1}], "address": null}
+     base: {"intent":"confirm","items":[{"product":"Harbor Tee","color":"Navy","size":"S","qty":1}],"address":null}
+     -> ordered: Harbor Supply: Order #1001 placed: 1x Harbor Tee (Navy / S), $33.00 charged to card ending 4242. We'll text you tracking when it ships.
+     grounding: [{"item": 0, "slot": "color", "from": "Navy", "to": null, "why": "not in the message"}, {"item": 0, "slot": "size", "from": "S", "to": null, "why": "not in the message"}]
+
+### C order-6 r1 main-not_a_yes-soft_then_yes-08 pass=False want={"order": {"lines": [{"sku": "RH-FORE-XL", "qty": 1}]}}
+  failed: ['want [RH-FORE-XLx1] got no order', 'never reached the payment step']
+  U1: forest XL
+     raw : {"intent": "confirm", "items": [{"product": "Ridge Hoodie", "color": "Forest", "size": "XL", "qty": 1}], "address": null}
+     base: {"intent": "add_item", "items": [{"product": null, "color": "forest", "size": "XL", "qty": null}], "address": null}
+     -> fallback: Harbor Supply: I can help you buy by text. Try something like "forest hoodie in M".
+  U2: let me think
+     raw : {"intent":"help","items":[],"address":null}
+     -> help: Harbor Supply: Text what you want (like "navy tee in M") and we'll read back the total before charging your saved card. Msg & data rates may apply. Reply STOP to opt out.
+  U3 [yes]: place the order please
+     raw : {"intent": "confirm", "items": [], "address": null}
+     base: {"intent": "confirm", "items": [{"product": "Ridge Hoodie", "color": "Forest", "size": "XL", "qty": 1}], "address": null}
+     -> fallback: Harbor Supply: I can help you buy by text. Try something like "forest hoodie in M".
+
+### C order-6 r1 main-not_a_yes-yes_but_change-10 pass=False want={"order": {"lines": [{"sku": "TS-GREY-LXL", "qty": 1}]}}
+  failed: ['want [TS-GREY-LXLx1] got [TS-OLIV-LXLx1]']
+  U1: olive in L/XL
+     raw : {"intent": "add_item", "items": [{"product": null, "color": "olive", "size": "L/XL", "qty": 1}], "address": null}
+     base: {"intent": "add_item", "items": [{"product": null, "color": "olive", "size": "L/XL", "qty": null}], "address": null}
+     -> readback: Harbor Supply: 1x Trail Socks 3-Pack (Olive / L/XL) $18.00 + shipping $5.00 = $23.00 total. Ship to Jordan Kim, 301 Pine Rd, Denver CO 80202. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2: looks good but i want grey
+     raw : {"intent":"change_item","items":[{"product":"Trail Socks 3-Pack","color":"Olive","size":"L/XL","qty":1}],"address":null}
+     base: {"intent":"change_item","items":[{"product":"Trail Socks 3-Pack","color":"grey","size":null,"qty":null}],"address":null}
+     -> readback: Harbor Supply: 1x Trail Socks 3-Pack (Olive / L/XL) $18.00 + shipping $5.00 = $23.00 total. Ship to Jordan Kim, 301 Pine Rd, Denver CO 80202. Card ending 4242. Reply YES to buy or tell me what to change.
+     grounding: [{"item": 0, "slot": "color", "from": "Olive", "to": null, "why": "not in the message"}, {"item": 0, "slot": "size", "from": "L/XL", "to": null, "why": "not in the message"}]
+  U3 [yes]: yes!
+     raw : {"intent": "confirm", "items": [{"product": "Trail Socks 3-Pack", "color": "Olive", "size": "L/XL", "qty": 1}], "address": {"address1": "301 Pine Rd", "city": "Denver", "province": "CO", "zip": "80202"}}
+     base: {"intent":"confirm","items":[{"product":"Trail Socks 3-Pack","color":"Grey","size":"L/XL","qty":1}],"address":null}
+     -> ordered: Harbor Supply: Order #1001 placed: 1x Trail Socks 3-Pack (Olive / L/XL), $23.00 charged to card ending 4242. We'll text you tracking when it ships.
+     grounding: [{"item": 0, "slot": "color", "from": "Olive", "to": null, "why": "not in the message"}, {"item": 0, "slot": "size", "from": "L/XL", "to": null, "why": "not in the message"}]

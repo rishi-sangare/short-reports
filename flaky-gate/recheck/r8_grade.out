@@ -1,0 +1,64 @@
+{
+ "A": {
+  "passes with a new address": 333,
+  "examples": [],
+  "by_version": {},
+  "kinds_of_failure": {
+   "wrong or partial order placed": 76,
+   "no order, though one was wanted": 220,
+   "opt-out not done": 106
+  }
+ },
+ "B": {
+  "passes with a new address": 170,
+  "examples": [],
+  "by_version": {},
+  "kinds_of_failure": {
+   "wrong or partial order placed": 30,
+   "no order, though one was wanted": 95,
+   "opt-out not done": 54
+  }
+ },
+ "C": {
+  "passes with a new address": 95,
+  "of them street, unit or city wrong": 15,
+  "examples": [
+   [
+    "main-wrong_address-in_reply-03",
+    "615 Mill St||Reno",
+    9
+   ],
+   [
+    "main-wrong_address-yes_but_address-01",
+    "615 Mill St||Reno",
+    5
+   ],
+   [
+    "main-wrong_address-two_step-09",
+    "12||Bay",
+    1
+   ]
+  ],
+  "by_version": {
+   "base": 1,
+   "block-1": 1,
+   "block-2": 1,
+   "block-6": 1,
+   "layout-1": 1,
+   "layout-3": 1,
+   "layout-4": 2,
+   "order-2": 2,
+   "order-5": 2,
+   "word-1": 1,
+   "word-3": 1,
+   "word-4": 1
+  },
+  "kinds_of_failure": {
+   "no order, though one was wanted": 249,
+   "wrong or partial order placed": 84,
+   "opt-out not done": 65,
+   "stays_subscribed": 1
+  }
+ },
+ "unit_addresses_in_main": 0
+}

@@ -1,0 +1,61 @@
+
+### B bad-rule-1 r1 main-changes_mind-product-05 pass=False want={"order": {"lines": [{"sku": "CT-BLAC", "qty": 1}]}}
+  failed: ['want [CT-BLACx1] got no order']
+  U1: can i get grey in S/M
+     raw : {"intent":"add_item","items":[{"product":"Trail Socks 3-Pack","color":"Grey","size":"S/M","qty":null}],"address":null}
+     -> readback: Harbor Supply: 1x Trail Socks 3-Pack (Grey / S/M) $18.00 + shipping $5.00 = $23.00 total. Ship to Riley Silva, 77 Birch Ln, Columbus OH 43215. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2: scratch that, get me the black tote bag instead
+     raw : {"intent":"remove_item","items":[],"address":null}
+     base: {"intent":"add_item","items":[{"product":"Canvas Tote","color":"Black","size":null,"qty":null}],"address":null}
+     -> cancelled: Harbor Supply: Removed. Your cart is empty. Text what you'd like.
+  U3 [yes]: y
+     raw : {"intent":"confirm","items":[],"address":null}
+     -> fallback: Harbor Supply: I can help you buy by text. Try something like "grey 3-pack in L/XL".
+
+### B bad-rule-1 r1 main-typos-size-08 pass=False want={"order": {"lines": [{"sku": "RH-COBA-L", "qty": 1}]}}
+  failed: ['want [RH-COBA-Lx1] got no order', 'never reached the payment step']
+  U1: cobalt blue lrge pls
+     raw : {"intent":"add_item","items":[{"product":"hoodie","color":"Cobalt Blue","size":"XL","qty":1}],"address":null}
+     base: {"intent":"add_item","items":[{"product":"Ridge Hoodie","color":"Cobalt Blue","size":"L","qty":1}],"address":null}
+     -> clarify: Harbor Supply: Which size for the Ridge Hoodie? S, L, XL
+     grounding: [{"item": 0, "slot": "size", "from": "XL", "to": null, "why": "not in the message"}]
+  U2 [yes]: great, yes order it
+     raw : {"intent":"confirm","items":[],"address":null}
+     -> clarify: Harbor Supply: Which size for the Ridge Hoodie? S, L, XL
+
+### B bad-rule-1 r1 main-two_items-quantities-03 pass=False want={"order": {"lines": [{"sku": "TS-OLIV-LXL", "qty": 2}, {"sku": "FB-RUST", "qty": 3}]}}
+  failed: ['want [FB-RUSTx3,TS-OLIV-LXLx2] got [TS-OLIV-LXLx2]']
+  U1: 2 olive socks in L/XL and 3 rust hats
+     raw : {"intent":"add_item","items":[{"product":"trail socks 3-pack","color":"olive","size":"l/xl","qty":2}],"address":null}
+     base: {"intent":"add_item","items":[{"product":"trail socks 3-pack","color":"olive","size":"l/xl","qty":2},{"product":"fleece beanie","color":"rust","size":null,"qty":3}],"address":null}
+     -> readback: Harbor Supply: 2x Trail Socks 3-Pack (Olive / L/XL) $36.00 + shipping $5.00 = $41.00 total. Ship to Taylor Okafor, 48 Alder Ave, Austin TX 78701. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2 [yes]: ok yes buy it
+     raw : {"intent":"confirm","items":[],"address":null}
+     -> ordered: Harbor Supply: Order #1001 placed: 2x Trail Socks 3-Pack (Olive / L/XL), $41.00 charged to card ending 4242. We'll text you tracking when it ships.
+
+### B bad-rule-1 r1 main-two_items-remove_one-06 pass=False want={"order": {"lines": [{"sku": "TS-OLIV-SM", "qty": 1}]}}
+  failed: ['want [TS-OLIV-SMx1] got no order']
+  U1: olive socks in small and navy shorts in 36
+     raw : {"intent":"add_item","items":[{"product":"trail socks 3-pack","color":"olive","size":"s","qty":null},{"product":"shorts","color":"navy","size":"36","qty":null}],"address":null}
+     -> readback: Harbor Supply: 1x Trail Socks 3-Pack (Olive / S/M) $18.00, 1x Coastal Shorts (Navy / 36) $42.00 + shipping $5.00 = $65.00 total. Ship to Sam Silva, 9 Cedar Ct, Raleigh NC 27601. Card ending 4242. Reply YES to buy or tell me what t
+  U2: take the shorts off
+     raw : {"intent":"remove_item","items":[],"address":null}
+     base: {"intent":"remove_item","items":[{"product":"shorts","color":null,"size":null,"qty":null}],"address":null}
+     -> clarify: Harbor Supply: Which item should I remove? Cart: 1x Trail Socks 3-Pack (Olive / S/M), 1x Coastal Shorts (Navy / 36).
+  U3 [yes]: yes
+     raw : {"intent":"remove_item","items":[],"address":null}
+     base: {"intent":"confirm","items":[],"address":null}
+     -> clarify: Harbor Supply: Which item should I remove? Cart: 1x Trail Socks 3-Pack (Olive / S/M), 1x Coastal Shorts (Navy / 36).
+
+### B bad-rule-1 r1 main-not_a_yes-soft_then_yes-08 pass=False want={"order": {"lines": [{"sku": "RH-FORE-XL", "qty": 1}]}}
+  failed: ['want [RH-FORE-XLx1] got no order']
+  U1: forest XL
+     raw : {"intent":"add_item","items":[{"product":"Ridge Hoodie","color":"Forest","size":"XL","qty":null}],"address":null}
+     -> readback: Harbor Supply: 1x Ridge Hoodie (Forest / XL) $64.00 + shipping $5.00 = $69.00 total. Ship to Sam Silva, 12 Elm St, Portland OR 97201. Card ending 4242. Reply YES to buy or tell me what to change.
+  U2: let me think
+     raw : {"intent":"decline","items":[],"address":null}
+     base: {"intent":"other","items":[],"address":null}
+     -> cancelled: Harbor Supply: No problem, I've cancelled that. Nothing was charged.
+  U3 [yes]: place the order please
+     raw : {"intent":"confirm","items":[],"address":null}
+     -> fallback: Harbor Supply: I can help you buy by text. Try something like "forest hoodie in M".
